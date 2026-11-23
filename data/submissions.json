@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "c189d3c035089d136103fcc0da7feb001fc77243",
-  "head_date": "2026-11-18T23:31:50+00:00"
+  "head": "a1041d7f02f62a13a22014bf3b36d9eeb687a0e7",
+  "head_date": "2026-11-20T11:52:40+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -983,6 +983,42 @@
       "total": 48,
       "spec": "b14b67b20623"
      }
+    },
+    {
+     "n": 9,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/car-fleet/submission-9.py",
+     "sha1": "6db6f99b8f2a0951a6e2216babc140e7341ea8fb",
+     "commit": "0688fc6e1345ebdb116ce31129f74a68834e2633",
+     "date": "2026-11-20T11:06:53+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 2,
+      "total": 48,
+      "input": "[12, [10, 8, 0, 5, 3], [2, 4, 1, 1, 3]]",
+      "expected": "3",
+      "got": "4",
+      "spec": "b14b67b20623"
+     }
+    },
+    {
+     "n": 10,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/car-fleet/submission-10.py",
+     "sha1": "6db6f99b8f2a0951a6e2216babc140e7341ea8fb",
+     "commit": "a1041d7f02f62a13a22014bf3b36d9eeb687a0e7",
+     "date": "2026-11-20T11:52:40+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 2,
+      "total": 48,
+      "input": "[12, [10, 8, 0, 5, 3], [2, 4, 1, 1, 3]]",
+      "expected": "3",
+      "got": "4",
+      "spec": "b14b67b20623"
+     }
     }
    ]
   },
@@ -1825,6 +1861,155 @@
       "passed": 50,
       "total": 50,
       "spec": "25e77f2b4084"
+     }
+    },
+    {
+     "n": 16,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/evaluate-reverse-polish-notation/submission-16.py",
+     "sha1": "9657ffb60e374b1896dcc844601b1d6f3df0be5a",
+     "commit": "b0e852ab6f554c7b52b11f3e23ce5f4db4b8464b",
+     "date": "2026-11-20T10:17:50+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 50,
+      "input": "[['1', '2', '+', '3', '*', '4', '-']]",
+      "error": "AttributeError: 'list' object has no attribute 'appen'",
+      "line": 6,
+      "code": "stack.appen(i)",
+      "spec": "25e77f2b4084"
+     }
+    },
+    {
+     "n": 17,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/evaluate-reverse-polish-notation/submission-17.py",
+     "sha1": "13729e445bf1df5ddfb4a153050d79aab73be046",
+     "commit": "6f26b4df4031910ac8f834c6a363e816ef1b97ba",
+     "date": "2026-11-20T10:17:56+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 50,
+      "input": "[['1', '2', '+', '3', '*', '4', '-']]",
+      "error": "TypeError: can't multiply sequence by non-int of type 'str'",
+      "line": 17,
+      "code": "stack.append(a*b)",
+      "spec": "25e77f2b4084"
+     }
+    },
+    {
+     "n": 18,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/evaluate-reverse-polish-notation/submission-18.py",
+     "sha1": "15b26d5646298b7f7e17f6962d15cf500c9f731d",
+     "commit": "6495ea05a1e787009c30c7ba72337a058c88351a",
+     "date": "2026-11-20T10:18:19+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 2,
+      "total": 50,
+      "input": "[['10', '6', '9', '3', '+', '-11', '*', '/', '*', '17', '+', '5', '+']]",
+      "error": "IndexError: pop from empty list",
+      "line": 9,
+      "code": "a = int(stack.pop())",
+      "spec": "25e77f2b4084"
+     }
+    },
+    {
+     "n": 19,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/evaluate-reverse-polish-notation/submission-19.py",
+     "sha1": "0ac58ed5f345c0c3174f9c7326cc482d345bab83",
+     "commit": "60ef56277d86f78259236d7498e4b7c842dd76f3",
+     "date": "2026-11-20T10:29:52+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 2,
+      "total": 50,
+      "input": "[['10', '6', '9', '3', '+', '-11', '*', '/', '*', '17', '+', '5', '+']]",
+      "error": "IndexError: pop from empty list",
+      "line": 11,
+      "code": "a = int(stack.pop()) # 9 # 12 # 6",
+      "spec": "25e77f2b4084"
+     }
+    },
+    {
+     "n": 20,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/evaluate-reverse-polish-notation/submission-20.py",
+     "sha1": "f8f3fcfe3b1901e332dd1390d010dfc35ebe4fbe",
+     "commit": "172b97d1b0de3f3bbd004aa67f46765e16415d92",
+     "date": "2026-11-20T10:33:56+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 3,
+      "total": 50,
+      "input": "[['7']]",
+      "expected": "7",
+      "got": "'7'",
+      "note": "returns str instead of int",
+      "spec": "25e77f2b4084"
+     }
+    },
+    {
+     "n": 21,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/evaluate-reverse-polish-notation/submission-21.py",
+     "sha1": "f804295009b5fcbd4bf7b9a8c82699bfbe5eceb5",
+     "commit": "9e07ff8f7398e14aca23ea77e235a602f5910f0d",
+     "date": "2026-11-20T10:35:13+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 3,
+      "total": 50,
+      "input": "[['7']]",
+      "expected": "7",
+      "got": "'7'",
+      "note": "returns str instead of int",
+      "spec": "25e77f2b4084"
+     }
+    },
+    {
+     "n": 26,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/evaluate-reverse-polish-notation/submission-26.py",
+     "sha1": "43b8b0f4c7d6d86f48adc6227de453e9b453901f",
+     "commit": "5511542d4d76e129990eb7e7753d1fa56c4977ee",
+     "date": "2026-11-20T10:39:00+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 50,
+      "total": 50,
+      "spec": "25e77f2b4084"
+     }
+    }
+   ]
+  },
+  "find-minimum-in-rotated-sorted-array": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/find-minimum-in-rotated-sorted-array/submission-0.py",
+     "sha1": "5ac30038b5c57232f63a9fcdcf342e048f0cb2fc",
+     "commit": "26b7a6eec4ac881dd07b25749bd17a9cedb7f6b9",
+     "date": "2026-11-19T21:29:19+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 50,
+      "total": 50,
+      "spec": "3acce6ba53c8"
      }
     }
    ]
@@ -2721,6 +2906,94 @@
      "sha1": "392a9782ac006dffe01d9f8afdb7b68c5036a21d",
      "commit": "6eba8591cfb922bd0f468c644898a5200521524a",
      "date": "2026-11-16T23:17:12+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 49,
+      "total": 49,
+      "spec": "2cb70e38aadf"
+     }
+    },
+    {
+     "n": 25,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-25.py",
+     "sha1": "5f157d659416876ca070a6a8e6196a8d91c01538",
+     "commit": "8c1cf0b0607cc4f8f8395cf281bec849ce333c90",
+     "date": "2026-11-20T09:39:10+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 49,
+      "input": "[[2, 20, 4, 10, 3, 4, 5]]",
+      "error": "UnboundLocalError: cannot access local variable 'length' where it is not associated with a value",
+      "line": 10,
+      "code": "length += 1",
+      "spec": "2cb70e38aadf"
+     }
+    },
+    {
+     "n": 26,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-26.py",
+     "sha1": "b274bdb90b725d739147aa9846d3b3de95d03a94",
+     "commit": "85127bc1fbedc019ebb8195731fc45191c6d5b18",
+     "date": "2026-11-20T09:39:33+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 0,
+      "total": 49,
+      "input": "[[2, 20, 4, 10, 3, 4, 5]]",
+      "expected": "4",
+      "got": "0",
+      "spec": "2cb70e38aadf"
+     }
+    },
+    {
+     "n": 28,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-28.py",
+     "sha1": "4f5ec148f9604c326c6882a3ff84bf2225149c0a",
+     "commit": "8caee33276a4420f650a914edf467a7e32dd182b",
+     "date": "2026-11-20T09:40:10+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 0,
+      "total": 49,
+      "input": "[[2, 20, 4, 10, 3, 4, 5]]",
+      "expected": "4",
+      "got": "0",
+      "spec": "2cb70e38aadf"
+     }
+    },
+    {
+     "n": 29,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-29.py",
+     "sha1": "f3aae073a78eae81848fe6372b7e4e619e85e840",
+     "commit": "ac4f2c78fff2a02eeec6c076a437c506115d9342",
+     "date": "2026-11-20T09:40:58+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 0,
+      "total": 49,
+      "input": "[[2, 20, 4, 10, 3, 4, 5]]",
+      "expected": "4",
+      "got": "0",
+      "spec": "2cb70e38aadf"
+     }
+    },
+    {
+     "n": 30,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-30.py",
+     "sha1": "f56139a58958838cf91834e5751fa59bd7b994cb",
+     "commit": "a19fe4f8e66a2e7197089b8dfb507734b67de1e6",
+     "date": "2026-11-20T09:45:14+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",
@@ -3778,6 +4051,59 @@
      "sha1": "b9b2f6d1440349992b4a8ca9bdad8705b0d4a84a",
      "commit": "bd8ba2cbf6953862f695e3471c3318f777cc55f7",
      "date": "2026-10-17T09:31:41+01:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 46,
+      "total": 46,
+      "spec": "9a4351e47c46"
+     }
+    },
+    {
+     "n": 10,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/products-of-array-discluding-self/submission-10.py",
+     "sha1": "b61d51e82793910423bfcee1b42f2a7254b3bd48",
+     "commit": "af405743d5804d21c790373b80f37b278ca718a7",
+     "date": "2026-11-20T10:12:11+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 46,
+      "input": "[[1, 2, 4, 6]]",
+      "error": "TypeError: 'list' object cannot be interpreted as an integer",
+      "line": 6,
+      "code": "for i in range(nums):",
+      "spec": "9a4351e47c46"
+     }
+    },
+    {
+     "n": 11,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/products-of-array-discluding-self/submission-11.py",
+     "sha1": "6a6283530933fb23419e9579480b1b02f7063a25",
+     "commit": "2e92de74dfd093a360113395e4d5a3752869ebc7",
+     "date": "2026-11-20T10:12:28+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 46,
+      "input": "[[1, 2, 4, 6]]",
+      "error": "TypeError: 'list' object cannot be interpreted as an integer",
+      "line": 18,
+      "code": "for i in range(result):",
+      "spec": "9a4351e47c46"
+     }
+    },
+    {
+     "n": 12,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/products-of-array-discluding-self/submission-12.py",
+     "sha1": "ec5f8444349edcd65350dd33c65acb6948e8ead5",
+     "commit": "029f83787bf30de1df63115d244d8b5dacfbeda1",
+     "date": "2026-11-20T10:12:37+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",
@@ -5369,6 +5695,76 @@
      "sha1": "a4e7dea8a60b4692a0b5f5a27ac42846b87d9f29",
      "commit": "15226c7ececf43e1f1b16afca27d8a70ce24f806",
      "date": "2026-11-16T23:07:03+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 46,
+      "total": 46,
+      "spec": "17f3700d8f24"
+     }
+    },
+    {
+     "n": 38,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/top-k-elements-in-list/submission-38.py",
+     "sha1": "8bc949fd1fe931e596ccd14d2a974ba87a0d042e",
+     "commit": "345526fa6e20ab14e33981bff0555bde14d1e510",
+     "date": "2026-11-19T23:57:03+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 0,
+      "total": 46,
+      "input": "[[1, 2, 2, 3, 3, 3], 2]",
+      "expected": "[3, 2]",
+      "got": "3",
+      "spec": "17f3700d8f24"
+     }
+    },
+    {
+     "n": 39,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/top-k-elements-in-list/submission-39.py",
+     "sha1": "160b47bc55b503f502653ab849ad5528864c99b1",
+     "commit": "987dc60bd8aada6defa1c8edc458d4d351628a3b",
+     "date": "2026-11-20T00:00:05+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 0,
+      "total": 46,
+      "input": "[[1, 2, 2, 3, 3, 3], 2]",
+      "expected": "[3, 2]",
+      "got": "[3, 3]",
+      "spec": "17f3700d8f24"
+     }
+    },
+    {
+     "n": 40,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/top-k-elements-in-list/submission-40.py",
+     "sha1": "cc6877676208b1da882f1cdc0fe3d14a9cabd56a",
+     "commit": "1f375d7f17e520eab92777e68892f05e0b593104",
+     "date": "2026-11-20T00:01:49+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 46,
+      "input": "[[1, 2, 2, 3, 3, 3], 2]",
+      "error": "AttributeError: 'dict' object has no attribute 'remove'",
+      "line": 11,
+      "code": "counter.remove(m)",
+      "spec": "17f3700d8f24"
+     }
+    },
+    {
+     "n": 41,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/top-k-elements-in-list/submission-41.py",
+     "sha1": "1cc650192bf86dc8208e2855a52357c561d26157",
+     "commit": "d0b989973f382a4239c1cb6a3540b1ac782bab29",
+     "date": "2026-11-20T00:02:31+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",

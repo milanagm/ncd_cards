@@ -18,3 +18,5 @@ Zwei Fragen aus deinem eigenen Code-Kommentar:
 Am 1.11. bei Daily Temperatures hast du `[0] * len(temperatures)` richtig geschrieben und dazu notiert: „anlegen von arrays einer bestimmten länge vergesse ich immer“.
 
 Vorsicht bei 2D: `[[0] * m] * n` erzeugt n Verweise auf **dieselbe** Zeile. Richtig ist `[[0] * m for _ in range(n)]`.
+
+Am 20.11. hast du bei Products of Array wieder gefragt: „wie ging es mit reversed?“ So: `for i in reversed(range(n)):`

@@ -2,7 +2,7 @@
 id: car-fleet-pattern
 type: pattern
 mistakes: [problem-model]
-evidence: [car-fleet#0-6, car-fleet#7]
+evidence: [car-fleet#0-6, car-fleet#7, car-fleet#9-10]
 tags: [stack, sorting]
 ---
 ## Front
@@ -26,3 +26,5 @@ return fleets
 Beispiel: `target = 12`, Positionen 10, 8, 5, 3, 0 mit Zeiten 1, 1, 7, 3, 12 → neue Flotten bei 10, 5 und 0, also 3.
 
 Deine Versuche #0–6 simulierten Schritt für Schritt und scheiterten an Indizes (`i+1` am Ende, Löschen beim Durchlaufen). In #3–5 wurden außerdem `position` und `speed` **einzeln** sortiert, dabei gehen die Paare verloren. #7 ✔
+
+Am 20.11. dann wieder eine Simulation (#9–10, 4 statt 3), obwohl die Ankunftszeiten in #7 schon funktioniert hatten.

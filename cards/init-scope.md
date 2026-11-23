@@ -2,7 +2,7 @@
 id: init-scope
 type: concept
 mistakes: [init-scope]
-evidence: [longest-repeating-substring-with-replacement#0, max-water-container#5, max-water-container#1-2, longest-substring-without-duplicates#12, eating-bananas#0-1, top-k-elements-in-list#17-18]
+evidence: [longest-repeating-substring-with-replacement#0, max-water-container#5, max-water-container#1-2, longest-substring-without-duplicates#12, eating-bananas#0-1, top-k-elements-in-list#17-18, longest-consecutive-sequence#25]
 tags: [loops]
 ---
 ## Front
@@ -15,7 +15,7 @@ Woran entscheidest du, ob eine Initialisierung **vor** oder **in** die Schleife 
 
 Deine Fälle:
 
-- `while i < len(s):` ohne `i = 0` (Longest Repeating #0) und beim Umbau von `for` auf `while` bei Container With Most Water (#5) → NameError
+- `while i < len(s):` ohne `i = 0` (Longest Repeating #0) und beim Umbau von `for` auf `while` bei Container With Most Water (#5) → NameError. Am 20.11. `length += 1`, ohne dass `length` je gesetzt wurde → UnboundLocalError (Longest Consecutive #25)
 - Heimtückischer: `while i < k:` ohne `i = 0`, aber vorher lief `for i in nums` (Top K #17–18, 9.11.). `i` hat noch den letzten Wert aus `nums`, also kein NameError. Bei `[1, 2, 2, 3, 3, 3]` ist `i = 3`, `3 < 2` ist falsch, das Ergebnis ist leer
 - `p_l = len(heights) - 1` vor der `for`-Schleife: ab dem zweiten `i` läuft die innere Schleife nie wieder (#1–2)
 - `seen = set()` und `sub_len = 0` **in** der Schleife: das Fenster ist nie länger als 1 (Longest Substring #12)

@@ -32,15 +32,15 @@
  },
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "c189d3c035089d136103fcc0da7feb001fc77243",
-  "head_date": "2026-11-18T23:31:50+00:00"
+  "head": "a1041d7f02f62a13a22014bf3b36d9eeb687a0e7",
+  "head_date": "2026-11-20T11:52:40+00:00"
  },
  "stats": {
-  "submissions": 361,
+  "submissions": 383,
   "statuses": {
-   "WRONG_ANSWER": 126,
-   "PASS": 118,
-   "RUNTIME_ERROR": 103,
+   "WRONG_ANSWER": 135,
+   "PASS": 123,
+   "RUNTIME_ERROR": 111,
    "TIMEOUT": 10,
    "LOAD_ERROR": 4
   }
@@ -111,21 +111,23 @@
    "id": "method-api",
    "title": "Methoden & Builtins geraten",
    "rule": "Bei Unsicherheit `dir(x)` oder `help(x)`. Strings: `s.lower()`; Listen: `xs.append(v)` mit genau einem Argument, `xs.index(v)`; Wiederholung: `range(k)`.",
-   "submissions": 26,
+   "submissions": 30,
    "problems": [
     "anagram-groups",
     "buy-and-sell-crypto",
     "car-fleet",
     "duplicate-integer",
+    "evaluate-reverse-polish-notation",
     "is-palindrome",
     "longest-substring-without-duplicates",
     "max-water-container",
+    "products-of-array-discluding-self",
     "reverse-a-linked-list",
     "three-integer-sum",
     "top-k-elements-in-list",
     "two-integer-sum-ii"
    ],
-   "last_seen": "2026-11-18"
+   "last_seen": "2026-11-20"
   },
   {
    "id": "container-choice",
@@ -167,10 +169,11 @@
    "id": "wrong-variable",
    "title": "Falsche Variable: Copy-Paste, Shadowing, Tippfehler",
    "rule": "Nach Copy-Paste jede Variable prüfen. Input-Parameter nie überschreiben. Nach dem Sortieren nur noch die sortierte Liste benutzen, am einfachsten `nums.sort()` in place.",
-   "submissions": 32,
+   "submissions": 37,
    "problems": [
     "anagram-groups",
     "binary-search",
+    "car-fleet",
     "daily-temperatures",
     "duplicate-integer",
     "is-anagram",
@@ -184,7 +187,7 @@
     "top-k-elements-in-list",
     "two-integer-sum"
    ],
-   "last_seen": "2026-11-10"
+   "last_seen": "2026-11-20"
   },
   {
    "id": "duplicates-order",
@@ -215,16 +218,17 @@
    "id": "edge-cases",
    "title": "Randfälle & Rückgabewerte",
    "rule": "Leere Eingabe, ein Element und Duplikate durchspielen. Jeder Pfad braucht ein `return`, sonst kommt `None` zurück.",
-   "submissions": 14,
+   "submissions": 18,
    "problems": [
     "binary-search",
+    "evaluate-reverse-polish-notation",
     "longest-consecutive-sequence",
     "minimum-stack",
     "search-2d-matrix",
     "valid-sudoku",
     "validate-parentheses"
    ],
-   "last_seen": "2026-11-01"
+   "last_seen": "2026-11-20"
   },
   {
    "id": "skip-irrelevant",
@@ -262,37 +266,39 @@
    "id": "constraint-ignored",
    "title": "Constraint übersehen",
    "rule": "Constraints zuerst lesen: „O(1) Extraspeicher“ oder „sortiert“ sind Hinweise auf das erwartete Pattern.",
-   "submissions": 3,
+   "submissions": 4,
    "problems": [
+    "find-minimum-in-rotated-sorted-array",
     "two-integer-sum-ii"
    ],
-   "last_seen": "2026-10-20"
+   "last_seen": "2026-11-19"
   },
   {
    "id": "init-scope",
    "title": "Initialisierung fehlt oder steht am falschen Ort",
    "rule": "Was über alle Runden gilt (Ergebnis, Set, Pointer), steht vor der Schleife; was pro Runde neu beginnt, in ihr. Eine `while`-Schleife braucht ihren Laufindex vorher gesetzt.",
-   "submissions": 9,
+   "submissions": 10,
    "problems": [
     "eating-bananas",
+    "longest-consecutive-sequence",
     "longest-repeating-substring-with-replacement",
     "longest-substring-without-duplicates",
     "max-water-container",
     "top-k-elements-in-list"
    ],
-   "last_seen": "2026-11-09"
+   "last_seen": "2026-11-20"
   },
   {
    "id": "last-window",
    "title": "Letztes Fenster nicht gewertet",
    "rule": "Das Maximum nach jeder Erweiterung aktualisieren, nicht nur wenn das Fenster bricht. Sonst geht das Fenster verloren, das bis zum Ende reicht.",
-   "submissions": 7,
+   "submissions": 10,
    "problems": [
     "longest-consecutive-sequence",
     "longest-repeating-substring-with-replacement",
     "longest-substring-without-duplicates"
    ],
-   "last_seen": "2026-11-16"
+   "last_seen": "2026-11-20"
   },
   {
    "id": "window-shrink",
@@ -308,7 +314,7 @@
    "id": "problem-model",
    "title": "Aufgabe falsch modelliert",
    "rule": "Vor dem Code die Zielgröße als Formel aufschreiben und am Beispiel nachrechnen: Wasser = Breite × kleinere Höhe, Gewinn = späterer minus früherer Preis, Fenster gültig, wenn Länge − häufigstes Zeichen ≤ k.",
-   "submissions": 32,
+   "submissions": 35,
    "problems": [
     "buy-and-sell-crypto",
     "car-fleet",
@@ -318,9 +324,10 @@
     "longest-substring-without-duplicates",
     "max-water-container",
     "minimum-stack",
+    "top-k-elements-in-list",
     "validate-parentheses"
    ],
-   "last_seen": "2026-11-18"
+   "last_seen": "2026-11-20"
   },
   {
    "id": "binary-search-mid",
@@ -369,12 +376,13 @@
    "id": "return-type",
    "title": "Rückgabetyp passt nicht zur Signatur",
    "rule": "Die Signatur sagt, was zurückkommt: `-> Optional[ListNode]` heißt Knoten oder `None`. Keine Python-Liste, kein Iterator wie `reversed(...)`.",
-   "submissions": 19,
+   "submissions": 20,
    "problems": [
     "evaluate-reverse-polish-notation",
-    "reverse-a-linked-list"
+    "reverse-a-linked-list",
+    "top-k-elements-in-list"
    ],
-   "last_seen": "2026-11-01"
+   "last_seen": "2026-11-19"
   },
   {
    "id": "stack-ops",
@@ -391,11 +399,11 @@
    "id": "str-int",
    "title": "Zahlen als Strings",
    "rule": "Eingabe-Tokens sind Strings: `'2' + '1'` ist `'21'`, `'2' * '1'` ein TypeError. Beim Lesen einmal `int(t)` und nur Zahlen weiterverarbeiten.",
-   "submissions": 3,
+   "submissions": 6,
    "problems": [
     "evaluate-reverse-polish-notation"
    ],
-   "last_seen": "2026-11-05"
+   "last_seen": "2026-11-20"
   }
  ],
  "cards": [
@@ -930,29 +938,33 @@
    ],
    "problems": [
     "anagram-groups",
-    "is-palindrome"
+    "is-palindrome",
+    "top-k-elements-in-list"
    ],
    "evidence": [
     "is-palindrome#4",
     "is-palindrome#5",
     "anagram-groups#25-26",
     "anagram-groups#27",
-    "is-palindrome#24"
+    "is-palindrome#24",
+    "top-k-elements-in-list#40",
+    "top-k-elements-in-list#41"
    ],
    "tags": [
     "ncd::fehler::method-api",
     "ncd::problem::anagram-groups",
     "ncd::problem::is-palindrome",
+    "ncd::problem::top-k-elements-in-list",
     "ncd::typ::gotcha",
     "python",
     "strings"
    ],
    "front_md": "`s` ist ein String. Welche dieser Aufrufe gibt es, und was liefern sie?\n\n```python-nocheck\nsorted(s)\ns.sorted()\ns.sort()\ns.lower()\nlower(s)\n```",
-   "back_md": "- `sorted(s)` ✔ Builtin, nimmt jedes Iterable und liefert eine **Liste** der Zeichen. Zurück zum String mit `\"\".join(sorted(s))`.\n- `s.sorted()` und `s.sort()` ✘ Strings haben keine Sortier-Methode → AttributeError. `.sort()` gibt es nur für Listen, sortiert in place und liefert `None`.\n- `s.lower()` ✔ Methode des Strings.\n- `lower(s)` ✘ Es gibt kein Builtin `lower` → NameError.\n\nFaustregel: Builtins wie `len`, `sorted`, `max`, `sum` bekommen das Objekt als **Argument**. Methoden hängen am Objekt und gehören zu seinem Typ.\n\nBei dir: `lower(s)` und `s.lower(s)` (Palindrome #4–5), `i.sorted()` (Anagram Groups #25–26, 13.11.) und am selben Tag `l_p.allnum` und `.small()` (Palindrome #24). Die Methoden heißen `isalnum()` und `lower()`, und sie gehören an das Zeichen `s[l_p]`, nicht an den Index.",
+   "back_md": "- `sorted(s)` ✔ Builtin, nimmt jedes Iterable und liefert eine **Liste** der Zeichen. Zurück zum String mit `\"\".join(sorted(s))`.\n- `s.sorted()` und `s.sort()` ✘ Strings haben keine Sortier-Methode → AttributeError. `.sort()` gibt es nur für Listen, sortiert in place und liefert `None`.\n- `s.lower()` ✔ Methode des Strings.\n- `lower(s)` ✘ Es gibt kein Builtin `lower` → NameError.\n\nFaustregel: Builtins wie `len`, `sorted`, `max`, `sum` bekommen das Objekt als **Argument**. Methoden hängen am Objekt und gehören zu seinem Typ.\n\nBei dir: `lower(s)` und `s.lower(s)` (Palindrome #4–5), `i.sorted()` (Anagram Groups #25–26, 13.11.) und am selben Tag `l_p.allnum` und `.small()` (Palindrome #24). Die Methoden heißen `isalnum()` und `lower()`, und sie gehören an das Zeichen `s[l_p]`, nicht an den Index.\n\nAm 20.11. `counter.remove(m)` auf einem Dict (Top K #40). `remove` gibt es nur bei Listen und Sets; ein Key fliegt mit `del counter[m]` (#41) oder `counter.pop(m)` raus.",
    "front_html": "<p><code>s</code> ist ein String. Welche dieser Aufrufe gibt es, und was liefern sie?</p>\n<div class=\"codehilite\"><pre><span></span><code><span class=\"nb\">sorted</span><span class=\"p\">(</span><span class=\"n\">s</span><span class=\"p\">)</span>\n<span class=\"n\">s</span><span class=\"o\">.</span><span class=\"n\">sorted</span><span class=\"p\">()</span>\n<span class=\"n\">s</span><span class=\"o\">.</span><span class=\"n\">sort</span><span class=\"p\">()</span>\n<span class=\"n\">s</span><span class=\"o\">.</span><span class=\"n\">lower</span><span class=\"p\">()</span>\n<span class=\"n\">lower</span><span class=\"p\">(</span><span class=\"n\">s</span><span class=\"p\">)</span>\n</code></pre></div>",
-   "back_html": "<ul>\n<li><code>sorted(s)</code> ✔ Builtin, nimmt jedes Iterable und liefert eine <strong>Liste</strong> der Zeichen. Zurück zum String mit <code>\"\".join(sorted(s))</code>.</li>\n<li><code>s.sorted()</code> und <code>s.sort()</code> ✘ Strings haben keine Sortier-Methode → AttributeError. <code>.sort()</code> gibt es nur für Listen, sortiert in place und liefert <code>None</code>.</li>\n<li><code>s.lower()</code> ✔ Methode des Strings.</li>\n<li><code>lower(s)</code> ✘ Es gibt kein Builtin <code>lower</code> → NameError.</li>\n</ul>\n<p>Faustregel: Builtins wie <code>len</code>, <code>sorted</code>, <code>max</code>, <code>sum</code> bekommen das Objekt als <strong>Argument</strong>. Methoden hängen am Objekt und gehören zu seinem Typ.</p>\n<p>Bei dir: <code>lower(s)</code> und <code>s.lower(s)</code> (Palindrome #4–5), <code>i.sorted()</code> (Anagram Groups #25–26, 13.11.) und am selben Tag <code>l_p.allnum</code> und <code>.small()</code> (Palindrome #24). Die Methoden heißen <code>isalnum()</code> und <code>lower()</code>, und sie gehören an das Zeichen <code>s[l_p]</code>, nicht an den Index.</p>",
-   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/is-palindrome/submission-4.py\">is-palindrome #4</a><span class=\"badge crash\">Crash</span> 20.10. · <code>lower</code> ist eine Methode, kein Builtin → NameError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/is-palindrome/submission-5.py\">is-palindrome #5</a><span class=\"badge crash\">Crash</span> 20.10. · Methode bekommt <code>s</code> schon als <code>self</code> → TypeError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/anagram-groups/submission-25.py\">anagram-groups #25–26</a><span class=\"badge crash\">2× Crash</span> 13.11. · latent: die Methode heißt <code>values()</code>, wie schon bei Top K #23</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/anagram-groups/submission-27.py\">anagram-groups #27</a><span class=\"badge pass\">ok</span> 13.11.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/is-palindrome/submission-24.py\">is-palindrome #24</a><span class=\"badge crash\">Crash</span> 13.11. · latent: <code>small()</code> gibt es nicht, gemeint ist <code>lower()</code></li></ul>",
-   "last_evidence": "2026-11-13T17:08:00+00:00"
+   "back_html": "<ul>\n<li><code>sorted(s)</code> ✔ Builtin, nimmt jedes Iterable und liefert eine <strong>Liste</strong> der Zeichen. Zurück zum String mit <code>\"\".join(sorted(s))</code>.</li>\n<li><code>s.sorted()</code> und <code>s.sort()</code> ✘ Strings haben keine Sortier-Methode → AttributeError. <code>.sort()</code> gibt es nur für Listen, sortiert in place und liefert <code>None</code>.</li>\n<li><code>s.lower()</code> ✔ Methode des Strings.</li>\n<li><code>lower(s)</code> ✘ Es gibt kein Builtin <code>lower</code> → NameError.</li>\n</ul>\n<p>Faustregel: Builtins wie <code>len</code>, <code>sorted</code>, <code>max</code>, <code>sum</code> bekommen das Objekt als <strong>Argument</strong>. Methoden hängen am Objekt und gehören zu seinem Typ.</p>\n<p>Bei dir: <code>lower(s)</code> und <code>s.lower(s)</code> (Palindrome #4–5), <code>i.sorted()</code> (Anagram Groups #25–26, 13.11.) und am selben Tag <code>l_p.allnum</code> und <code>.small()</code> (Palindrome #24). Die Methoden heißen <code>isalnum()</code> und <code>lower()</code>, und sie gehören an das Zeichen <code>s[l_p]</code>, nicht an den Index.</p>\n<p>Am 20.11. <code>counter.remove(m)</code> auf einem Dict (Top K #40). <code>remove</code> gibt es nur bei Listen und Sets; ein Key fliegt mit <code>del counter[m]</code> (#41) oder <code>counter.pop(m)</code> raus.</p>",
+   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/is-palindrome/submission-4.py\">is-palindrome #4</a><span class=\"badge crash\">Crash</span> 20.10. · <code>lower</code> ist eine Methode, kein Builtin → NameError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/is-palindrome/submission-5.py\">is-palindrome #5</a><span class=\"badge crash\">Crash</span> 20.10. · Methode bekommt <code>s</code> schon als <code>self</code> → TypeError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/anagram-groups/submission-25.py\">anagram-groups #25–26</a><span class=\"badge crash\">2× Crash</span> 13.11. · latent: die Methode heißt <code>values()</code>, wie schon bei Top K #23</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/anagram-groups/submission-27.py\">anagram-groups #27</a><span class=\"badge pass\">ok</span> 13.11.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/is-palindrome/submission-24.py\">is-palindrome #24</a><span class=\"badge crash\">Crash</span> 13.11. · latent: <code>small()</code> gibt es nicht, gemeint ist <code>lower()</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/submission-40.py\">top-k-elements-in-list #40</a><span class=\"badge crash\">Crash</span> 20.11. · Dicts haben kein <code>remove</code>: <code>del counter[m]</code> (#41) oder <code>counter.pop(m)</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/submission-41.py\">top-k-elements-in-list #41</a><span class=\"badge pass\">ok</span> 20.11.</li></ul>",
+   "last_evidence": "2026-11-20T00:01:49+00:00"
   },
   {
    "id": "buy-sell-running-min",
@@ -997,7 +1009,8 @@
    ],
    "evidence": [
     "car-fleet#0-6",
-    "car-fleet#7"
+    "car-fleet#7",
+    "car-fleet#9-10"
    ],
    "tags": [
     "ncd::fehler::problem-model",
@@ -1007,11 +1020,11 @@
     "stack"
    ],
    "front_md": "Car Fleet: Statt die Autos Schritt für Schritt fahren zu lassen, was rechnest du für jedes Auto aus? In welcher Reihenfolge gehst du die Autos durch, und wann beginnt eine neue Flotte?",
-   "back_md": "Die **Ankunftszeit** ohne Hindernis: `(target - p) / s`.\n\nDie Autos gehst du **von vorn nach hinten** durch, sortiert nach Position absteigend, als Paare: `sorted(zip(position, speed), reverse=True)`. Ein Auto, das später ankommen würde als die Flotte direkt vor ihm, kann sie nicht einholen und bildet eine **neue Flotte**. Kommt es früher oder gleichzeitig an, holt es sie ein und fährt in ihr mit.\n\n```python\nfleets, slowest = 0, 0\nfor p, s in sorted(zip(position, speed), reverse=True):\n    t = (target - p) / s\n    if t > slowest:\n        fleets += 1\n        slowest = t\nreturn fleets\n```\n\nBeispiel: `target = 12`, Positionen 10, 8, 5, 3, 0 mit Zeiten 1, 1, 7, 3, 12 → neue Flotten bei 10, 5 und 0, also 3.\n\nDeine Versuche #0–6 simulierten Schritt für Schritt und scheiterten an Indizes (`i+1` am Ende, Löschen beim Durchlaufen). In #3–5 wurden außerdem `position` und `speed` **einzeln** sortiert, dabei gehen die Paare verloren. #7 ✔",
+   "back_md": "Die **Ankunftszeit** ohne Hindernis: `(target - p) / s`.\n\nDie Autos gehst du **von vorn nach hinten** durch, sortiert nach Position absteigend, als Paare: `sorted(zip(position, speed), reverse=True)`. Ein Auto, das später ankommen würde als die Flotte direkt vor ihm, kann sie nicht einholen und bildet eine **neue Flotte**. Kommt es früher oder gleichzeitig an, holt es sie ein und fährt in ihr mit.\n\n```python\nfleets, slowest = 0, 0\nfor p, s in sorted(zip(position, speed), reverse=True):\n    t = (target - p) / s\n    if t > slowest:\n        fleets += 1\n        slowest = t\nreturn fleets\n```\n\nBeispiel: `target = 12`, Positionen 10, 8, 5, 3, 0 mit Zeiten 1, 1, 7, 3, 12 → neue Flotten bei 10, 5 und 0, also 3.\n\nDeine Versuche #0–6 simulierten Schritt für Schritt und scheiterten an Indizes (`i+1` am Ende, Löschen beim Durchlaufen). In #3–5 wurden außerdem `position` und `speed` **einzeln** sortiert, dabei gehen die Paare verloren. #7 ✔\n\nAm 20.11. dann wieder eine Simulation (#9–10, 4 statt 3), obwohl die Ankunftszeiten in #7 schon funktioniert hatten.",
    "front_html": "<p>Car Fleet: Statt die Autos Schritt für Schritt fahren zu lassen, was rechnest du für jedes Auto aus? In welcher Reihenfolge gehst du die Autos durch, und wann beginnt eine neue Flotte?</p>",
-   "back_html": "<p>Die <strong>Ankunftszeit</strong> ohne Hindernis: <code>(target - p) / s</code>.</p>\n<p>Die Autos gehst du <strong>von vorn nach hinten</strong> durch, sortiert nach Position absteigend, als Paare: <code>sorted(zip(position, speed), reverse=True)</code>. Ein Auto, das später ankommen würde als die Flotte direkt vor ihm, kann sie nicht einholen und bildet eine <strong>neue Flotte</strong>. Kommt es früher oder gleichzeitig an, holt es sie ein und fährt in ihr mit.</p>\n<div class=\"codehilite\"><pre><span></span><code><span class=\"n\">fleets</span><span class=\"p\">,</span> <span class=\"n\">slowest</span> <span class=\"o\">=</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"mi\">0</span>\n<span class=\"k\">for</span> <span class=\"n\">p</span><span class=\"p\">,</span> <span class=\"n\">s</span> <span class=\"ow\">in</span> <span class=\"nb\">sorted</span><span class=\"p\">(</span><span class=\"nb\">zip</span><span class=\"p\">(</span><span class=\"n\">position</span><span class=\"p\">,</span> <span class=\"n\">speed</span><span class=\"p\">),</span> <span class=\"n\">reverse</span><span class=\"o\">=</span><span class=\"kc\">True</span><span class=\"p\">):</span>\n    <span class=\"n\">t</span> <span class=\"o\">=</span> <span class=\"p\">(</span><span class=\"n\">target</span> <span class=\"o\">-</span> <span class=\"n\">p</span><span class=\"p\">)</span> <span class=\"o\">/</span> <span class=\"n\">s</span>\n    <span class=\"k\">if</span> <span class=\"n\">t</span> <span class=\"o\">&gt;</span> <span class=\"n\">slowest</span><span class=\"p\">:</span>\n        <span class=\"n\">fleets</span> <span class=\"o\">+=</span> <span class=\"mi\">1</span>\n        <span class=\"n\">slowest</span> <span class=\"o\">=</span> <span class=\"n\">t</span>\n<span class=\"k\">return</span> <span class=\"n\">fleets</span>\n</code></pre></div>\n\n<p>Beispiel: <code>target = 12</code>, Positionen 10, 8, 5, 3, 0 mit Zeiten 1, 1, 7, 3, 12 → neue Flotten bei 10, 5 und 0, also 3.</p>\n<p>Deine Versuche #0–6 simulierten Schritt für Schritt und scheiterten an Indizes (<code>i+1</code> am Ende, Löschen beim Durchlaufen). In #3–5 wurden außerdem <code>position</code> und <code>speed</code> <strong>einzeln</strong> sortiert, dabei gehen die Paare verloren. #7 ✔</p>",
-   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-0.py\">car-fleet #0–6</a><span class=\"badge crash\">7× Crash</span> 18.11. · Schritt-für-Schritt-Simulation; #7 vergleicht stattdessen die Ankunftszeiten</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-7.py\">car-fleet #7</a><span class=\"badge pass\">ok</span> 18.11.</li></ul>",
-   "last_evidence": "2026-11-18T23:29:40+00:00"
+   "back_html": "<p>Die <strong>Ankunftszeit</strong> ohne Hindernis: <code>(target - p) / s</code>.</p>\n<p>Die Autos gehst du <strong>von vorn nach hinten</strong> durch, sortiert nach Position absteigend, als Paare: <code>sorted(zip(position, speed), reverse=True)</code>. Ein Auto, das später ankommen würde als die Flotte direkt vor ihm, kann sie nicht einholen und bildet eine <strong>neue Flotte</strong>. Kommt es früher oder gleichzeitig an, holt es sie ein und fährt in ihr mit.</p>\n<div class=\"codehilite\"><pre><span></span><code><span class=\"n\">fleets</span><span class=\"p\">,</span> <span class=\"n\">slowest</span> <span class=\"o\">=</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"mi\">0</span>\n<span class=\"k\">for</span> <span class=\"n\">p</span><span class=\"p\">,</span> <span class=\"n\">s</span> <span class=\"ow\">in</span> <span class=\"nb\">sorted</span><span class=\"p\">(</span><span class=\"nb\">zip</span><span class=\"p\">(</span><span class=\"n\">position</span><span class=\"p\">,</span> <span class=\"n\">speed</span><span class=\"p\">),</span> <span class=\"n\">reverse</span><span class=\"o\">=</span><span class=\"kc\">True</span><span class=\"p\">):</span>\n    <span class=\"n\">t</span> <span class=\"o\">=</span> <span class=\"p\">(</span><span class=\"n\">target</span> <span class=\"o\">-</span> <span class=\"n\">p</span><span class=\"p\">)</span> <span class=\"o\">/</span> <span class=\"n\">s</span>\n    <span class=\"k\">if</span> <span class=\"n\">t</span> <span class=\"o\">&gt;</span> <span class=\"n\">slowest</span><span class=\"p\">:</span>\n        <span class=\"n\">fleets</span> <span class=\"o\">+=</span> <span class=\"mi\">1</span>\n        <span class=\"n\">slowest</span> <span class=\"o\">=</span> <span class=\"n\">t</span>\n<span class=\"k\">return</span> <span class=\"n\">fleets</span>\n</code></pre></div>\n\n<p>Beispiel: <code>target = 12</code>, Positionen 10, 8, 5, 3, 0 mit Zeiten 1, 1, 7, 3, 12 → neue Flotten bei 10, 5 und 0, also 3.</p>\n<p>Deine Versuche #0–6 simulierten Schritt für Schritt und scheiterten an Indizes (<code>i+1</code> am Ende, Löschen beim Durchlaufen). In #3–5 wurden außerdem <code>position</code> und <code>speed</code> <strong>einzeln</strong> sortiert, dabei gehen die Paare verloren. #7 ✔</p>\n<p>Am 20.11. dann wieder eine Simulation (#9–10, 4 statt 3), obwohl die Ankunftszeiten in #7 schon funktioniert hatten.</p>",
+   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-0.py\">car-fleet #0–6</a><span class=\"badge crash\">7× Crash</span> 18.11. · Schritt-für-Schritt-Simulation; #7 vergleicht stattdessen die Ankunftszeiten</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-7.py\">car-fleet #7</a><span class=\"badge pass\">ok</span> 18.11.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-9.py\">car-fleet #9–10</a><span class=\"badge fail\">2× falsch</span> 20.11. · wieder Schritt-für-Schritt-Simulation, obwohl #7 mit Ankunftszeiten bestand → 4 statt 3</li></ul>",
+   "last_evidence": "2026-11-20T11:52:40+00:00"
   },
   {
    "id": "ceil-division",
@@ -1355,6 +1368,7 @@
    ],
    "problems": [
     "eating-bananas",
+    "longest-consecutive-sequence",
     "longest-repeating-substring-with-replacement",
     "longest-substring-without-duplicates",
     "max-water-container",
@@ -1366,12 +1380,14 @@
     "max-water-container#1-2",
     "longest-substring-without-duplicates#12",
     "eating-bananas#0-1",
-    "top-k-elements-in-list#17-18"
+    "top-k-elements-in-list#17-18",
+    "longest-consecutive-sequence#25"
    ],
    "tags": [
     "loops",
     "ncd::fehler::init-scope",
     "ncd::problem::eating-bananas",
+    "ncd::problem::longest-consecutive-sequence",
     "ncd::problem::longest-repeating-substring-with-replacement",
     "ncd::problem::longest-substring-without-duplicates",
     "ncd::problem::max-water-container",
@@ -1379,11 +1395,11 @@
     "ncd::typ::concept"
    ],
    "front_md": "Woran entscheidest du, ob eine Initialisierung **vor** oder **in** die Schleife gehört? Und was braucht eine `while`-Schleife, das eine `for`-Schleife nicht braucht?",
-   "back_md": "- Gilt der Wert über alle Runden (Ergebnis, `seen`-Set eines Sliding Window)? → **vor** die Schleife\n- Beginnt er in jeder Runde neu (innerer Pointer bei Brute Force)? → **in** die Schleife\n- `while` setzt nichts selbst: der Laufindex muss vorher stehen. `for` setzt seine Variable in jeder Runde neu.\n\nDeine Fälle:\n\n- `while i < len(s):` ohne `i = 0` (Longest Repeating #0) und beim Umbau von `for` auf `while` bei Container With Most Water (#5) → NameError\n- Heimtückischer: `while i < k:` ohne `i = 0`, aber vorher lief `for i in nums` (Top K #17–18, 9.11.). `i` hat noch den letzten Wert aus `nums`, also kein NameError. Bei `[1, 2, 2, 3, 3, 3]` ist `i = 3`, `3 < 2` ist falsch, das Ergebnis ist leer\n- `p_l = len(heights) - 1` vor der `for`-Schleife: ab dem zweiten `i` läuft die innere Schleife nie wieder (#1–2)\n- `seen = set()` und `sub_len = 0` **in** der Schleife: das Fenster ist nie länger als 1 (Longest Substring #12)\n- `needed_t = 0` **in** der Schleife über die Stapel: gezählt wird nur der letzte (Koko #0–1)\n\nDeine Frage dazu: „wird bei for i dann zurückgesetzt bei i + 1 ?“ Nur die Schleifenvariable selbst. Alles andere behält seinen Wert, bis du es neu setzt.",
+   "back_md": "- Gilt der Wert über alle Runden (Ergebnis, `seen`-Set eines Sliding Window)? → **vor** die Schleife\n- Beginnt er in jeder Runde neu (innerer Pointer bei Brute Force)? → **in** die Schleife\n- `while` setzt nichts selbst: der Laufindex muss vorher stehen. `for` setzt seine Variable in jeder Runde neu.\n\nDeine Fälle:\n\n- `while i < len(s):` ohne `i = 0` (Longest Repeating #0) und beim Umbau von `for` auf `while` bei Container With Most Water (#5) → NameError. Am 20.11. `length += 1`, ohne dass `length` je gesetzt wurde → UnboundLocalError (Longest Consecutive #25)\n- Heimtückischer: `while i < k:` ohne `i = 0`, aber vorher lief `for i in nums` (Top K #17–18, 9.11.). `i` hat noch den letzten Wert aus `nums`, also kein NameError. Bei `[1, 2, 2, 3, 3, 3]` ist `i = 3`, `3 < 2` ist falsch, das Ergebnis ist leer\n- `p_l = len(heights) - 1` vor der `for`-Schleife: ab dem zweiten `i` läuft die innere Schleife nie wieder (#1–2)\n- `seen = set()` und `sub_len = 0` **in** der Schleife: das Fenster ist nie länger als 1 (Longest Substring #12)\n- `needed_t = 0` **in** der Schleife über die Stapel: gezählt wird nur der letzte (Koko #0–1)\n\nDeine Frage dazu: „wird bei for i dann zurückgesetzt bei i + 1 ?“ Nur die Schleifenvariable selbst. Alles andere behält seinen Wert, bis du es neu setzt.",
    "front_html": "<p>Woran entscheidest du, ob eine Initialisierung <strong>vor</strong> oder <strong>in</strong> die Schleife gehört? Und was braucht eine <code>while</code>-Schleife, das eine <code>for</code>-Schleife nicht braucht?</p>",
-   "back_html": "<ul>\n<li>Gilt der Wert über alle Runden (Ergebnis, <code>seen</code>-Set eines Sliding Window)? → <strong>vor</strong> die Schleife</li>\n<li>Beginnt er in jeder Runde neu (innerer Pointer bei Brute Force)? → <strong>in</strong> die Schleife</li>\n<li><code>while</code> setzt nichts selbst: der Laufindex muss vorher stehen. <code>for</code> setzt seine Variable in jeder Runde neu.</li>\n</ul>\n<p>Deine Fälle:</p>\n<ul>\n<li><code>while i &lt; len(s):</code> ohne <code>i = 0</code> (Longest Repeating #0) und beim Umbau von <code>for</code> auf <code>while</code> bei Container With Most Water (#5) → NameError</li>\n<li>Heimtückischer: <code>while i &lt; k:</code> ohne <code>i = 0</code>, aber vorher lief <code>for i in nums</code> (Top K #17–18, 9.11.). <code>i</code> hat noch den letzten Wert aus <code>nums</code>, also kein NameError. Bei <code>[1, 2, 2, 3, 3, 3]</code> ist <code>i = 3</code>, <code>3 &lt; 2</code> ist falsch, das Ergebnis ist leer</li>\n<li><code>p_l = len(heights) - 1</code> vor der <code>for</code>-Schleife: ab dem zweiten <code>i</code> läuft die innere Schleife nie wieder (#1–2)</li>\n<li><code>seen = set()</code> und <code>sub_len = 0</code> <strong>in</strong> der Schleife: das Fenster ist nie länger als 1 (Longest Substring #12)</li>\n<li><code>needed_t = 0</code> <strong>in</strong> der Schleife über die Stapel: gezählt wird nur der letzte (Koko #0–1)</li>\n</ul>\n<p>Deine Frage dazu: „wird bei for i dann zurückgesetzt bei i + 1 ?“ Nur die Schleifenvariable selbst. Alles andere behält seinen Wert, bis du es neu setzt.</p>",
-   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-repeating-substring-with-replacement/submission-0.py\">longest-repeating-substring-with-replacement #0</a><span class=\"badge crash\">Crash</span> 26.10. · <code>i</code> nie gesetzt → NameError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/max-water-container/submission-5.py\">max-water-container #5</a><span class=\"badge crash\">Crash</span> 24.10. · Umbau von <code>for i in range(...)</code> zu <code>while</code>, <code>i = 0</code> fehlt → NameError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/max-water-container/submission-1.py\">max-water-container #1–2</a><span class=\"badge crash\">Crash</span><span class=\"badge fail\">falsch</span> 24.10. · <code>p_l</code> wird nur einmal gesetzt; ab dem zweiten <code>i</code> läuft die innere Schleife nie wieder. #3 setzt ihn pro <code>i</code> neu</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-12.py\">longest-substring-without-duplicates #12</a><span class=\"badge fail\">falsch</span> 27.10. · Set und Länge werden in jeder Runde neu angelegt → nie mehr als 1; #13 zieht sie vor die Schleife</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/eating-bananas/submission-0.py\">eating-bananas #0–1</a><span class=\"badge crash\">Crash</span><span class=\"badge fail\">falsch</span> 31.10. · <code>needed_t = 0</code> in der Schleife: am Ende zählt nur der letzte Stapel; #2 zieht es vor die Schleife</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/submission-17.py\">top-k-elements-in-list #17–18</a><span class=\"badge fail\">2× falsch</span> 09.11. · kein <code>i = 0</code>: <code>i</code> hat noch den letzten Wert aus <code>for i in nums</code> (bei <code>[1, 2, 2, 3, 3, 3]</code> die 3), <code>3 &lt; 2</code> ist falsch → <code>[]</code>. #19 setzt <code>i = 0</code></li></ul>",
-   "last_evidence": "2026-11-09T20:57:25+00:00"
+   "back_html": "<ul>\n<li>Gilt der Wert über alle Runden (Ergebnis, <code>seen</code>-Set eines Sliding Window)? → <strong>vor</strong> die Schleife</li>\n<li>Beginnt er in jeder Runde neu (innerer Pointer bei Brute Force)? → <strong>in</strong> die Schleife</li>\n<li><code>while</code> setzt nichts selbst: der Laufindex muss vorher stehen. <code>for</code> setzt seine Variable in jeder Runde neu.</li>\n</ul>\n<p>Deine Fälle:</p>\n<ul>\n<li><code>while i &lt; len(s):</code> ohne <code>i = 0</code> (Longest Repeating #0) und beim Umbau von <code>for</code> auf <code>while</code> bei Container With Most Water (#5) → NameError. Am 20.11. <code>length += 1</code>, ohne dass <code>length</code> je gesetzt wurde → UnboundLocalError (Longest Consecutive #25)</li>\n<li>Heimtückischer: <code>while i &lt; k:</code> ohne <code>i = 0</code>, aber vorher lief <code>for i in nums</code> (Top K #17–18, 9.11.). <code>i</code> hat noch den letzten Wert aus <code>nums</code>, also kein NameError. Bei <code>[1, 2, 2, 3, 3, 3]</code> ist <code>i = 3</code>, <code>3 &lt; 2</code> ist falsch, das Ergebnis ist leer</li>\n<li><code>p_l = len(heights) - 1</code> vor der <code>for</code>-Schleife: ab dem zweiten <code>i</code> läuft die innere Schleife nie wieder (#1–2)</li>\n<li><code>seen = set()</code> und <code>sub_len = 0</code> <strong>in</strong> der Schleife: das Fenster ist nie länger als 1 (Longest Substring #12)</li>\n<li><code>needed_t = 0</code> <strong>in</strong> der Schleife über die Stapel: gezählt wird nur der letzte (Koko #0–1)</li>\n</ul>\n<p>Deine Frage dazu: „wird bei for i dann zurückgesetzt bei i + 1 ?“ Nur die Schleifenvariable selbst. Alles andere behält seinen Wert, bis du es neu setzt.</p>",
+   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-repeating-substring-with-replacement/submission-0.py\">longest-repeating-substring-with-replacement #0</a><span class=\"badge crash\">Crash</span> 26.10. · <code>i</code> nie gesetzt → NameError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/max-water-container/submission-5.py\">max-water-container #5</a><span class=\"badge crash\">Crash</span> 24.10. · Umbau von <code>for i in range(...)</code> zu <code>while</code>, <code>i = 0</code> fehlt → NameError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/max-water-container/submission-1.py\">max-water-container #1–2</a><span class=\"badge crash\">Crash</span><span class=\"badge fail\">falsch</span> 24.10. · <code>p_l</code> wird nur einmal gesetzt; ab dem zweiten <code>i</code> läuft die innere Schleife nie wieder. #3 setzt ihn pro <code>i</code> neu</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-12.py\">longest-substring-without-duplicates #12</a><span class=\"badge fail\">falsch</span> 27.10. · Set und Länge werden in jeder Runde neu angelegt → nie mehr als 1; #13 zieht sie vor die Schleife</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/eating-bananas/submission-0.py\">eating-bananas #0–1</a><span class=\"badge crash\">Crash</span><span class=\"badge fail\">falsch</span> 31.10. · <code>needed_t = 0</code> in der Schleife: am Ende zählt nur der letzte Stapel; #2 zieht es vor die Schleife</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/submission-17.py\">top-k-elements-in-list #17–18</a><span class=\"badge fail\">2× falsch</span> 09.11. · kein <code>i = 0</code>: <code>i</code> hat noch den letzten Wert aus <code>for i in nums</code> (bei <code>[1, 2, 2, 3, 3, 3]</code> die 3), <code>3 &lt; 2</code> ist falsch → <code>[]</code>. #19 setzt <code>i = 0</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-consecutive-sequence/submission-25.py\">longest-consecutive-sequence #25</a><span class=\"badge crash\">Crash</span> 20.11. · <code>length</code> nie gesetzt → UnboundLocalError; #26 setzt es</li></ul>",
+   "last_evidence": "2026-11-20T09:39:10+00:00"
   },
   {
    "id": "iterate-index-value",
@@ -1453,7 +1469,8 @@
    "evidence": [
     "longest-substring-without-duplicates#0-2",
     "longest-repeating-substring-with-replacement#3-6",
-    "longest-consecutive-sequence#22"
+    "longest-consecutive-sequence#22",
+    "longest-consecutive-sequence#26-29"
    ],
    "tags": [
     "ncd::fehler::last-window",
@@ -1464,11 +1481,11 @@
     "sliding-window"
    ],
    "front_md": "Sliding Window: Du aktualisierst `max_len` nur dann, wenn das Fenster bricht (Duplikat gefunden, Ersetzungen aufgebraucht). Welche Eingaben gehen schief?",
-   "back_md": "Alle, bei denen das beste Fenster **bis zum Ende** reicht: Dort bricht nichts mehr, also wird es nie gewertet. Bei `\"abc\"` kommt 0 heraus.\n\nRegel: `max_len` nach **jeder** Erweiterung aktualisieren, nicht im Abbruchzweig.\n\nBei dir am 26.10. zweimal, am 16.11. ein drittes Mal:\n\n- Longest Substring #0–2: `max_len` nur im `else`; #3 ergänzt die Zeile nach der Schleife\n- Longest Repeating Character Replacement #3–6: gewertet nur bei `k_sub == 0`; bei `\"XYYX\"`, k = 2 reicht das Fenster der Länge 4 bis ans Ende und geht verloren\n- Longest Consecutive #22: `length = max(...)` in der while-Schleife, eine Sequenz der Länge 1 wird nie gewertet",
+   "back_md": "Alle, bei denen das beste Fenster **bis zum Ende** reicht: Dort bricht nichts mehr, also wird es nie gewertet. Bei `\"abc\"` kommt 0 heraus.\n\nRegel: `max_len` nach **jeder** Erweiterung aktualisieren, nicht im Abbruchzweig.\n\nBei dir am 26.10. zweimal, am 16.11. ein drittes Mal:\n\n- Longest Substring #0–2: `max_len` nur im `else`; #3 ergänzt die Zeile nach der Schleife\n- Longest Repeating Character Replacement #3–6: gewertet nur bei `k_sub == 0`; bei `\"XYYX\"`, k = 2 reicht das Fenster der Länge 4 bis ans Ende und geht verloren\n- Longest Consecutive #22: `length = max(...)` in der while-Schleife, eine Sequenz der Länge 1 wird nie gewertet\n- Longest Consecutive #26–29 (20.11.): `max_length = max(...)` wieder in der while-Schleife, dazu mit `sub_length`, das immer 0 bleibt. #30 rechnet das Maximum nach der Schleife mit `length`",
    "front_html": "<p>Sliding Window: Du aktualisierst <code>max_len</code> nur dann, wenn das Fenster bricht (Duplikat gefunden, Ersetzungen aufgebraucht). Welche Eingaben gehen schief?</p>",
-   "back_html": "<p>Alle, bei denen das beste Fenster <strong>bis zum Ende</strong> reicht: Dort bricht nichts mehr, also wird es nie gewertet. Bei <code>\"abc\"</code> kommt 0 heraus.</p>\n<p>Regel: <code>max_len</code> nach <strong>jeder</strong> Erweiterung aktualisieren, nicht im Abbruchzweig.</p>\n<p>Bei dir am 26.10. zweimal, am 16.11. ein drittes Mal:</p>\n<ul>\n<li>Longest Substring #0–2: <code>max_len</code> nur im <code>else</code>; #3 ergänzt die Zeile nach der Schleife</li>\n<li>Longest Repeating Character Replacement #3–6: gewertet nur bei <code>k_sub == 0</code>; bei <code>\"XYYX\"</code>, k = 2 reicht das Fenster der Länge 4 bis ans Ende und geht verloren</li>\n<li>Longest Consecutive #22: <code>length = max(...)</code> in der while-Schleife, eine Sequenz der Länge 1 wird nie gewertet</li>\n</ul>",
-   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-0.py\">longest-substring-without-duplicates #0–2</a><span class=\"badge fail\">3× falsch</span> 26.10. · Maximum nur im <code>else</code>-Zweig; ohne Duplikat am Ende zählt das letzte Fenster nie. #3 ergänzt die Zeile nach der Schleife</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-repeating-substring-with-replacement/submission-3.py\">longest-repeating-substring-with-replacement #3–6</a><span class=\"badge fail\">3× falsch</span> 26.10. · gewertet wird nur, wenn die Ersetzungen ausgehen; reicht das Fenster bis zum Stringende (<code>XYYX</code>, k = 2: Länge 4), geht es verloren</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-consecutive-sequence/submission-22.py\">longest-consecutive-sequence #22</a><span class=\"badge fail\">falsch</span> 16.11. · Maximum nur in der while-Schleife: Sequenzen der Länge 1 werden nie gezählt</li></ul>",
-   "last_evidence": "2026-11-16T23:16:20+00:00"
+   "back_html": "<p>Alle, bei denen das beste Fenster <strong>bis zum Ende</strong> reicht: Dort bricht nichts mehr, also wird es nie gewertet. Bei <code>\"abc\"</code> kommt 0 heraus.</p>\n<p>Regel: <code>max_len</code> nach <strong>jeder</strong> Erweiterung aktualisieren, nicht im Abbruchzweig.</p>\n<p>Bei dir am 26.10. zweimal, am 16.11. ein drittes Mal:</p>\n<ul>\n<li>Longest Substring #0–2: <code>max_len</code> nur im <code>else</code>; #3 ergänzt die Zeile nach der Schleife</li>\n<li>Longest Repeating Character Replacement #3–6: gewertet nur bei <code>k_sub == 0</code>; bei <code>\"XYYX\"</code>, k = 2 reicht das Fenster der Länge 4 bis ans Ende und geht verloren</li>\n<li>Longest Consecutive #22: <code>length = max(...)</code> in der while-Schleife, eine Sequenz der Länge 1 wird nie gewertet</li>\n<li>Longest Consecutive #26–29 (20.11.): <code>max_length = max(...)</code> wieder in der while-Schleife, dazu mit <code>sub_length</code>, das immer 0 bleibt. #30 rechnet das Maximum nach der Schleife mit <code>length</code></li>\n</ul>",
+   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-0.py\">longest-substring-without-duplicates #0–2</a><span class=\"badge fail\">3× falsch</span> 26.10. · Maximum nur im <code>else</code>-Zweig; ohne Duplikat am Ende zählt das letzte Fenster nie. #3 ergänzt die Zeile nach der Schleife</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-repeating-substring-with-replacement/submission-3.py\">longest-repeating-substring-with-replacement #3–6</a><span class=\"badge fail\">3× falsch</span> 26.10. · gewertet wird nur, wenn die Ersetzungen ausgehen; reicht das Fenster bis zum Stringende (<code>XYYX</code>, k = 2: Länge 4), geht es verloren</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-consecutive-sequence/submission-22.py\">longest-consecutive-sequence #22</a><span class=\"badge fail\">falsch</span> 16.11. · Maximum nur in der while-Schleife: Sequenzen der Länge 1 werden nie gezählt</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-consecutive-sequence/submission-26.py\">longest-consecutive-sequence #26–29</a><span class=\"badge fail\">3× falsch</span> 20.11. · Maximum außerdem nur in der while-Schleife; #30 zieht es dahinter</li></ul>",
+   "last_evidence": "2026-11-20T09:40:58+00:00"
   },
   {
    "id": "list-index-first",
@@ -1523,9 +1540,9 @@
     "python"
    ],
    "front_md": "Zwei Fragen aus deinem eigenen Code-Kommentar:\n\n1. Wie erzeugst du eine Liste der Länge `n` voller Einsen?\n2. Wie läufst du die Indizes **rückwärts** von `n - 1` bis `0`?",
-   "back_md": "1. `[1] * n`\n2. `for i in range(n - 1, -1, -1):`. Das Ende ist exklusiv, deshalb `-1` als Stopp, damit die `0` noch drankommt. Alternative: `for i in reversed(range(n)):`\n\nAm 1.11. bei Daily Temperatures hast du `[0] * len(temperatures)` richtig geschrieben und dazu notiert: „anlegen von arrays einer bestimmten länge vergesse ich immer“.\n\nVorsicht bei 2D: `[[0] * m] * n` erzeugt n Verweise auf **dieselbe** Zeile. Richtig ist `[[0] * m for _ in range(n)]`.",
+   "back_md": "1. `[1] * n`\n2. `for i in range(n - 1, -1, -1):`. Das Ende ist exklusiv, deshalb `-1` als Stopp, damit die `0` noch drankommt. Alternative: `for i in reversed(range(n)):`\n\nAm 1.11. bei Daily Temperatures hast du `[0] * len(temperatures)` richtig geschrieben und dazu notiert: „anlegen von arrays einer bestimmten länge vergesse ich immer“.\n\nVorsicht bei 2D: `[[0] * m] * n` erzeugt n Verweise auf **dieselbe** Zeile. Richtig ist `[[0] * m for _ in range(n)]`.\n\nAm 20.11. hast du bei Products of Array wieder gefragt: „wie ging es mit reversed?“ So: `for i in reversed(range(n)):`",
    "front_html": "<p>Zwei Fragen aus deinem eigenen Code-Kommentar:</p>\n<ol>\n<li>Wie erzeugst du eine Liste der Länge <code>n</code> voller Einsen?</li>\n<li>Wie läufst du die Indizes <strong>rückwärts</strong> von <code>n - 1</code> bis <code>0</code>?</li>\n</ol>",
-   "back_html": "<ol>\n<li><code>[1] * n</code></li>\n<li><code>for i in range(n - 1, -1, -1):</code>. Das Ende ist exklusiv, deshalb <code>-1</code> als Stopp, damit die <code>0</code> noch drankommt. Alternative: <code>for i in reversed(range(n)):</code></li>\n</ol>\n<p>Am 1.11. bei Daily Temperatures hast du <code>[0] * len(temperatures)</code> richtig geschrieben und dazu notiert: „anlegen von arrays einer bestimmten länge vergesse ich immer“.</p>\n<p>Vorsicht bei 2D: <code>[[0] * m] * n</code> erzeugt n Verweise auf <strong>dieselbe</strong> Zeile. Richtig ist <code>[[0] * m for _ in range(n)]</code>.</p>",
+   "back_html": "<ol>\n<li><code>[1] * n</code></li>\n<li><code>for i in range(n - 1, -1, -1):</code>. Das Ende ist exklusiv, deshalb <code>-1</code> als Stopp, damit die <code>0</code> noch drankommt. Alternative: <code>for i in reversed(range(n)):</code></li>\n</ol>\n<p>Am 1.11. bei Daily Temperatures hast du <code>[0] * len(temperatures)</code> richtig geschrieben und dazu notiert: „anlegen von arrays einer bestimmten länge vergesse ich immer“.</p>\n<p>Vorsicht bei 2D: <code>[[0] * m] * n</code> erzeugt n Verweise auf <strong>dieselbe</strong> Zeile. Richtig ist <code>[[0] * m for _ in range(n)]</code>.</p>\n<p>Am 20.11. hast du bei Products of Array wieder gefragt: „wie ging es mit reversed?“ So: <code>for i in reversed(range(n)):</code></p>",
    "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/products-of-array-discluding-self/submission-2.py\">products-of-array-discluding-self #2</a><span class=\"badge fail\">falsch</span> 17.10. · <code>erwartet [48, 24, 12, 8], bekommen []</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/daily-temperatures/submission-4.py\">daily-temperatures #4</a><span class=\"badge pass\">ok</span> 01.11.</li></ul>",
    "last_evidence": "2026-10-17T08:25:25+00:00"
   },
@@ -1911,7 +1928,8 @@
     "buy-and-sell-crypto",
     "car-fleet",
     "longest-substring-without-duplicates",
-    "max-water-container"
+    "max-water-container",
+    "products-of-array-discluding-self"
    ],
    "evidence": [
     "max-water-container#1",
@@ -1927,7 +1945,10 @@
     "longest-substring-without-duplicates#25",
     "longest-substring-without-duplicates#26",
     "car-fleet#0",
-    "car-fleet#1"
+    "car-fleet#1",
+    "products-of-array-discluding-self#10",
+    "products-of-array-discluding-self#11",
+    "products-of-array-discluding-self#12"
    ],
    "tags": [
     "loops",
@@ -1936,15 +1957,16 @@
     "ncd::problem::car-fleet",
     "ncd::problem::longest-substring-without-duplicates",
     "ncd::problem::max-water-container",
+    "ncd::problem::products-of-array-discluding-self",
     "ncd::typ::gotcha",
     "python"
    ],
    "front_md": "Was passiert bei `for i in range(prices):`, wenn `prices` eine Liste ist? Was war gemeint?",
-   "back_md": "`TypeError: 'list' object cannot be interpreted as an integer`. `range` braucht eine **Zahl**, keine Liste.\n\nGemeint waren die Indizes: `range(len(prices))`. Brauchst du Index und Wert, dann `for i, p in enumerate(prices):`.\n\nBei dir: `range(heights)` bei Container With Most Water (#1, 24.10.) und `range(prices)` bei Buy and Sell (#5 am 6.11., #7 am 13.11., #11 und #13 am 16.11.). Dazwischen `range(enumerate(prices))` (#12): `enumerate` liefert Paare, auch das ist keine Zahl. #14 mit `range(len(prices))` ✔ Am 17.11. dann `range(s)` mit einem String (Longest Substring #25). Am 18.11. `range(position)` (Car Fleet #0).",
+   "back_md": "`TypeError: 'list' object cannot be interpreted as an integer`. `range` braucht eine **Zahl**, keine Liste.\n\nGemeint waren die Indizes: `range(len(prices))`. Brauchst du Index und Wert, dann `for i, p in enumerate(prices):`.\n\nBei dir: `range(heights)` bei Container With Most Water (#1, 24.10.) und `range(prices)` bei Buy and Sell (#5 am 6.11., #7 am 13.11., #11 und #13 am 16.11.). Dazwischen `range(enumerate(prices))` (#12): `enumerate` liefert Paare, auch das ist keine Zahl. #14 mit `range(len(prices))` ✔ Am 17.11. dann `range(s)` mit einem String (Longest Substring #25). Am 18.11. `range(position)` (Car Fleet #0). Am 20.11. zweimal hintereinander, `range(nums)` und `range(result)` (Products of Array #10–11).",
    "front_html": "<p>Was passiert bei <code>for i in range(prices):</code>, wenn <code>prices</code> eine Liste ist? Was war gemeint?</p>",
-   "back_html": "<p><code>TypeError: 'list' object cannot be interpreted as an integer</code>. <code>range</code> braucht eine <strong>Zahl</strong>, keine Liste.</p>\n<p>Gemeint waren die Indizes: <code>range(len(prices))</code>. Brauchst du Index und Wert, dann <code>for i, p in enumerate(prices):</code>.</p>\n<p>Bei dir: <code>range(heights)</code> bei Container With Most Water (#1, 24.10.) und <code>range(prices)</code> bei Buy and Sell (#5 am 6.11., #7 am 13.11., #11 und #13 am 16.11.). Dazwischen <code>range(enumerate(prices))</code> (#12): <code>enumerate</code> liefert Paare, auch das ist keine Zahl. #14 mit <code>range(len(prices))</code> ✔ Am 17.11. dann <code>range(s)</code> mit einem String (Longest Substring #25). Am 18.11. <code>range(position)</code> (Car Fleet #0).</p>",
-   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/max-water-container/submission-1.py\">max-water-container #1</a><span class=\"badge crash\">Crash</span> 24.10. · <code>range</code> braucht eine Zahl: <code>range(len(heights))</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/max-water-container/submission-2.py\">max-water-container #2</a><span class=\"badge fail\">falsch</span> 24.10. · <code>erwartet 36, bekommen 1</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-5.py\">buy-and-sell-crypto #5</a><span class=\"badge crash\">Crash</span> 06.11. · <code>range</code> braucht eine Zahl, wie bei Container With Most Water #1 am 24.10.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-6.py\">buy-and-sell-crypto #6</a><span class=\"badge pass\">ok</span> 06.11.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-7.py\">buy-and-sell-crypto #7</a><span class=\"badge crash\">Crash</span> 13.11. · zum dritten Mal <code>range</code> mit einer Liste</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-8.py\">buy-and-sell-crypto #8</a><span class=\"badge fail\">falsch</span> 13.11. · <code>p_l = i + 1</code> ist wirkungslos, <code>for</code> setzt <code>p_l</code> wieder ab 0 → frühere Tage zählen als Verkauf (9 statt 6); #9: <code>range(i+ 1, len(prices))</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-11.py\">buy-and-sell-crypto #11</a><span class=\"badge crash\">Crash</span> 16.11. · zum vierten Mal <code>range</code> mit einer Liste</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-12.py\">buy-and-sell-crypto #12</a><span class=\"badge crash\">Crash</span> 16.11. · <code>enumerate</code> liefert Paare, keine Zahl → TypeError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-13.py\">buy-and-sell-crypto #13</a><span class=\"badge crash\">Crash</span> 16.11. · zurück zu <code>range(prices)</code>; #14 mit <code>range(len(prices))</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-14.py\">buy-and-sell-crypto #14</a><span class=\"badge pass\">ok</span> 16.11.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-25.py\">longest-substring-without-duplicates #25</a><span class=\"badge crash\">Crash</span> 17.11. · <code>range</code> mit einem String</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-26.py\">longest-substring-without-duplicates #26</a><span class=\"badge crash\">Crash</span> 17.11. · <code>TypeError: can only concatenate str (not &quot;int&quot;) to str</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-0.py\">car-fleet #0</a><span class=\"badge crash\">Crash</span> 18.11. · <code>range</code> mit einer Liste, diesmal <code>position</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-1.py\">car-fleet #1</a><span class=\"badge crash\">Crash</span> 18.11. · aufsteigend gelöscht: nach dem ersten <code>del</code> rutschen alle späteren Elemente nach vorn → IndexError; #5 löscht mit <code>reversed(remove)</code></li></ul>",
-   "last_evidence": "2026-11-18T23:21:00+00:00"
+   "back_html": "<p><code>TypeError: 'list' object cannot be interpreted as an integer</code>. <code>range</code> braucht eine <strong>Zahl</strong>, keine Liste.</p>\n<p>Gemeint waren die Indizes: <code>range(len(prices))</code>. Brauchst du Index und Wert, dann <code>for i, p in enumerate(prices):</code>.</p>\n<p>Bei dir: <code>range(heights)</code> bei Container With Most Water (#1, 24.10.) und <code>range(prices)</code> bei Buy and Sell (#5 am 6.11., #7 am 13.11., #11 und #13 am 16.11.). Dazwischen <code>range(enumerate(prices))</code> (#12): <code>enumerate</code> liefert Paare, auch das ist keine Zahl. #14 mit <code>range(len(prices))</code> ✔ Am 17.11. dann <code>range(s)</code> mit einem String (Longest Substring #25). Am 18.11. <code>range(position)</code> (Car Fleet #0). Am 20.11. zweimal hintereinander, <code>range(nums)</code> und <code>range(result)</code> (Products of Array #10–11).</p>",
+   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/max-water-container/submission-1.py\">max-water-container #1</a><span class=\"badge crash\">Crash</span> 24.10. · <code>range</code> braucht eine Zahl: <code>range(len(heights))</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/max-water-container/submission-2.py\">max-water-container #2</a><span class=\"badge fail\">falsch</span> 24.10. · <code>erwartet 36, bekommen 1</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-5.py\">buy-and-sell-crypto #5</a><span class=\"badge crash\">Crash</span> 06.11. · <code>range</code> braucht eine Zahl, wie bei Container With Most Water #1 am 24.10.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-6.py\">buy-and-sell-crypto #6</a><span class=\"badge pass\">ok</span> 06.11.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-7.py\">buy-and-sell-crypto #7</a><span class=\"badge crash\">Crash</span> 13.11. · zum dritten Mal <code>range</code> mit einer Liste</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-8.py\">buy-and-sell-crypto #8</a><span class=\"badge fail\">falsch</span> 13.11. · <code>p_l = i + 1</code> ist wirkungslos, <code>for</code> setzt <code>p_l</code> wieder ab 0 → frühere Tage zählen als Verkauf (9 statt 6); #9: <code>range(i+ 1, len(prices))</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-11.py\">buy-and-sell-crypto #11</a><span class=\"badge crash\">Crash</span> 16.11. · zum vierten Mal <code>range</code> mit einer Liste</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-12.py\">buy-and-sell-crypto #12</a><span class=\"badge crash\">Crash</span> 16.11. · <code>enumerate</code> liefert Paare, keine Zahl → TypeError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-13.py\">buy-and-sell-crypto #13</a><span class=\"badge crash\">Crash</span> 16.11. · zurück zu <code>range(prices)</code>; #14 mit <code>range(len(prices))</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-14.py\">buy-and-sell-crypto #14</a><span class=\"badge pass\">ok</span> 16.11.</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-25.py\">longest-substring-without-duplicates #25</a><span class=\"badge crash\">Crash</span> 17.11. · <code>range</code> mit einem String</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-26.py\">longest-substring-without-duplicates #26</a><span class=\"badge crash\">Crash</span> 17.11. · <code>TypeError: can only concatenate str (not &quot;int&quot;) to str</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-0.py\">car-fleet #0</a><span class=\"badge crash\">Crash</span> 18.11. · <code>range</code> mit einer Liste, diesmal <code>position</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/car-fleet/submission-1.py\">car-fleet #1</a><span class=\"badge crash\">Crash</span> 18.11. · aufsteigend gelöscht: nach dem ersten <code>del</code> rutschen alle späteren Elemente nach vorn → IndexError; #5 löscht mit <code>reversed(remove)</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/products-of-array-discluding-self/submission-10.py\">products-of-array-discluding-self #10</a><span class=\"badge crash\">Crash</span> 20.11. · <code>range</code> mit einer Liste</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/products-of-array-discluding-self/submission-11.py\">products-of-array-discluding-self #11</a><span class=\"badge crash\">Crash</span> 20.11. · gleich danach noch einmal; #12 korrigiert</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/products-of-array-discluding-self/submission-12.py\">products-of-array-discluding-self #12</a><span class=\"badge pass\">ok</span> 20.11.</li></ul>",
+   "last_evidence": "2026-11-20T10:12:28+00:00"
   },
   {
    "id": "return-type-signature",
@@ -1956,27 +1978,30 @@
    ],
    "problems": [
     "evaluate-reverse-polish-notation",
-    "reverse-a-linked-list"
+    "reverse-a-linked-list",
+    "top-k-elements-in-list"
    ],
    "evidence": [
     "reverse-a-linked-list#2",
     "reverse-a-linked-list#0-11",
     "evaluate-reverse-polish-notation#1-6",
-    "evaluate-reverse-polish-notation#9"
+    "evaluate-reverse-polish-notation#9",
+    "top-k-elements-in-list#38"
    ],
    "tags": [
     "ncd::fehler::return-type",
     "ncd::problem::evaluate-reverse-polish-notation",
     "ncd::problem::reverse-a-linked-list",
+    "ncd::problem::top-k-elements-in-list",
     "ncd::typ::concept",
     "python"
    ],
    "front_md": "`def evalRPN(self, tokens) -> int:`. Dein Stack am Ende ist `[5]`. Was gibst du zurück, und was kommt bei `return stack` heraus?",
-   "back_md": "`return stack[-1]` (oder `stack.pop()`), also die Zahl 5. `return stack` liefert die Liste `[5]`, und `[5] != 5`.\n\nDie Signatur sagt, was zurückkommt. Vor dem Abschicken das `return` gegen `-> ...` lesen:\n\n- Evaluate RPN: ganzer Stack zurück (#2, #9: `[5]`)\n- Reverse Linked List, `-> Optional[ListNode]`: `reversed(initial)` ist ein Iterator (#2), `return []` für die leere Liste statt `None` (#11)",
+   "back_md": "`return stack[-1]` (oder `stack.pop()`), also die Zahl 5. `return stack` liefert die Liste `[5]`, und `[5] != 5`.\n\nDie Signatur sagt, was zurückkommt. Vor dem Abschicken das `return` gegen `-> ...` lesen:\n\n- Evaluate RPN: ganzer Stack zurück (#2, #9: `[5]`)\n- Reverse Linked List, `-> Optional[ListNode]`: `reversed(initial)` ist ein Iterator (#2), `return []` für die leere Liste statt `None` (#11)\n- Top K, `-> List[int]`: `maxk = max(...)` überschreibt die Liste mit einer Zahl → `3` statt `[3, 2]` (#38, 19.11.)",
    "front_html": "<p><code>def evalRPN(self, tokens) -&gt; int:</code>. Dein Stack am Ende ist <code>[5]</code>. Was gibst du zurück, und was kommt bei <code>return stack</code> heraus?</p>",
-   "back_html": "<p><code>return stack[-1]</code> (oder <code>stack.pop()</code>), also die Zahl 5. <code>return stack</code> liefert die Liste <code>[5]</code>, und <code>[5] != 5</code>.</p>\n<p>Die Signatur sagt, was zurückkommt. Vor dem Abschicken das <code>return</code> gegen <code>-&gt; ...</code> lesen:</p>\n<ul>\n<li>Evaluate RPN: ganzer Stack zurück (#2, #9: <code>[5]</code>)</li>\n<li>Reverse Linked List, <code>-&gt; Optional[ListNode]</code>: <code>reversed(initial)</code> ist ein Iterator (#2), <code>return []</code> für die leere Liste statt <code>None</code> (#11)</li>\n</ul>",
-   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/reverse-a-linked-list/submission-2.py\">reverse-a-linked-list #2</a><span class=\"badge fail\">falsch</span> 31.10. · <code>reversed()</code> liefert einen Iterator über die Werte, keine Linked List</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/reverse-a-linked-list/submission-0.py\">reverse-a-linked-list #0–11</a><span class=\"badge crash\">8× Crash</span><span class=\"badge fail\">4× falsch</span> 31.10. · leere Liste ist <code>None</code>, nicht <code>[]</code>; scheitert in #11, #12 korrigiert</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-1.py\">evaluate-reverse-polish-notation #1–6</a><span class=\"badge crash\">5× Crash</span><span class=\"badge fail\">falsch</span> 01.11. · gibt den ganzen Stack zurück statt der Zahl (#2: <code>['1', '2', 3, '3', 9, '4', -5]</code>)</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-9.py\">evaluate-reverse-polish-notation #9</a><span class=\"badge fail\">falsch</span> 01.11. · wieder der ganze Stack: <code>[5]</code> statt 5; #10 <code>return int(result[-1])</code></li></ul>",
-   "last_evidence": "2026-11-01T11:07:20+00:00"
+   "back_html": "<p><code>return stack[-1]</code> (oder <code>stack.pop()</code>), also die Zahl 5. <code>return stack</code> liefert die Liste <code>[5]</code>, und <code>[5] != 5</code>.</p>\n<p>Die Signatur sagt, was zurückkommt. Vor dem Abschicken das <code>return</code> gegen <code>-&gt; ...</code> lesen:</p>\n<ul>\n<li>Evaluate RPN: ganzer Stack zurück (#2, #9: <code>[5]</code>)</li>\n<li>Reverse Linked List, <code>-&gt; Optional[ListNode]</code>: <code>reversed(initial)</code> ist ein Iterator (#2), <code>return []</code> für die leere Liste statt <code>None</code> (#11)</li>\n<li>Top K, <code>-&gt; List[int]</code>: <code>maxk = max(...)</code> überschreibt die Liste mit einer Zahl → <code>3</code> statt <code>[3, 2]</code> (#38, 19.11.)</li>\n</ul>",
+   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/reverse-a-linked-list/submission-2.py\">reverse-a-linked-list #2</a><span class=\"badge fail\">falsch</span> 31.10. · <code>reversed()</code> liefert einen Iterator über die Werte, keine Linked List</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/reverse-a-linked-list/submission-0.py\">reverse-a-linked-list #0–11</a><span class=\"badge crash\">8× Crash</span><span class=\"badge fail\">4× falsch</span> 31.10. · leere Liste ist <code>None</code>, nicht <code>[]</code>; scheitert in #11, #12 korrigiert</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-1.py\">evaluate-reverse-polish-notation #1–6</a><span class=\"badge crash\">5× Crash</span><span class=\"badge fail\">falsch</span> 01.11. · gibt den ganzen Stack zurück statt der Zahl (#2: <code>['1', '2', 3, '3', 9, '4', -5]</code>)</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-9.py\">evaluate-reverse-polish-notation #9</a><span class=\"badge fail\">falsch</span> 01.11. · wieder der ganze Stack: <code>[5]</code> statt 5; #10 <code>return int(result[-1])</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/submission-38.py\">top-k-elements-in-list #38</a><span class=\"badge fail\">falsch</span> 19.11. · überschreibt die Liste mit einer Zahl → <code>3</code> statt <code>[3, 2]</code></li></ul>",
+   "last_evidence": "2026-11-19T23:57:03+00:00"
   },
   {
    "id": "reverse-list-pointers",
@@ -2280,6 +2305,36 @@
    "last_evidence": null
   },
   {
+   "id": "token-is-operator",
+   "guid": "pf(BH`ZQ2_",
+   "type": "gotcha",
+   "type_label": "Python-Gotcha",
+   "mistakes": [
+    "edge-cases"
+   ],
+   "problems": [
+    "evaluate-reverse-polish-notation"
+   ],
+   "evidence": [
+    "evaluate-reverse-polish-notation#16-19",
+    "evaluate-reverse-polish-notation#20"
+   ],
+   "tags": [
+    "ncd::fehler::edge-cases",
+    "ncd::problem::evaluate-reverse-polish-notation",
+    "ncd::typ::gotcha",
+    "python",
+    "stack",
+    "strings"
+   ],
+   "front_md": "Evaluate RPN: Du erkennst Zahlen mit `t.isalnum()`. Welches Token aus `[\"10\", \"6\", \"9\", \"3\", \"+\", \"-11\", \"*\"]` landet im falschen Zweig, und warum?",
+   "back_md": "`\"-11\"`. `isalnum()` ist nur wahr, wenn **jedes** Zeichen ein Buchstabe oder eine Ziffer ist, und `-` ist keins. Die negative Zahl wird wie ein Operator behandelt: Sie holt zwei Werte vom Stack und legt nichts zurück. Beim nächsten `*` ist der Stack leer → `IndexError: pop from empty list`.\n\nRobuster ist es, die vier Operatoren explizit zu prüfen und alles andere als Zahl zu nehmen:\n\n```python\nif t in {\"+\", \"-\", \"*\", \"/\"}:\n    b, a = stack.pop(), stack.pop()\n    ...\nelse:\n    stack.append(int(t))\n```\n\nSo bei dir am 20.11.: `isalnum()` in #16–19, ab #20 der Test auf die Operatoren.",
+   "front_html": "<p>Evaluate RPN: Du erkennst Zahlen mit <code>t.isalnum()</code>. Welches Token aus <code>[\"10\", \"6\", \"9\", \"3\", \"+\", \"-11\", \"*\"]</code> landet im falschen Zweig, und warum?</p>",
+   "back_html": "<p><code>\"-11\"</code>. <code>isalnum()</code> ist nur wahr, wenn <strong>jedes</strong> Zeichen ein Buchstabe oder eine Ziffer ist, und <code>-</code> ist keins. Die negative Zahl wird wie ein Operator behandelt: Sie holt zwei Werte vom Stack und legt nichts zurück. Beim nächsten <code>*</code> ist der Stack leer → <code>IndexError: pop from empty list</code>.</p>\n<p>Robuster ist es, die vier Operatoren explizit zu prüfen und alles andere als Zahl zu nehmen:</p>\n<div class=\"codehilite\"><pre><span></span><code><span class=\"k\">if</span> <span class=\"n\">t</span> <span class=\"ow\">in</span> <span class=\"p\">{</span><span class=\"s2\">\"+\"</span><span class=\"p\">,</span> <span class=\"s2\">\"-\"</span><span class=\"p\">,</span> <span class=\"s2\">\"*\"</span><span class=\"p\">,</span> <span class=\"s2\">\"/\"</span><span class=\"p\">}:</span>\n    <span class=\"n\">b</span><span class=\"p\">,</span> <span class=\"n\">a</span> <span class=\"o\">=</span> <span class=\"n\">stack</span><span class=\"o\">.</span><span class=\"n\">pop</span><span class=\"p\">(),</span> <span class=\"n\">stack</span><span class=\"o\">.</span><span class=\"n\">pop</span><span class=\"p\">()</span>\n    <span class=\"o\">...</span>\n<span class=\"k\">else</span><span class=\"p\">:</span>\n    <span class=\"n\">stack</span><span class=\"o\">.</span><span class=\"n\">append</span><span class=\"p\">(</span><span class=\"nb\">int</span><span class=\"p\">(</span><span class=\"n\">t</span><span class=\"p\">))</span>\n</code></pre></div>\n\n<p>So bei dir am 20.11.: <code>isalnum()</code> in #16–19, ab #20 der Test auf die Operatoren.</p>",
+   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-16.py\">evaluate-reverse-polish-notation #16–19</a><span class=\"badge crash\">4× Crash</span> 20.11. · <code>'-11'.isalnum()</code> ist False: eine negative Zahl landet im Operator-Zweig, und der Stack läuft leer → IndexError (#18–19); #20 prüft <code>i not in {\"+\", \"-\", \"*\", \"/\"}</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-20.py\">evaluate-reverse-polish-notation #20</a><span class=\"badge fail\">falsch</span> 20.11. · <code>erwartet 7, bekommen &#x27;7&#x27;</code></li></ul>",
+   "last_evidence": "2026-11-20T10:33:56+00:00"
+  },
+  {
    "id": "tokens-are-strings",
    "guid": "txrw=lwbMF",
    "type": "gotcha",
@@ -2293,7 +2348,10 @@
    "evidence": [
     "evaluate-reverse-polish-notation#1",
     "evaluate-reverse-polish-notation#8",
-    "evaluate-reverse-polish-notation#12"
+    "evaluate-reverse-polish-notation#12",
+    "evaluate-reverse-polish-notation#17",
+    "evaluate-reverse-polish-notation#20-21",
+    "evaluate-reverse-polish-notation#26"
    ],
    "tags": [
     "ncd::fehler::str-int",
@@ -2303,11 +2361,11 @@
     "strings"
    ],
    "front_md": "`tokens = [\"1\", \"2\", \"+\", \"3\", \"*\"]`. Was ergibt `tokens[1] + tokens[0]`, und was danach `\"3\" * \"21\"`?",
-   "back_md": "`\"21\"`: `+` hängt Strings aneinander. Und `\"3\" * \"21\"` ist ein `TypeError: can't multiply sequence by non-int of type 'str'`. `str * int` wiederholt, `str * str` gibt es nicht.\n\nTokens sind Strings. Beim Lesen einmal `int(t)` und nur Zahlen auf den Stack legen.\n\nGenau so in Evaluate RPN #1 und am 5.11. noch einmal in #12. In #8 wurde nur beim Rechnen umgewandelt, deshalb lieferte `[\"7\"]` den String `\"7\"` statt 7.",
+   "back_md": "`\"21\"`: `+` hängt Strings aneinander. Und `\"3\" * \"21\"` ist ein `TypeError: can't multiply sequence by non-int of type 'str'`. `str * int` wiederholt, `str * str` gibt es nicht.\n\nTokens sind Strings. Beim Lesen einmal `int(t)` und nur Zahlen auf den Stack legen.\n\nGenau so in Evaluate RPN #1 und am 5.11. noch einmal in #12. In #8 wurde nur beim Rechnen umgewandelt, deshalb lieferte `[\"7\"]` den String `\"7\"` statt 7.\n\nAm 20.11. beides noch einmal: ohne `int()` beim `*` → TypeError (#17), und am Ende `return stack[0]` → `'7'` statt 7 (#20–21). #26 mit `int(stack[0])` ✔",
    "front_html": "<p><code>tokens = [\"1\", \"2\", \"+\", \"3\", \"*\"]</code>. Was ergibt <code>tokens[1] + tokens[0]</code>, und was danach <code>\"3\" * \"21\"</code>?</p>",
-   "back_html": "<p><code>\"21\"</code>: <code>+</code> hängt Strings aneinander. Und <code>\"3\" * \"21\"</code> ist ein <code>TypeError: can't multiply sequence by non-int of type 'str'</code>. <code>str * int</code> wiederholt, <code>str * str</code> gibt es nicht.</p>\n<p>Tokens sind Strings. Beim Lesen einmal <code>int(t)</code> und nur Zahlen auf den Stack legen.</p>\n<p>Genau so in Evaluate RPN #1 und am 5.11. noch einmal in #12. In #8 wurde nur beim Rechnen umgewandelt, deshalb lieferte <code>[\"7\"]</code> den String <code>\"7\"</code> statt 7.</p>",
-   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-1.py\">evaluate-reverse-polish-notation #1</a><span class=\"badge crash\">Crash</span> 01.11. · Tokens nie in Zahlen umgewandelt: <code>'2' + '1'</code> wird <code>'21'</code>, beim <code>*</code> dann TypeError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-8.py\">evaluate-reverse-polish-notation #8</a><span class=\"badge fail\">falsch</span> 01.11. · ein einzelnes Token wird nie umgewandelt → <code>['7']</code> liefert <code>'7'</code> statt 7</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-12.py\">evaluate-reverse-polish-notation #12</a><span class=\"badge crash\">Crash</span> 05.11. · wieder ohne <code>int()</code>: <code>'2' + '1'</code> wird <code>'21'</code>, beim <code>*</code> dann TypeError; #13 wandelt um</li></ul>",
-   "last_evidence": "2026-11-05T16:30:01+00:00"
+   "back_html": "<p><code>\"21\"</code>: <code>+</code> hängt Strings aneinander. Und <code>\"3\" * \"21\"</code> ist ein <code>TypeError: can't multiply sequence by non-int of type 'str'</code>. <code>str * int</code> wiederholt, <code>str * str</code> gibt es nicht.</p>\n<p>Tokens sind Strings. Beim Lesen einmal <code>int(t)</code> und nur Zahlen auf den Stack legen.</p>\n<p>Genau so in Evaluate RPN #1 und am 5.11. noch einmal in #12. In #8 wurde nur beim Rechnen umgewandelt, deshalb lieferte <code>[\"7\"]</code> den String <code>\"7\"</code> statt 7.</p>\n<p>Am 20.11. beides noch einmal: ohne <code>int()</code> beim <code>*</code> → TypeError (#17), und am Ende <code>return stack[0]</code> → <code>'7'</code> statt 7 (#20–21). #26 mit <code>int(stack[0])</code> ✔</p>",
+   "history_html": "<div class=\"title\">Dein Verlauf</div><ul><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-1.py\">evaluate-reverse-polish-notation #1</a><span class=\"badge crash\">Crash</span> 01.11. · Tokens nie in Zahlen umgewandelt: <code>'2' + '1'</code> wird <code>'21'</code>, beim <code>*</code> dann TypeError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-8.py\">evaluate-reverse-polish-notation #8</a><span class=\"badge fail\">falsch</span> 01.11. · ein einzelnes Token wird nie umgewandelt → <code>['7']</code> liefert <code>'7'</code> statt 7</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-12.py\">evaluate-reverse-polish-notation #12</a><span class=\"badge crash\">Crash</span> 05.11. · wieder ohne <code>int()</code>: <code>'2' + '1'</code> wird <code>'21'</code>, beim <code>*</code> dann TypeError; #13 wandelt um</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-17.py\">evaluate-reverse-polish-notation #17</a><span class=\"badge crash\">Crash</span> 20.11. · wieder ohne <code>int()</code>: <code>'2' + '1'</code> wird <code>'21'</code>, beim <code>*</code> TypeError</li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-20.py\">evaluate-reverse-polish-notation #20–21</a><span class=\"badge fail\">2× falsch</span> 20.11. · ein einzelnes Token wird nie umgewandelt → <code>['7']</code> liefert <code>'7'</code> (wie #8); #26 <code>int(stack[0])</code></li><li><a href=\"https://github.com/milanagm/ncd_subs/blob/main/Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-26.py\">evaluate-reverse-polish-notation #26</a><span class=\"badge pass\">ok</span> 20.11.</li></ul>",
+   "last_evidence": "2026-11-20T10:35:13+00:00"
   },
   {
    "id": "top-k-bucket-sort",

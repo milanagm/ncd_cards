@@ -100,7 +100,11 @@
     {"ref": "buy-and-sell-crypto#12", "snippet": "for i in range(enumerate(prices)):", "note": "`enumerate` liefert Paare, keine Zahl → TypeError"},
     {"ref": "buy-and-sell-crypto#13", "snippet": "for i in range(prices):", "note": "zurück zu `range(prices)`; #14 mit `range(len(prices))`"},
     {"ref": "longest-substring-without-duplicates#25", "snippet": "for i in range(s):", "note": "`range` mit einem String"},
-    {"ref": "car-fleet#0", "snippet": "for i in range(position):", "note": "`range` mit einer Liste, diesmal `position`"}
+    {"ref": "car-fleet#0", "snippet": "for i in range(position):", "note": "`range` mit einer Liste, diesmal `position`"},
+    {"ref": "evaluate-reverse-polish-notation#16", "snippet": "stack.appen(i)", "note": "Tippfehler → AttributeError"},
+    {"ref": "products-of-array-discluding-self#10", "snippet": "for i in range(nums):", "note": "`range` mit einer Liste"},
+    {"ref": "products-of-array-discluding-self#11", "snippet": "for i in range(result):", "note": "gleich danach noch einmal; #12 korrigiert"},
+    {"ref": "top-k-elements-in-list#40", "snippet": "counter.remove(m)", "note": "Dicts haben kein `remove`: `del counter[m]` (#41) oder `counter.pop(m)`"}
    ]
   },
   {
@@ -171,7 +175,9 @@
     {"ref": "daily-temperatures#1", "snippet": "if v2 > v:", "note": "`v2` wird nie definiert → NameError; #2 schreibt `temperatures[j]`"},
     {"ref": "minimum-stack#4", "snippet": "return min(stack)", "note": "`stack` statt `self.stack` → NameError; #5 korrigiert"},
     {"ref": "top-k-elements-in-list#21", "snippet": "return sorted(count, key=count.get, reverse=True)[:k]", "note": "das Dict heißt `counts`, die aus #15 übernommene Zeile benutzt `count` → NameError; #22 korrigiert"},
-    {"ref": "top-k-elements-in-list#25-26", "snippet": "for i in nums: counts[i] = counts.get(n,", "note": "Schleifenvariable heißt jetzt `i`, `get` benutzt noch `n` aus #15 → NameError; #27 korrigiert"}
+    {"ref": "top-k-elements-in-list#25-26", "snippet": "for i in nums: counts[i] = counts.get(n,", "note": "Schleifenvariable heißt jetzt `i`, `get` benutzt noch `n` aus #15 → NameError; #27 korrigiert"},
+    {"ref": "car-fleet#9-10", "snippet": "new_p = position", "note": "latent: kopiert nicht, beide Namen zeigen auf dieselbe Liste"},
+    {"ref": "longest-consecutive-sequence#26-29", "snippet": "max_length = max(max_length, sub_length)", "note": "aktualisiert mit `sub_length`, das immer 0 bleibt → 0 statt 4; #30 nimmt `length`"}
    ]
   },
   {
@@ -218,7 +224,8 @@
     {"ref": "search-2d-matrix#13-15", "note": "Schleife endet ohne `return` → `None`; #16 ergänzt `return False`"},
     {"ref": "validate-parentheses#0-2", "snippet": "if open_plain[-1] == \"(\":", "note": "`open_plain[-1]` auf leerem Stack → IndexError bei `)`; #3 prüft `open_plain and ...`"},
     {"ref": "validate-parentheses#5", "snippet": "return False return True", "note": "am Ende nicht geprüft, ob der Stack leer ist → `(` liefert True; #6: `return len(stack) == 0`"},
-    {"ref": "minimum-stack#6", "snippet": "self.min_stack.append(min(val,self.min_stack[-1]))", "note": "beim ersten `push` ist `min_stack` leer → `[-1]` gibt IndexError; #7 prüft `if self.min_stack:`"}
+    {"ref": "minimum-stack#6", "snippet": "self.min_stack.append(min(val,self.min_stack[-1]))", "note": "beim ersten `push` ist `min_stack` leer → `[-1]` gibt IndexError; #7 prüft `if self.min_stack:`"},
+    {"ref": "evaluate-reverse-polish-notation#16-19", "snippet": "if i.isalnum():", "note": "`'-11'.isalnum()` ist False: eine negative Zahl landet im Operator-Zweig, und der Stack läuft leer → IndexError (#18–19); #20 prüft `i not in {\"+\", \"-\", \"*\", \"/\"}`"}
    ]
   },
   {
@@ -255,7 +262,8 @@
    "title": "Constraint übersehen",
    "rule": "Constraints zuerst lesen: „O(1) Extraspeicher“ oder „sortiert“ sind Hinweise auf das erwartete Pattern.",
    "occurrences": [
-    {"ref": "two-integer-sum-ii#0-2", "snippet": "seen = set()", "note": "verlangt ist O(1) Extraspeicher; #3 mit Two Pointers"}
+    {"ref": "two-integer-sum-ii#0-2", "snippet": "seen = set()", "note": "verlangt ist O(1) Extraspeicher; #3 mit Two Pointers"},
+    {"ref": "find-minimum-in-rotated-sorted-array#0", "snippet": "return min(set(nums))", "note": "besteht, aber verlangt ist O(log n); `min` ist O(n), das `set` kostet zusätzlich O(n) Speicher"}
    ]
   },
   {
@@ -268,7 +276,8 @@
     {"ref": "max-water-container#1-2", "snippet": "p_l = len(heights) - 1 for i in range(", "note": "`p_l` wird nur einmal gesetzt; ab dem zweiten `i` läuft die innere Schleife nie wieder. #3 setzt ihn pro `i` neu"},
     {"ref": "longest-substring-without-duplicates#12", "snippet": "for i, v in enumerate(s): seen = set() sub_len = 0", "note": "Set und Länge werden in jeder Runde neu angelegt → nie mehr als 1; #13 zieht sie vor die Schleife"},
     {"ref": "eating-bananas#0-1", "snippet": "for i in piles: needed_t = 0", "note": "`needed_t = 0` in der Schleife: am Ende zählt nur der letzte Stapel; #2 zieht es vor die Schleife"},
-    {"ref": "top-k-elements-in-list#17-18", "snippet": "while i < k:", "note": "kein `i = 0`: `i` hat noch den letzten Wert aus `for i in nums` (bei `[1, 2, 2, 3, 3, 3]` die 3), `3 < 2` ist falsch → `[]`. #19 setzt `i = 0`"}
+    {"ref": "top-k-elements-in-list#17-18", "snippet": "while i < k:", "note": "kein `i = 0`: `i` hat noch den letzten Wert aus `for i in nums` (bei `[1, 2, 2, 3, 3, 3]` die 3), `3 < 2` ist falsch → `[]`. #19 setzt `i = 0`"},
+    {"ref": "longest-consecutive-sequence#25", "snippet": "if i not in seen: length += 1", "note": "`length` nie gesetzt → UnboundLocalError; #26 setzt es"}
    ]
   },
   {
@@ -278,7 +287,8 @@
    "occurrences": [
     {"ref": "longest-substring-without-duplicates#0-2", "snippet": "else: max_len = max(max_len, len(sub))", "note": "Maximum nur im `else`-Zweig; ohne Duplikat am Ende zählt das letzte Fenster nie. #3 ergänzt die Zeile nach der Schleife"},
     {"ref": "longest-repeating-substring-with-replacement#3-6", "snippet": "if k_sub == 0: max_len = max(max_len, sub_len)", "note": "gewertet wird nur, wenn die Ersetzungen ausgehen; reicht das Fenster bis zum Stringende (`XYYX`, k = 2: Länge 4), geht es verloren"},
-    {"ref": "longest-consecutive-sequence#22", "snippet": "sub_len += 1 length = max(length, sub_len)", "note": "Maximum nur in der while-Schleife: Sequenzen der Länge 1 werden nie gezählt"}
+    {"ref": "longest-consecutive-sequence#22", "snippet": "sub_len += 1 length = max(length, sub_len)", "note": "Maximum nur in der while-Schleife: Sequenzen der Länge 1 werden nie gezählt"},
+    {"ref": "longest-consecutive-sequence#26-29", "snippet": "length += 1 max_length = max(max_length, sub_length)", "note": "Maximum außerdem nur in der while-Schleife; #30 zieht es dahinter"}
    ]
   },
   {
@@ -313,7 +323,9 @@
     {"ref": "longest-consecutive-sequence#21-23", "snippet": "seen = []", "note": "das Gedächtnis bleibt wieder leer (wie #13–14), jede Zahl gilt als Sequenzanfang; #24: `set(nums)`"},
     {"ref": "longest-substring-without-duplicates#25-26", "snippet": "while s[i] + s_l in seen:", "note": "Ansatz aus Longest Consecutive übernommen: Zeichen plus Zahl → TypeError (#26)"},
     {"ref": "car-fleet#3-5", "snippet": "position = sorted(position) speed = sorted(speed)", "note": "latent: einzeln sortiert, die Paare (Position, Tempo) gehen verloren; #6 sortiert `zip(position, speed)`"},
-    {"ref": "car-fleet#0-6", "snippet": "while len(position) > 0:", "note": "Schritt-für-Schritt-Simulation; #7 vergleicht stattdessen die Ankunftszeiten"}
+    {"ref": "car-fleet#0-6", "snippet": "while len(position) > 0:", "note": "Schritt-für-Schritt-Simulation; #7 vergleicht stattdessen die Ankunftszeiten"},
+    {"ref": "car-fleet#9-10", "snippet": "cars = n - 1 while cars > 0:", "note": "wieder Schritt-für-Schritt-Simulation, obwohl #7 mit Ankunftszeiten bestand → 4 statt 3"},
+    {"ref": "top-k-elements-in-list#39", "snippet": "maxk.append( max(counter, key= counter.get))", "note": "das Maximum wird nicht entfernt → `[3, 3]`"}
    ]
   },
   {
@@ -376,7 +388,8 @@
     {"ref": "reverse-a-linked-list#2", "snippet": "return reversed(initial)", "note": "`reversed()` liefert einen Iterator über die Werte, keine Linked List"},
     {"ref": "reverse-a-linked-list#0-11", "snippet": "if head == None: return []", "note": "leere Liste ist `None`, nicht `[]`; scheitert in #11, #12 korrigiert"},
     {"ref": "evaluate-reverse-polish-notation#1-6", "snippet": "return result", "note": "gibt den ganzen Stack zurück statt der Zahl (#2: `['1', '2', 3, '3', 9, '4', -5]`)"},
-    {"ref": "evaluate-reverse-polish-notation#9", "snippet": "return result", "note": "wieder der ganze Stack: `[5]` statt 5; #10 `return int(result[-1])`"}
+    {"ref": "evaluate-reverse-polish-notation#9", "snippet": "return result", "note": "wieder der ganze Stack: `[5]` statt 5; #10 `return int(result[-1])`"},
+    {"ref": "top-k-elements-in-list#38", "snippet": "maxk = max(counter, key= counter.get)", "note": "überschreibt die Liste mit einer Zahl → `3` statt `[3, 2]`"}
    ]
   },
   {
@@ -400,7 +413,9 @@
    "occurrences": [
     {"ref": "evaluate-reverse-polish-notation#1", "snippet": "a= result[-1] b= result[-2]", "note": "Tokens nie in Zahlen umgewandelt: `'2' + '1'` wird `'21'`, beim `*` dann TypeError"},
     {"ref": "evaluate-reverse-polish-notation#8", "snippet": "else: result.append(i)", "note": "ein einzelnes Token wird nie umgewandelt → `['7']` liefert `'7'` statt 7"},
-    {"ref": "evaluate-reverse-polish-notation#12", "snippet": "a = stack[-1] del stack[-1] b = stack[-1]", "note": "wieder ohne `int()`: `'2' + '1'` wird `'21'`, beim `*` dann TypeError; #13 wandelt um"}
+    {"ref": "evaluate-reverse-polish-notation#12", "snippet": "a = stack[-1] del stack[-1] b = stack[-1]", "note": "wieder ohne `int()`: `'2' + '1'` wird `'21'`, beim `*` dann TypeError; #13 wandelt um"},
+    {"ref": "evaluate-reverse-polish-notation#17", "snippet": "b = stack.pop() a = stack.pop()", "note": "wieder ohne `int()`: `'2' + '1'` wird `'21'`, beim `*` TypeError"},
+    {"ref": "evaluate-reverse-polish-notation#20-21", "snippet": "return stack[0]", "note": "ein einzelnes Token wird nie umgewandelt → `['7']` liefert `'7'` (wie #8); #26 `int(stack[0])`"}
    ]
   }
  ],
@@ -430,7 +445,8 @@
   {"ref": "top-k-elements-in-list#32", "text": "#richtig?", "topic": "Zählen mit `count.get(i, 0) + 1`"},
   {"ref": "anagram-groups#25-26", "text": "wie war hier die richtige syntax?", "topic": "Gruppieren mit `setdefault(key, [])`"},
   {"ref": "string-encode-and-decode#15", "text": "ändert es i nur innerhalb der schleife?", "topic": "Kein Block-Scope: `while` ändert dasselbe `i`"},
-  {"ref": "car-fleet#4-5", "text": "how can I delete in reverse order?", "topic": "Beim Löschen rückwärts über die Indizes laufen"}
+  {"ref": "car-fleet#4-5", "text": "how can I delete in reverse order?", "topic": "Beim Löschen rückwärts über die Indizes laufen"},
+  {"ref": "products-of-array-discluding-self#10-12", "text": "wie ging es mit reversed?", "topic": "Rückwärts mit `reversed(range(n))`"}
  ],
  "patterns": [
   {"problem": "two-integer-sum", "pattern": "Hashmap: Komplement nachschlagen", "solved": "two-integer-sum#35", "note": "29 von 33 Versuchen mit `in nums`/`index()`, also O(n²); die Hashmap stand schon in #0"},
@@ -457,6 +473,7 @@
   {"problem": "evaluate-reverse-polish-notation", "pattern": "Stack: Operanden holen, Ergebnis zurücklegen", "solved": "evaluate-reverse-polish-notation#10"},
   {"problem": "daily-temperatures", "pattern": "Monotoner Stack mit wartenden Indizes", "solved": "daily-temperatures#3", "note": "#2 bestand mit O(n²) über alle Paare"},
   {"problem": "merge-two-sorted-linked-lists", "pattern": "Kleineren Knoten anhängen, Rest der anderen Liste dranhängen", "solved": "merge-two-sorted-linked-lists#3"},
-  {"problem": "car-fleet", "pattern": "Nach Position sortieren, Ankunftszeiten vergleichen", "solved": "car-fleet#7", "note": "#0–6 simulierten Schritt für Schritt"}
+  {"problem": "car-fleet", "pattern": "Nach Position sortieren, Ankunftszeiten vergleichen", "solved": "car-fleet#7", "note": "#0–6 simulierten Schritt für Schritt"},
+  {"problem": "find-minimum-in-rotated-sorted-array", "pattern": "Binary Search: Mitte mit dem rechten Rand vergleichen", "solved": "find-minimum-in-rotated-sorted-array#0", "note": "#0 besteht mit `min()`, also O(n); die Binary Search steht noch aus"}
  ]
 }
