@@ -2,7 +2,7 @@
 id: init-scope
 type: concept
 mistakes: [init-scope]
-evidence: [longest-repeating-substring-with-replacement#0, max-water-container#5, max-water-container#1-2, longest-substring-without-duplicates#12, eating-bananas#0-1, top-k-elements-in-list#17-18, longest-consecutive-sequence#25]
+evidence: [longest-repeating-substring-with-replacement#0, max-water-container#5, max-water-container#1-2, longest-substring-without-duplicates#12, eating-bananas#0-1, top-k-elements-in-list#17-18, longest-consecutive-sequence#25, longest-consecutive-sequence#33]
 tags: [loops]
 ---
 ## Front
@@ -20,5 +20,6 @@ Deine Fälle:
 - `p_l = len(heights) - 1` vor der `for`-Schleife: ab dem zweiten `i` läuft die innere Schleife nie wieder (#1–2)
 - `seen = set()` und `sub_len = 0` **in** der Schleife: das Fenster ist nie länger als 1 (Longest Substring #12)
 - `needed_t = 0` **in** der Schleife über die Stapel: gezählt wird nur der letzte (Koko #0–1)
+- `l = 1` nur im `if` gesetzt, benutzt nach dem `if`: Ist die erste Zahl kein Sequenzanfang, gibt es `l` noch nicht → UnboundLocalError (Longest Consecutive #33, 8.12.)
 
 Deine Frage dazu: „wird bei for i dann zurückgesetzt bei i + 1 ?“ Nur die Schleifenvariable selbst. Alles andere behält seinen Wert, bis du es neu setzt.

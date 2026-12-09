@@ -44,7 +44,8 @@
     {"ref": "buy-and-sell-crypto#2", "snippet": "p_l -=1", "note": "linker Pointer läuft nach links, rechter nach rechts → IndexError"},
     {"ref": "longest-substring-without-duplicates#9", "snippet": "while s[p] == v:", "note": "Schleife ohne Grenze → IndexError am Stringende"},
     {"ref": "binary-search#3", "snippet": "while nums[i] >= target and i > -1:", "note": "Grenze erst nach dem Zugriff geprüft; bei `i = -1` liest `nums[-1]` still das letzte Element"},
-    {"ref": "binary-search#4", "snippet": "while nums[i] <= target and i < len(nums):", "note": "Grenze nach dem Zugriff: `nums[len(nums)]` crasht, bevor `i < len(nums)` geprüft wird; #5 stellt die Grenze nach vorn"}
+    {"ref": "binary-search#4", "snippet": "while nums[i] <= target and i < len(nums):", "note": "Grenze nach dem Zugriff: `nums[len(nums)]` crasht, bevor `i < len(nums)` geprüft wird; #5 stellt die Grenze nach vorn"},
+    {"ref": "permutation-string#2-3", "snippet": "while s2[l + n] in t:", "note": "Schleife ohne Grenze am Stringende → IndexError"}
    ]
   },
   {
@@ -70,7 +71,9 @@
     {"ref": "two-integer-sum#21", "snippet": "sorted[i, cmplmentIndx]", "note": "Funktion mit `[]` aufgerufen → not subscriptable"},
     {"ref": "anagram-groups#14-16", "snippet": "defaultdict(List(", "note": "`typing.List` aufgerufen → TypeError"},
     {"ref": "anagram-groups#17-18", "snippet": "defaultdict(list(", "note": "fertige Liste statt Fabrik übergeben → first argument must be callable"},
-    {"ref": "top-k-elements-in-list#35", "snippet": "key = counter.get()", "note": "Methode aufgerufen statt übergeben → TypeError: get expected at least 1 argument"}
+    {"ref": "top-k-elements-in-list#35", "snippet": "key = counter.get()", "note": "Methode aufgerufen statt übergeben → TypeError: get expected at least 1 argument"},
+    {"ref": "longest-consecutive-sequence#31", "snippet": "while a(-1) + 1 in content:", "note": "Liste mit `()` aufgerufen statt mit `[]` indiziert → TypeError: 'list' object is not callable"},
+    {"ref": "longest-consecutive-sequence#32", "snippet": "a.append(a(-1) + 1)", "note": "dieselbe Stelle eine Zeile tiefer; #33 korrigiert"}
    ]
   },
   {
@@ -104,7 +107,8 @@
     {"ref": "evaluate-reverse-polish-notation#16", "snippet": "stack.appen(i)", "note": "Tippfehler → AttributeError"},
     {"ref": "products-of-array-discluding-self#10", "snippet": "for i in range(nums):", "note": "`range` mit einer Liste"},
     {"ref": "products-of-array-discluding-self#11", "snippet": "for i in range(result):", "note": "gleich danach noch einmal; #12 korrigiert"},
-    {"ref": "top-k-elements-in-list#40", "snippet": "counter.remove(m)", "note": "Dicts haben kein `remove`: `del counter[m]` (#41) oder `counter.pop(m)`"}
+    {"ref": "top-k-elements-in-list#40", "snippet": "counter.remove(m)", "note": "Dicts haben kein `remove`: `del counter[m]` (#41) oder `counter.pop(m)`"},
+    {"ref": "top-k-elements-in-list#44", "snippet": "counter[i] = counter[i].get(i, 0) + 1", "note": "`get` auf dem Wert `counter[i]` statt auf dem Dict; der Key fehlt noch → KeyError; #45 korrigiert"}
    ]
   },
   {
@@ -177,7 +181,8 @@
     {"ref": "top-k-elements-in-list#21", "snippet": "return sorted(count, key=count.get, reverse=True)[:k]", "note": "das Dict heißt `counts`, die aus #15 übernommene Zeile benutzt `count` → NameError; #22 korrigiert"},
     {"ref": "top-k-elements-in-list#25-26", "snippet": "for i in nums: counts[i] = counts.get(n,", "note": "Schleifenvariable heißt jetzt `i`, `get` benutzt noch `n` aus #15 → NameError; #27 korrigiert"},
     {"ref": "car-fleet#9-10", "snippet": "new_p = position", "note": "latent: kopiert nicht, beide Namen zeigen auf dieselbe Liste"},
-    {"ref": "longest-consecutive-sequence#26-29", "snippet": "max_length = max(max_length, sub_length)", "note": "aktualisiert mit `sub_length`, das immer 0 bleibt → 0 statt 4; #30 nimmt `length`"}
+    {"ref": "longest-consecutive-sequence#26-29", "snippet": "max_length = max(max_length, sub_length)", "note": "aktualisiert mit `sub_length`, das immer 0 bleibt → 0 statt 4; #30 nimmt `length`"},
+    {"ref": "top-k-elements-in-list#44-45", "snippet": "return result", "note": "Liste heißt `results` → NameError (in #45 sichtbar); #46 korrigiert"}
    ]
   },
   {
@@ -254,7 +259,8 @@
    "rule": "`for j in range(n)` setzt `j` in jeder Runde neu. `j += 1` im Körper ist wirkungslos; wer selbst zählen will, nimmt `while`.",
    "occurrences": [
     {"ref": "string-encode-and-decode#3-4", "snippet": "word += s[i] i += 1 j += 1", "note": "`j += 1` hat keine Wirkung"},
-    {"ref": "buy-and-sell-crypto#8", "snippet": "p_l = i + 1 for p_l in range(len(prices)):", "note": "`p_l = i + 1` ist wirkungslos, `for` setzt `p_l` wieder ab 0 → frühere Tage zählen als Verkauf (9 statt 6); #9: `range(i+ 1, len(prices))`"}
+    {"ref": "buy-and-sell-crypto#8", "snippet": "p_l = i + 1 for p_l in range(len(prices)):", "note": "`p_l = i + 1` ist wirkungslos, `for` setzt `p_l` wieder ab 0 → frühere Tage zählen als Verkauf (9 statt 6); #9: `range(i+ 1, len(prices))`"},
+    {"ref": "permutation-string#4", "snippet": "for l in range(len(s2)): if s2[l] not in t: l += 1", "note": "latent: `l += 1` in der for-Schleife ist wirkungslos"}
    ]
   },
   {
@@ -277,7 +283,8 @@
     {"ref": "longest-substring-without-duplicates#12", "snippet": "for i, v in enumerate(s): seen = set() sub_len = 0", "note": "Set und Länge werden in jeder Runde neu angelegt → nie mehr als 1; #13 zieht sie vor die Schleife"},
     {"ref": "eating-bananas#0-1", "snippet": "for i in piles: needed_t = 0", "note": "`needed_t = 0` in der Schleife: am Ende zählt nur der letzte Stapel; #2 zieht es vor die Schleife"},
     {"ref": "top-k-elements-in-list#17-18", "snippet": "while i < k:", "note": "kein `i = 0`: `i` hat noch den letzten Wert aus `for i in nums` (bei `[1, 2, 2, 3, 3, 3]` die 3), `3 < 2` ist falsch → `[]`. #19 setzt `i = 0`"},
-    {"ref": "longest-consecutive-sequence#25", "snippet": "if i not in seen: length += 1", "note": "`length` nie gesetzt → UnboundLocalError; #26 setzt es"}
+    {"ref": "longest-consecutive-sequence#25", "snippet": "if i not in seen: length += 1", "note": "`length` nie gesetzt → UnboundLocalError; #26 setzt es"},
+    {"ref": "longest-consecutive-sequence#33", "snippet": "if i-1 not in content: l = 1", "note": "`l` nur im if gesetzt: ist die erste Zahl kein Sequenzanfang, existiert `l` beim `max` noch nicht → UnboundLocalError; #34 setzt es vor dem if"}
    ]
   },
   {
@@ -303,7 +310,9 @@
     {"ref": "longest-substring-without-duplicates#20", "snippet": "seen.add(v) max_len = max(max_len, sub_len)", "note": "`sub_len` nach dem Schrumpfen nicht neu berechnet; #21: `sub_len = i - remove_pointer +1`"},
     {"ref": "longest-substring-without-duplicates#27", "snippet": "while s[i] in seen: seen.remove(s[p]) p += 1", "note": "nach dem Schrumpfen kommt `s[i]` nicht ins Set, und `s_l` schrumpft nicht mit → 4 statt 3 (wie #18 am 27.10.)"},
     {"ref": "longest-substring-without-duplicates#28", "snippet": "p += 1 seen.add(s[i])", "note": "`s[i]` kommt jetzt ins Set, aber `s_l` schrumpft nicht mit → `pwwkew` liefert 4"},
-    {"ref": "longest-substring-without-duplicates#29-30", "snippet": "s_l -= 1 p += 1 seen.add(s[i])", "note": "`s_l` schrumpft, aber das neue Zeichen wird nicht mitgezählt → 2 statt 3; #31 ergänzt `s_l += 1`"}
+    {"ref": "longest-substring-without-duplicates#29-30", "snippet": "s_l -= 1 p += 1 seen.add(s[i])", "note": "`s_l` schrumpft, aber das neue Zeichen wird nicht mitgezählt → 2 statt 3; #31 ergänzt `s_l += 1`"},
+    {"ref": "longest-substring-without-duplicates#34", "snippet": "while sub[0] != i: del sub[0]", "note": "Zeichen fliegen aus `sub`, aber nicht aus `seen`; `seen` meldet Duplikate, die längst nicht mehr im Fenster sind → die Schleife leert `sub` → IndexError"},
+    {"ref": "longest-substring-without-duplicates#35", "snippet": "seen.remove(sub[0]) del sub[0] sub.append(i)", "note": "jetzt wird aus `seen` entfernt, das neue Zeichen aber nicht wieder eingetragen → 4 statt 3; #36 ergänzt `seen.add(i)`"}
    ]
   },
   {
@@ -325,7 +334,10 @@
     {"ref": "car-fleet#3-5", "snippet": "position = sorted(position) speed = sorted(speed)", "note": "latent: einzeln sortiert, die Paare (Position, Tempo) gehen verloren; #6 sortiert `zip(position, speed)`"},
     {"ref": "car-fleet#0-6", "snippet": "while len(position) > 0:", "note": "Schritt-für-Schritt-Simulation; #7 vergleicht stattdessen die Ankunftszeiten"},
     {"ref": "car-fleet#9-10", "snippet": "cars = n - 1 while cars > 0:", "note": "wieder Schritt-für-Schritt-Simulation, obwohl #7 mit Ankunftszeiten bestand → 4 statt 3"},
-    {"ref": "top-k-elements-in-list#39", "snippet": "maxk.append( max(counter, key= counter.get))", "note": "das Maximum wird nicht entfernt → `[3, 3]`"}
+    {"ref": "top-k-elements-in-list#39", "snippet": "maxk.append( max(counter, key= counter.get))", "note": "das Maximum wird nicht entfernt → `[3, 3]`"},
+    {"ref": "longest-repeating-substring-with-replacement#7", "snippet": "if s[i+n] != s[i]:", "note": "Zielzeichen ist wieder fest `s[i]`: bei `ABBB`, k = 2 wird das `A` nie ersetzt → 3 statt 4 (latent schon in #6)"},
+    {"ref": "permutation-string#0", "snippet": "if s2[i] in t: result.append(s2[i])", "note": "Zeichen, die nicht in `s1` vorkommen, werden übersprungen statt das Fenster abzubrechen → `ab` in `eidboaoo` gilt als gefunden"},
+    {"ref": "permutation-string#4", "snippet": "while s2[r] in t:", "note": "`sub` wird nur bei passender Länge geleert, nicht wenn ein fremdes Zeichen kommt → `b` und `a` aus verschiedenen Stellen ergeben True"}
    ]
   },
   {

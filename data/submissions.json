@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "a1041d7f02f62a13a22014bf3b36d9eeb687a0e7",
-  "head_date": "2026-11-20T11:52:40+00:00"
+  "head": "647da446d5dabd148091830cef41ac481986e3ac",
+  "head_date": "2026-12-09T00:46:01+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -3001,6 +3001,78 @@
       "total": 49,
       "spec": "2cb70e38aadf"
      }
+    },
+    {
+     "n": 31,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-31.py",
+     "sha1": "fa0ecbe558d367f4f702b1946039282160db3651",
+     "commit": "278d5d9f91fe2d8061f203873f77251b354525c8",
+     "date": "2026-12-08T16:13:08+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 49,
+      "input": "[[2, 20, 4, 10, 3, 4, 5]]",
+      "error": "TypeError: 'list' object is not callable",
+      "line": 11,
+      "code": "while a(-1) + 1 in content:",
+      "spec": "2cb70e38aadf"
+     }
+    },
+    {
+     "n": 32,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-32.py",
+     "sha1": "94a4f088a3937b050d0f56c1daebedbaf1445bd4",
+     "commit": "bd91c2557ab908b167c6bc64353924db1140ebb0",
+     "date": "2026-12-08T16:13:23+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 49,
+      "input": "[[2, 20, 4, 10, 3, 4, 5]]",
+      "error": "TypeError: 'list' object is not callable",
+      "line": 13,
+      "code": "a.append(a(-1) + 1)",
+      "spec": "2cb70e38aadf"
+     }
+    },
+    {
+     "n": 33,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-33.py",
+     "sha1": "ce655396bd85f811bb38a6c9630d56b2cac642c9",
+     "commit": "e9a6b696cde51e7ea2527d92cd988b78d2d1e7d9",
+     "date": "2026-12-08T16:13:34+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 4,
+      "total": 49,
+      "input": "[[9, 1, 4, 7, 3, -1, 0, 5, 8, -1, 6]]",
+      "error": "UnboundLocalError: cannot access local variable 'l' where it is not associated with a value",
+      "line": 14,
+      "code": "longest = max(longest, l)",
+      "spec": "2cb70e38aadf"
+     }
+    },
+    {
+     "n": 34,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-consecutive-sequence/submission-34.py",
+     "sha1": "d5ed138b879b333d2f06f4847aefe876c13eae8a",
+     "commit": "ff364e91bc4e9080325a64c9b8f57106e17b5811",
+     "date": "2026-12-08T16:13:58+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 49,
+      "total": 49,
+      "spec": "2cb70e38aadf"
+     }
     }
    ]
   },
@@ -3093,6 +3165,24 @@
       "input": "['XYYX', 2]",
       "expected": "4",
       "got": "2",
+      "spec": "14b78ddf78e2"
+     }
+    },
+    {
+     "n": 7,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-repeating-substring-with-replacement/submission-7.py",
+     "sha1": "11ac6879d78fca24264f08617d5a3fe95ea90d58",
+     "commit": "16581f6e51fa1928775e9e5cdde01aa9ae833b6d",
+     "date": "2026-12-08T17:09:18+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 7,
+      "total": 49,
+      "input": "['ABBB', 2]",
+      "expected": "4",
+      "got": "3",
       "spec": "14b78ddf78e2"
      }
     }
@@ -3639,6 +3729,73 @@
       "total": 51,
       "spec": "3965a837da09"
      }
+    },
+    {
+     "n": 33,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-33.py",
+     "sha1": "fe51b5f61d08971ecfc12205dc81722189330598",
+     "commit": "bc5285ad8770abaed7b278592c8b356331fc6a67",
+     "date": "2026-12-08T16:27:11+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 51,
+      "total": 51,
+      "spec": "3965a837da09"
+     }
+    },
+    {
+     "n": 34,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-34.py",
+     "sha1": "e31a8acd2b28a63c6d0c4bb12629bbcb6817d52d",
+     "commit": "1de1b3ea9eafb64b8d917c167880e23cfbf99862",
+     "date": "2026-12-08T16:34:32+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 7,
+      "total": 51,
+      "input": "['abba']",
+      "error": "IndexError: list index out of range",
+      "line": 11,
+      "code": "while sub[0] != i:",
+      "spec": "3965a837da09"
+     }
+    },
+    {
+     "n": 35,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-35.py",
+     "sha1": "196cdeecdcef8adbcbc2df022d4d6932ea31da43",
+     "commit": "19fb28dbbbbddaa06cc8098685d84c38727fdaeb",
+     "date": "2026-12-08T16:39:49+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 0,
+      "total": 51,
+      "input": "['zxyzxyz']",
+      "expected": "3",
+      "got": "4",
+      "spec": "3965a837da09"
+     }
+    },
+    {
+     "n": 36,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-36.py",
+     "sha1": "78d867b3562c388fbc82f410c7cb2e9b45224ed1",
+     "commit": "5252dfa24bc370997f9fb50bf767467dac6ad01a",
+     "date": "2026-12-08T16:41:57+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 51,
+      "total": 51,
+      "spec": "3965a837da09"
+     }
     }
    ]
   },
@@ -3968,6 +4125,85 @@
       "passed": 45,
       "total": 45,
       "spec": "aec978ed579d"
+     }
+    }
+   ]
+  },
+  "permutation-string": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-0.py",
+     "sha1": "546b3acc1d990eac6ba6ea7fd9f0a2e8a025d5b4",
+     "commit": "9e7349a7227756cb199963083ef39ab06cafcd20",
+     "date": "2026-12-08T20:56:37+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 3,
+      "total": 51,
+      "input": "['ab', 'eidboaoo']",
+      "expected": "False",
+      "got": "True",
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 2,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-2.py",
+     "sha1": "9936bbe1493f421039d64d87b787a879348b752e",
+     "commit": "568d5527a207749a979dddaa581311b07c7e6126",
+     "date": "2026-12-08T22:17:55+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 4,
+      "total": 51,
+      "input": "['a', 'a']",
+      "error": "IndexError: string index out of range",
+      "line": 15,
+      "code": "sub.append(s2[l + n])",
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 3,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-3.py",
+     "sha1": "02b32ee857dfde2b1b7dc204ad4330103a45e5bd",
+     "commit": "c9095fcf34ee3bc90170eeca994ef31208704a0f",
+     "date": "2026-12-08T22:19:13+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 4,
+      "total": 51,
+      "input": "['a', 'a']",
+      "error": "IndexError: string index out of range",
+      "line": 15,
+      "code": "sub.append(s2[l + n])",
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 4,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-4.py",
+     "sha1": "37b09e2dc8a660dcd4b05bafd947893a9b5914fb",
+     "commit": "647da446d5dabd148091830cef41ac481986e3ac",
+     "date": "2026-12-09T00:46:01+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 3,
+      "total": 51,
+      "input": "['ab', 'eidboaoo']",
+      "expected": "False",
+      "got": "True",
+      "spec": "10438852bebc"
      }
     }
    ]
@@ -5765,6 +6001,59 @@
      "sha1": "1cc650192bf86dc8208e2855a52357c561d26157",
      "commit": "d0b989973f382a4239c1cb6a3540b1ac782bab29",
      "date": "2026-11-20T00:02:31+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 46,
+      "total": 46,
+      "spec": "17f3700d8f24"
+     }
+    },
+    {
+     "n": 44,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/top-k-elements-in-list/submission-44.py",
+     "sha1": "f9b876f9713347f913ec211b07955b5880f965f3",
+     "commit": "bf8a813773df80c46a65e99c58c91c206bf6de3a",
+     "date": "2026-12-08T15:48:39+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 46,
+      "input": "[[1, 2, 2, 3, 3, 3], 2]",
+      "error": "KeyError: 1",
+      "line": 7,
+      "code": "counter[i] = counter[i].get(i, 0) + 1",
+      "spec": "17f3700d8f24"
+     }
+    },
+    {
+     "n": 45,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/top-k-elements-in-list/submission-45.py",
+     "sha1": "9fc49e2a451b67059ad7bf9804752ac0087ee0fc",
+     "commit": "bcc89f6242c45849de3b73c669cc5bf8c32972d9",
+     "date": "2026-12-08T15:51:29+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 46,
+      "input": "[[1, 2, 2, 3, 3, 3], 2]",
+      "error": "NameError: name 'result' is not defined",
+      "line": 15,
+      "code": "return result",
+      "spec": "17f3700d8f24"
+     }
+    },
+    {
+     "n": 46,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/top-k-elements-in-list/submission-46.py",
+     "sha1": "fec6ddc66e4f60b314c747f5940fab5e3e92c8f8",
+     "commit": "c193448e7eb58393fc0f804363a16fac2b1b8ff6",
+     "date": "2026-12-08T15:51:35+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",
