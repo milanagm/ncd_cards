@@ -2,7 +2,7 @@
 id: window-contiguous
 type: concept
 mistakes: [problem-model]
-evidence: [permutation-string#0, permutation-string#4]
+evidence: [permutation-string#0, permutation-string#4, permutation-string#7]
 tags: [sliding-window, strings]
 ---
 ## Front
@@ -29,4 +29,4 @@ for r in range(n, len(s2)):
 return False
 ```
 
-Bei dir #0 und #4 (8.–9.12.), beide Male `True` für `eidboaoo`. Gelöst ist das Problem noch nicht.
+Bei dir #0 und #4 (8.–9.12.), beide Male `True` für `eidboaoo`. Gelöst am 9.12. mit einem Fenster fester Länge und sortiertem Vergleich (#7).

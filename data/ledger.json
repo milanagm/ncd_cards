@@ -45,7 +45,8 @@
     {"ref": "longest-substring-without-duplicates#9", "snippet": "while s[p] == v:", "note": "Schleife ohne Grenze → IndexError am Stringende"},
     {"ref": "binary-search#3", "snippet": "while nums[i] >= target and i > -1:", "note": "Grenze erst nach dem Zugriff geprüft; bei `i = -1` liest `nums[-1]` still das letzte Element"},
     {"ref": "binary-search#4", "snippet": "while nums[i] <= target and i < len(nums):", "note": "Grenze nach dem Zugriff: `nums[len(nums)]` crasht, bevor `i < len(nums)` geprüft wird; #5 stellt die Grenze nach vorn"},
-    {"ref": "permutation-string#2-3", "snippet": "while s2[l + n] in t:", "note": "Schleife ohne Grenze am Stringende → IndexError"}
+    {"ref": "permutation-string#2-3", "snippet": "while s2[l + n] in t:", "note": "Schleife ohne Grenze am Stringende → IndexError"},
+    {"ref": "longest-repeating-substring-with-replacement#10", "snippet": "if s[l] != i and c < k:", "note": "`l` läuft über das Stringende hinaus → IndexError; #11 begrenzt die Schleife zusätzlich mit `l < len(s)`"}
    ]
   },
   {
@@ -215,7 +216,8 @@
     {"ref": "search-2d-matrix#11", "snippet": "matrix[row][len(matrix[0])]", "note": "letzter Index ist `len - 1` → IndexError"},
     {"ref": "reverse-a-linked-list#10", "snippet": "p_next = len(initial) - 2", "note": "`initial` endet vor dem letzten Knoten, der als neuer Kopf dient; `len(initial) - 2` überspringt zusätzlich `initial[-1]` → `[3, 1, 0]`"},
     {"ref": "string-encode-and-decode#17", "snippet": "for p in range(i, l):", "note": "Länge `l` als Endposition benutzt: liest nur `ne` statt `neet`, danach `int('et4')` → ValueError, wie #13 am 17.10.; #18: `range(i, i+l)`"},
-    {"ref": "car-fleet#2-6", "snippet": "position[i+1] + speed[i+1]", "note": "beim letzten `i` gibt es kein `i+1` → IndexError"}
+    {"ref": "car-fleet#2-6", "snippet": "position[i+1] + speed[i+1]", "note": "beim letzten `i` gibt es kein `i+1` → IndexError"},
+    {"ref": "permutation-string#5-6", "snippet": "r = w while r < len(s2):", "note": "das Slice-Ende ist exklusiv: das letzte Fenster `s2[l:len(s2)]` wird nie geprüft → `('a', 'a')` liefert False; #7 mit `r <= len(s2)`"}
    ]
   },
   {
@@ -312,7 +314,9 @@
     {"ref": "longest-substring-without-duplicates#28", "snippet": "p += 1 seen.add(s[i])", "note": "`s[i]` kommt jetzt ins Set, aber `s_l` schrumpft nicht mit → `pwwkew` liefert 4"},
     {"ref": "longest-substring-without-duplicates#29-30", "snippet": "s_l -= 1 p += 1 seen.add(s[i])", "note": "`s_l` schrumpft, aber das neue Zeichen wird nicht mitgezählt → 2 statt 3; #31 ergänzt `s_l += 1`"},
     {"ref": "longest-substring-without-duplicates#34", "snippet": "while sub[0] != i: del sub[0]", "note": "Zeichen fliegen aus `sub`, aber nicht aus `seen`; `seen` meldet Duplikate, die längst nicht mehr im Fenster sind → die Schleife leert `sub` → IndexError"},
-    {"ref": "longest-substring-without-duplicates#35", "snippet": "seen.remove(sub[0]) del sub[0] sub.append(i)", "note": "jetzt wird aus `seen` entfernt, das neue Zeichen aber nicht wieder eingetragen → 4 statt 3; #36 ergänzt `seen.add(i)`"}
+    {"ref": "longest-substring-without-duplicates#35", "snippet": "seen.remove(sub[0]) del sub[0] sub.append(i)", "note": "jetzt wird aus `seen` entfernt, das neue Zeichen aber nicht wieder eingetragen → 4 statt 3; #36 ergänzt `seen.add(i)`"},
+    {"ref": "longest-repeating-substring-with-replacement#9", "snippet": "l += 1 r += 1", "note": "sind die Ersetzungen aufgebraucht, rückt `r` über ein fremdes Zeichen, auch wenn links keins frei wurde → 5 statt 4 bei `AABABBA`, k = 1"},
+    {"ref": "longest-repeating-substring-with-replacement#11", "snippet": "while r < len(s) and l < len(s):", "note": "`c < k` verhindert bei k = 0, dass eine Ersetzung zurückkommt → 1 statt 2 bei `CBBA`; #12 nimmt die Bedingung raus"}
    ]
   },
   {
@@ -486,6 +490,8 @@
   {"problem": "daily-temperatures", "pattern": "Monotoner Stack mit wartenden Indizes", "solved": "daily-temperatures#3", "note": "#2 bestand mit O(n²) über alle Paare"},
   {"problem": "merge-two-sorted-linked-lists", "pattern": "Kleineren Knoten anhängen, Rest der anderen Liste dranhängen", "solved": "merge-two-sorted-linked-lists#3"},
   {"problem": "car-fleet", "pattern": "Nach Position sortieren, Ankunftszeiten vergleichen", "solved": "car-fleet#7", "note": "#0–6 simulierten Schritt für Schritt"},
-  {"problem": "find-minimum-in-rotated-sorted-array", "pattern": "Binary Search: Mitte mit dem rechten Rand vergleichen", "solved": "find-minimum-in-rotated-sorted-array#0", "note": "#0 besteht mit `min()`, also O(n); die Binary Search steht noch aus"}
+  {"problem": "find-minimum-in-rotated-sorted-array", "pattern": "Binary Search: Mitte mit dem rechten Rand vergleichen", "solved": "find-minimum-in-rotated-sorted-array#0", "note": "#0 besteht mit `min()`, also O(n); die Binary Search steht noch aus"},
+  {"problem": "permutation-string", "pattern": "Fenster fester Länge, sortiert vergleichen", "solved": "permutation-string#7", "note": "O(n · m log m); mit Zählern statt Sortieren O(n)"},
+  {"problem": "longest-repeating-substring-with-replacement", "pattern": "Pro Buchstabe ein Sliding Window mit höchstens k fremden Zeichen", "solved": "longest-repeating-substring-with-replacement#12", "note": "O(26 · n); kürzer mit Länge − häufigstes Zeichen ≤ k"}
  ]
 }

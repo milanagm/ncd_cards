@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "647da446d5dabd148091830cef41ac481986e3ac",
-  "head_date": "2026-12-09T00:46:01+00:00"
+  "head": "8451c3577e5f7b8c5eb718f43ebf944553d1fcf5",
+  "head_date": "2026-12-09T15:09:37+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -3185,6 +3185,76 @@
       "got": "3",
       "spec": "14b78ddf78e2"
      }
+    },
+    {
+     "n": 9,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-repeating-substring-with-replacement/submission-9.py",
+     "sha1": "80047c60bed67dbd16a2d09c1e8c3c27dd2ae05b",
+     "commit": "2733b379fed177fe7aaa4e67438e8708f4bf67ae",
+     "date": "2026-12-09T15:00:03+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 3,
+      "total": 49,
+      "input": "['AABABBA', 1]",
+      "expected": "4",
+      "got": "5",
+      "spec": "14b78ddf78e2"
+     }
+    },
+    {
+     "n": 10,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-repeating-substring-with-replacement/submission-10.py",
+     "sha1": "d89f9258dee4da7814ef38d296eb6e6c3d5cf97e",
+     "commit": "f7fce49677e1fc1a6926fd18c3dab65574fa1fc8",
+     "date": "2026-12-09T15:05:13+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 5,
+      "total": 49,
+      "input": "['ABCD', 0]",
+      "error": "IndexError: string index out of range",
+      "line": 21,
+      "code": "if s[l] != i and c < k:",
+      "spec": "14b78ddf78e2"
+     }
+    },
+    {
+     "n": 11,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-repeating-substring-with-replacement/submission-11.py",
+     "sha1": "4ce61c9b2e953a8d1d76e638bb0632ba99c18af4",
+     "commit": "fc92a3c3ddfbffa5b8c239f3501c8732877e125b",
+     "date": "2026-12-09T15:08:37+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 13,
+      "total": 49,
+      "input": "['CBBA', 0]",
+      "expected": "2",
+      "got": "1",
+      "spec": "14b78ddf78e2"
+     }
+    },
+    {
+     "n": 12,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-repeating-substring-with-replacement/submission-12.py",
+     "sha1": "8a67921bbb0efd5de483a435d19281994e42b304",
+     "commit": "8451c3577e5f7b8c5eb718f43ebf944553d1fcf5",
+     "date": "2026-12-09T15:09:37+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 49,
+      "total": 49,
+      "spec": "14b78ddf78e2"
+     }
     }
    ]
   },
@@ -4203,6 +4273,57 @@
       "input": "['ab', 'eidboaoo']",
       "expected": "False",
       "got": "True",
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 5,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-5.py",
+     "sha1": "afb7cba647f7b7439cc6985024b93a4382e8a8c4",
+     "commit": "fc0fe321a26095b57c49ed3532befdb90adedc90",
+     "date": "2026-12-09T14:00:39+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 4,
+      "total": 51,
+      "input": "['a', 'a']",
+      "expected": "True",
+      "got": "False",
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 6,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-6.py",
+     "sha1": "e4c547263e56141f64df89f00eae770859be4a91",
+     "commit": "bfd096b864d9368673be4f794d345882ccd19d06",
+     "date": "2026-12-09T14:02:29+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 4,
+      "total": 51,
+      "input": "['a', 'a']",
+      "expected": "True",
+      "got": "False",
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 7,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-7.py",
+     "sha1": "959e330c8fded0e6475ac733a15087da533c9a68",
+     "commit": "ba4a6967fd9b362a44ca1ea8e615529f76419dc7",
+     "date": "2026-12-09T14:05:00+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 51,
+      "total": 51,
       "spec": "10438852bebc"
      }
     }
