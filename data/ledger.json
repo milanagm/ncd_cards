@@ -316,7 +316,8 @@
     {"ref": "longest-substring-without-duplicates#34", "snippet": "while sub[0] != i: del sub[0]", "note": "Zeichen fliegen aus `sub`, aber nicht aus `seen`; `seen` meldet Duplikate, die längst nicht mehr im Fenster sind → die Schleife leert `sub` → IndexError"},
     {"ref": "longest-substring-without-duplicates#35", "snippet": "seen.remove(sub[0]) del sub[0] sub.append(i)", "note": "jetzt wird aus `seen` entfernt, das neue Zeichen aber nicht wieder eingetragen → 4 statt 3; #36 ergänzt `seen.add(i)`"},
     {"ref": "longest-repeating-substring-with-replacement#9", "snippet": "l += 1 r += 1", "note": "sind die Ersetzungen aufgebraucht, rückt `r` über ein fremdes Zeichen, auch wenn links keins frei wurde → 5 statt 4 bei `AABABBA`, k = 1"},
-    {"ref": "longest-repeating-substring-with-replacement#11", "snippet": "while r < len(s) and l < len(s):", "note": "`c < k` verhindert bei k = 0, dass eine Ersetzung zurückkommt → 1 statt 2 bei `CBBA`; #12 nimmt die Bedingung raus"}
+    {"ref": "longest-repeating-substring-with-replacement#11", "snippet": "while r < len(s) and l < len(s):", "note": "`c < k` verhindert bei k = 0, dass eine Ersetzung zurückkommt → 1 statt 2 bei `CBBA`; #12 nimmt die Bedingung raus"},
+    {"ref": "longest-substring-without-duplicates#38", "snippet": "while s[l] != s[r]: l += 1", "note": "`l` rückt vor, die übersprungenen Zeichen bleiben aber in `seen` → spätere Zeichen gelten fälschlich als Duplikat (`tmmzuxt`: 4 statt 5); #40 entfernt sie"}
    ]
   },
   {

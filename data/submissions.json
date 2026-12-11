@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "8451c3577e5f7b8c5eb718f43ebf944553d1fcf5",
-  "head_date": "2026-12-09T15:09:37+00:00"
+  "head": "0fffd7348643b24069d764f9e7e9a3afe08c669e",
+  "head_date": "2026-12-10T23:19:58+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -3866,6 +3866,39 @@
       "total": 51,
       "spec": "3965a837da09"
      }
+    },
+    {
+     "n": 38,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-38.py",
+     "sha1": "7f59b06eae13d78e210cfc11ba6e80497e10ff44",
+     "commit": "cac959caa317189607e6ae5dba0dbad90b516375",
+     "date": "2026-12-10T22:18:33+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 8,
+      "total": 51,
+      "input": "['tmmzuxt']",
+      "expected": "5",
+      "got": "4",
+      "spec": "3965a837da09"
+     }
+    },
+    {
+     "n": 40,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-40.py",
+     "sha1": "1550d1b4b742ba212d2c5f8a61bdd466ca26c284",
+     "commit": "e57c760b17bfd8853873dbdb9b7427dcf06c73d4",
+     "date": "2026-12-10T22:24:46+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 51,
+      "total": 51,
+      "spec": "3965a837da09"
+     }
     }
    ]
   },
@@ -5580,6 +5613,21 @@
      "sha1": "1ea2468e9c64b9edc6ffe1e2f0e8bdb3002b15d6",
      "commit": "7e01da4868e71652994458e9c67e78b6ae419ed0",
      "date": "2026-10-23T10:20:11+01:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 50,
+      "total": 50,
+      "spec": "e438b3cb470c"
+     }
+    },
+    {
+     "n": 24,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/three-integer-sum/submission-24.py",
+     "sha1": "6d66cd7203be66be1971cf433d93316fbc0f0c21",
+     "commit": "0fffd7348643b24069d764f9e7e9a3afe08c669e",
+     "date": "2026-12-10T23:19:58+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",
