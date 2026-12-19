@@ -2,7 +2,7 @@
 id: sliding-window-shrink
 type: trace
 mistakes: [window-shrink]
-evidence: [longest-substring-without-duplicates#0-1, longest-substring-without-duplicates#2-4, longest-substring-without-duplicates#18, longest-substring-without-duplicates#19, longest-substring-without-duplicates#20, longest-substring-without-duplicates#21, longest-substring-without-duplicates#27, longest-substring-without-duplicates#28, longest-substring-without-duplicates#29-30, longest-substring-without-duplicates#31, longest-substring-without-duplicates#34, longest-substring-without-duplicates#35, longest-substring-without-duplicates#36, longest-substring-without-duplicates#38, longest-substring-without-duplicates#40]
+evidence: [longest-substring-without-duplicates#0-1, longest-substring-without-duplicates#2-4, longest-substring-without-duplicates#18, longest-substring-without-duplicates#19, longest-substring-without-duplicates#20, longest-substring-without-duplicates#21, longest-substring-without-duplicates#27, longest-substring-without-duplicates#28, longest-substring-without-duplicates#29-30, longest-substring-without-duplicates#31, longest-substring-without-duplicates#34, longest-substring-without-duplicates#35, longest-substring-without-duplicates#36, longest-substring-without-duplicates#38, longest-substring-without-duplicates#40, longest-substring-without-duplicates#41-42, longest-substring-without-duplicates#43]
 tags: [sliding-window, strings]
 ---
 ## Front
@@ -42,3 +42,5 @@ Am 17.11. dieselben Zwischenschritte noch einmal: erst weder Set noch Länge nac
 Am 8.12. mit Liste plus Set: erst nur aus der Liste entfernt, nicht aus dem Set (#34, IndexError), dann aus dem Set entfernt, aber das neue Zeichen nicht wieder eingetragen (#35: 4 statt 3). #36 ✔ Liste und Set müssen immer dieselben Zeichen enthalten.
 
 Am 10.12. mit zwei Pointern noch einmal dasselbe Muster: `l` rückte vor, die übersprungenen Zeichen blieben aber in `seen` → `tmmzuxt` lieferte 4 statt 5 (#38). #40 entfernt sie beim Vorrücken ✔
+
+Am 18.12. wieder mit Liste plus Set: das alte Zeichen raus aus Liste und Set, das neue aber nicht hinein → `dvdf` liefert 2 statt 3 (#41–42, wie #35). Dann aus dem Set entfernt, aber in der Liste gelassen → das Fenster enthält Duplikate, `xxxx` liefert 2 statt 1 (#43). Noch offen.

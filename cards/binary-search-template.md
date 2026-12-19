@@ -2,7 +2,7 @@
 id: binary-search-template
 type: concept
 mistakes: [binary-search-mid]
-evidence: [binary-search#0-1, binary-search#2-6, search-2d-matrix#1-2, search-2d-matrix#2-3, search-2d-matrix#4, search-2d-matrix#11-12, search-2d-matrix#13-16, search-2d-matrix#17]
+evidence: [binary-search#0-1, binary-search#2-6, search-2d-matrix#1-2, search-2d-matrix#2-3, search-2d-matrix#4, search-2d-matrix#11-12, search-2d-matrix#13-16, search-2d-matrix#17, binary-search#7-13, binary-search#14-17, binary-search#18, binary-search#20, binary-search#21-22]
 tags: [binary-search]
 ---
 ## Front
@@ -39,3 +39,11 @@ Deine Versuche am 28.10.:
 - #2–3: `(l_row - r_row) / 2` ist negativ, #4: `(r_row - l_row) / 2` vergisst das `l_row +`
 
 Am 31.10. bei Search 2D Matrix noch einmal: `l_col + (l_col + r_col) // 2` (#11–12), dann `l_col + (l_col - r_col) // 2`, wieder negativ (#13–16), und `r_col = r_col - 1` statt `col - 1` (#11–14). #17 ✔
+
+Am 18.12. Binary Search neu, 23 Versuche:
+
+- #7–17: nur ein Pointer `p`, der Sprung kommt aus `p` selbst (`p + p // 2`, `p + (p + 1)// 2`) statt aus dem verbleibenden Bereich
+- #18: eigener `sprung`, der aber nie kleiner wird; #19 halbiert ihn jede Runde ✔
+- #20: `while l < r` lässt `l == r` aus → `[5]`, target 5 liefert -1
+- #21–22: `r = len(nums)` → IndexError
+- #23–28: `pointer = pointer + step_size` statt aus `l` bzw. `r` → TIMEOUT (siehe Karte zu Endlosschleifen); #26 mit `pointer = l + step_size` ✔

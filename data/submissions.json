@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "0fffd7348643b24069d764f9e7e9a3afe08c669e",
-  "head_date": "2026-12-10T23:19:58+00:00"
+  "head": "76367e24adaf568219580de59dbf82869d10b86d",
+  "head_date": "2026-12-18T18:45:05+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -565,6 +565,406 @@
       "total": 51,
       "spec": "69d74c000d59"
      }
+    },
+    {
+     "n": 7,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-7.py",
+     "sha1": "7c61069bc079e3d7628435ba8db5892a0c659616",
+     "commit": "5b8841cd998a4b5a975cca705ef288e0c1175c1e",
+     "date": "2026-12-18T16:13:54+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 5,
+      "total": 51,
+      "input": "[[1, 2], 2]",
+      "expected": "1",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 8,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-8.py",
+     "sha1": "42bf0ce0eeea792519f988c94d4cb66565e3716c",
+     "commit": "d8a8f28bf48103b0ea1c835b6039879db8407c3d",
+     "date": "2026-12-18T16:14:53+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 2,
+      "total": 51,
+      "input": "[[5], 5]",
+      "expected": "0",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 9,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-9.py",
+     "sha1": "146a33b8109a492d52c8d52e3fa49dcbe3ec06a0",
+     "commit": "8692a15e32c00ad4b6bdd51cd9318595e01e3ba1",
+     "date": "2026-12-18T16:16:52+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 4,
+      "total": 51,
+      "input": "[[1, 2], 1]",
+      "expected": "0",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 10,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-10.py",
+     "sha1": "99495fb2c8f8b441e7b27a10b606e8f9c35753e0",
+     "commit": "03aa1fa016762102c80f0e789bd3d0208363e0c2",
+     "date": "2026-12-18T16:17:24+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 4,
+      "total": 51,
+      "input": "[[1, 2], 1]",
+      "expected": "0",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 11,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-11.py",
+     "sha1": "99495fb2c8f8b441e7b27a10b606e8f9c35753e0",
+     "commit": "60434ad622111372e5a2582763fcc035cb8c5991",
+     "date": "2026-12-18T16:17:45+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 4,
+      "total": 51,
+      "input": "[[1, 2], 1]",
+      "expected": "0",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 12,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-12.py",
+     "sha1": "26708e8570e513e73b4aa8d269bfe0a65f8b46d2",
+     "commit": "08ec7d20e8fd8e0a59e35e823402dd0c86723876",
+     "date": "2026-12-18T16:18:35+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 4,
+      "total": 51,
+      "input": "[[1, 2], 1]",
+      "expected": "0",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 13,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-13.py",
+     "sha1": "da614381af5fafe045effa25b27c4f6fed59b630",
+     "commit": "d4a2936b71537dd9a55515cf605fe34779ce9273",
+     "date": "2026-12-18T16:23:11+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 8,
+      "total": 51,
+      "input": "[[1, 3, 5, 7, 9], 10]",
+      "error": "IndexError: list index out of range",
+      "line": 14,
+      "code": "if nums[p] == target:",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 14,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-14.py",
+     "sha1": "98c9cd3e8013aa41b1f39dc0864cacd7dab26e86",
+     "commit": "1dc2f69f372a0f5b492d429a762498984e7f5641",
+     "date": "2026-12-18T16:49:07+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 8,
+      "total": 51,
+      "input": "[[1, 3, 5, 7, 9], 10]",
+      "error": "IndexError: list index out of range",
+      "line": 13,
+      "code": "if nums[p] == target:",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 15,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-15.py",
+     "sha1": "3f14054385d718fc322bc05abc112fbd11a16976",
+     "commit": "20b988983403030832dac941d8a951d40b3206d3",
+     "date": "2026-12-18T16:49:23+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 8,
+      "total": 51,
+      "input": "[[1, 3, 5, 7, 9], 10]",
+      "error": "IndexError: list index out of range",
+      "line": 12,
+      "code": "if nums[p] == target:",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 16,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-16.py",
+     "sha1": "54f35767f25586cc9357f42e15f6563f8de3831c",
+     "commit": "1f0f5af7e924f60a1dd194ac8a8c5e0984a6cf17",
+     "date": "2026-12-18T16:50:05+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 14,
+      "total": 51,
+      "input": "[[-50, -46, -23, -13, -10, 7, 34, 44], -13]",
+      "expected": "3",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 17,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-17.py",
+     "sha1": "04cc5f8fb4ad75f9e18ee56b1f90d4064fccc7da",
+     "commit": "df0b9662f3d4e8a9836a50dc81ddda75f2b09164",
+     "date": "2026-12-18T16:50:34+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 17,
+      "total": 51,
+      "input": "[[-34, -20, -2, 18, 28, 30, 33, 42, 49], 42]",
+      "expected": "7",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 18,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-18.py",
+     "sha1": "7b4462a30116d77d9d1c0fabd1e57a361c14beb3",
+     "commit": "f6a9b8e77b1de6b1fc711a88fb3c0860632be5ac",
+     "date": "2026-12-18T16:54:45+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 14,
+      "total": 51,
+      "input": "[[-50, -46, -23, -13, -10, 7, 34, 44], -13]",
+      "expected": "3",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 19,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-19.py",
+     "sha1": "37e0ee55c865316df1c4d70dc84d251275035e84",
+     "commit": "036fa538c3ebe93901c831d0d6f63b6ad6169708",
+     "date": "2026-12-18T16:55:38+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 51,
+      "total": 51,
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 20,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-20.py",
+     "sha1": "08635258dd8a002dfd119c774c238a5dc8365b0a",
+     "commit": "f6bcc99d2cbf8357246a332b6e35ee1615f4bc7b",
+     "date": "2026-12-18T17:42:20+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 2,
+      "total": 51,
+      "input": "[[5], 5]",
+      "expected": "0",
+      "got": "-1",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 21,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-21.py",
+     "sha1": "2a4e1a0b3f039840162fc7c14048836c2e4c10cf",
+     "commit": "987a9837e84ed5f304ba22b34b51b06d839a33d4",
+     "date": "2026-12-18T17:45:07+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 1,
+      "total": 51,
+      "input": "[[-1, 0, 2, 4, 6, 8], 3]",
+      "error": "IndexError: list index out of range",
+      "line": 11,
+      "code": "if nums[pointer] < target:",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 22,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-22.py",
+     "sha1": "9c121ba780670074bc1990548150e51a700fc127",
+     "commit": "e9416f1419da6e578cccea8fba7e20366e709243",
+     "date": "2026-12-18T17:45:37+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 1,
+      "total": 51,
+      "input": "[[-1, 0, 2, 4, 6, 8], 3]",
+      "error": "IndexError: list index out of range",
+      "line": 10,
+      "code": "if nums[pointer] < target:",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 23,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-23.py",
+     "sha1": "8ce41e52777f0e290160e1aebde6ccd2cf5eb61f",
+     "commit": "44dbe6dac2cad11f0ce126ae432a95669bf2e228",
+     "date": "2026-12-18T17:53:18+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "TIMEOUT",
+      "passed": 5,
+      "total": 51,
+      "input": "[[1, 2], 2]",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 24,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-24.py",
+     "sha1": "4d7c5ace4eee0da085d22fac4e9a12c2090c9670",
+     "commit": "caf9fe7787c929d097b62f79cada0294eb4863d5",
+     "date": "2026-12-18T17:54:14+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "TIMEOUT",
+      "passed": 5,
+      "total": 51,
+      "input": "[[1, 2], 2]",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 25,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-25.py",
+     "sha1": "7740e64d259b55bfad7f3b525829ffb5e227d081",
+     "commit": "3281594d3f4bf7ebad9fe9bb553661a85965572a",
+     "date": "2026-12-18T17:56:23+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "TIMEOUT",
+      "passed": 5,
+      "total": 51,
+      "input": "[[1, 2], 2]",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 26,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-26.py",
+     "sha1": "c49045c1bfb82ea2842c2b00a2975784307643e1",
+     "commit": "85db5f1985f4f719aab9fd4cfb3135b895981cda",
+     "date": "2026-12-18T17:56:54+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 51,
+      "total": 51,
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 27,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-27.py",
+     "sha1": "ca97f5a43db6c5bb403c6fc222f183844cd0bef3",
+     "commit": "a8cbab4bac197c7a022d9176efc7cb1151136211",
+     "date": "2026-12-18T18:03:41+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "TIMEOUT",
+      "passed": 5,
+      "total": 51,
+      "input": "[[1, 2], 2]",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 28,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-28.py",
+     "sha1": "82922764b6e718ea09a5fd924edc7b1a7f4381c4",
+     "commit": "dfedce4bd80e0746274026ccf293afe7f0da3b2d",
+     "date": "2026-12-18T18:04:52+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "TIMEOUT",
+      "passed": 5,
+      "total": 51,
+      "input": "[[1, 2], 2]",
+      "spec": "69d74c000d59"
+     }
+    },
+    {
+     "n": 29,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-search/submission-29.py",
+     "sha1": "3f4b657b22f3736fb4022367375c1a4a3c245f64",
+     "commit": "b90578d7d9509e11e4d96c0811973930697deeb1",
+     "date": "2026-12-18T18:06:35+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 51,
+      "total": 51,
+      "spec": "69d74c000d59"
+     }
     }
    ]
   },
@@ -1081,6 +1481,36 @@
      "sha1": "8a7537cda4166f38ed0fbf1a4ac7b0008d03aea4",
      "commit": "8bdedf6c6267bd3738a7274553cf2f74a8f27ff9",
      "date": "2026-11-01T22:17:48+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 47,
+      "total": 47,
+      "spec": "aa86dc7487a4"
+     }
+    },
+    {
+     "n": 5,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/daily-temperatures/submission-5.py",
+     "sha1": "59386bc01d932544ba203e75257a997d2162c5ac",
+     "commit": "16d2f26467603689b580c3687595c6983579bf9a",
+     "date": "2026-12-18T14:01:55+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 47,
+      "total": 47,
+      "spec": "aa86dc7487a4"
+     }
+    },
+    {
+     "n": 6,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/daily-temperatures/submission-6.py",
+     "sha1": "a68a1122986057389b3cf2529eb396cf0806e8f0",
+     "commit": "00a7604008f290da006f541e0a62d6d0fd13bbf5",
+     "date": "2026-12-18T14:28:24+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",
@@ -3899,6 +4329,60 @@
       "total": 51,
       "spec": "3965a837da09"
      }
+    },
+    {
+     "n": 41,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-41.py",
+     "sha1": "733598b6b93c5dce672d271cab816635935d6605",
+     "commit": "96db2094198b784d64937db0922280b07d12a5d0",
+     "date": "2026-12-18T18:43:41+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 6,
+      "total": 51,
+      "input": "['dvdf']",
+      "expected": "3",
+      "got": "2",
+      "spec": "3965a837da09"
+     }
+    },
+    {
+     "n": 42,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-42.py",
+     "sha1": "673781a6841b0d86dd523ef61b4c963d77dcf64b",
+     "commit": "c4f1751f99b04a80bfc8ad744e3182ed68ae8dda",
+     "date": "2026-12-18T18:44:53+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 6,
+      "total": 51,
+      "input": "['dvdf']",
+      "expected": "3",
+      "got": "2",
+      "spec": "3965a837da09"
+     }
+    },
+    {
+     "n": 43,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/longest-substring-without-duplicates/submission-43.py",
+     "sha1": "729941ad6ae608c1af67c388ce486107167d3bea",
+     "commit": "76367e24adaf568219580de59dbf82869d10b86d",
+     "date": "2026-12-18T18:45:05+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 1,
+      "total": 51,
+      "input": "['xxxx']",
+      "expected": "1",
+      "got": "2",
+      "spec": "3965a837da09"
+     }
     }
    ]
   },
@@ -4352,6 +4836,57 @@
      "sha1": "959e330c8fded0e6475ac733a15087da533c9a68",
      "commit": "ba4a6967fd9b362a44ca1ea8e615529f76419dc7",
      "date": "2026-12-09T14:05:00+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 51,
+      "total": 51,
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 8,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-8.py",
+     "sha1": "f8fffeec140e29da367cd410f160813fe9e7ec1e",
+     "commit": "a1fca01c5f546ec6dd8ee5e78a64718d7be17818",
+     "date": "2026-12-18T18:28:23+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 4,
+      "total": 51,
+      "input": "['a', 'a']",
+      "expected": "True",
+      "got": "False",
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 9,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-9.py",
+     "sha1": "eb85fa3c2d4f2ff7ddcffcc4c6002e4c7cfcbd53",
+     "commit": "bcd3e708427932ed5e2c5202a84a264cccda82b1",
+     "date": "2026-12-18T18:29:03+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 4,
+      "total": 51,
+      "input": "['a', 'a']",
+      "expected": "True",
+      "got": "False",
+      "spec": "10438852bebc"
+     }
+    },
+    {
+     "n": 11,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/permutation-string/submission-11.py",
+     "sha1": "cb4d2d90ee87cff89515a4aa06faafad40c1ba13",
+     "commit": "8a8f3ecee96f0dbd21468c841d4d8ecf7adff226",
+     "date": "2026-12-18T18:31:57+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",
