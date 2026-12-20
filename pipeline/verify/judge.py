@@ -17,7 +17,12 @@ PREAMBLE = ("from typing import *\nfrom collections import *\n"
             "class ListNode:\n"
             "    def __init__(self, val=0, next=None):\n"
             "        self.val = val\n"
-            "        self.next = next\n")
+            "        self.next = next\n"
+            "class TreeNode:\n"
+            "    def __init__(self, val=0, left=None, right=None):\n"
+            "        self.val = val\n"
+            "        self.left = left\n"
+            "        self.right = right\n")
 TIME_LIMIT_S = 2.0
 MEMORY_LIMIT = 1 << 30
 MAX_NODES = 100_000  # longer than any test list: the returned list has a cycle
@@ -49,6 +54,44 @@ def to_nodes(node_class, values):
     for v in reversed(values):
         head = node_class(v, head)
     return head
+
+
+def to_cycle(node_class, values, pos):
+    """List whose tail points back to the node at index pos (-1: no cycle)."""
+    nodes = [node_class(v) for v in values]
+    for a, b in zip(nodes, nodes[1:]):
+        a.next = b
+    if nodes and pos >= 0:
+        nodes[-1].next = nodes[pos]
+    return nodes[0] if nodes else None
+
+
+def to_tree(node_class, level_order):
+    """Binary tree from LeetCode's level order with None for missing children."""
+    if not level_order:
+        return None
+    root = node_class(level_order[0])
+    queue, i = [root], 1
+    for node in queue:
+        for side in ("left", "right"):
+            if i < len(level_order) and level_order[i] is not None:
+                child = node_class(level_order[i])
+                setattr(node, side, child)
+                queue.append(child)
+            i += 1
+    return root
+
+
+def find_node(root, val):
+    stack = [root]
+    while stack:
+        node = stack.pop()
+        if node is None:
+            continue
+        if node.val == val:
+            return node
+        stack += [node.left, node.right]
+    raise ValueError(f"no node with value {val}")
 
 
 def from_nodes(head):
@@ -96,9 +139,15 @@ def run(path, spec):
     for i, case in enumerate(cases):
         failed = {"passed": i, "total": len(cases), "input": short(case["args"])}
         args = copy.deepcopy(case["args"])
-        if compare == "linked_list":
+        if compare in ("linked_list", "inplace_list"):
             for k in spec.get("list_args", [0]):
                 args[k] = to_nodes(namespace["ListNode"], args[k])
+        elif compare == "cycle":
+            args = [to_cycle(namespace["ListNode"], *args)]
+        elif compare == "tree_node":
+            root = to_tree(namespace["TreeNode"], args[0])
+            args = [root] + [find_node(root, v) for v in args[1:]]
+        head = args[0] if args else None
         signal.setitimer(signal.ITIMER_REAL, TIME_LIMIT_S)
         try:
             if compare == "design":
@@ -119,9 +168,14 @@ def run(path, spec):
             signal.setitimer(signal.ITIMER_REAL, 0)
 
         expected = case["expected"]
-        if compare == "linked_list":
+        if compare == "tree_node":
+            if not hasattr(got, "val"):
+                return {"status": "WRONG_ANSWER", **failed, "expected": short(expected), "got": short(got),
+                        "note": f"returns {type(got).__name__} instead of TreeNode"}
+            got = got.val
+        if compare in ("linked_list", "inplace_list"):
             try:
-                got = from_nodes(got)
+                got = from_nodes(head if compare == "inplace_list" else got)
             except ValueError as e:
                 return {"status": "WRONG_ANSWER", **failed, "expected": short(expected), "got": short(got),
                         "note": str(e)}

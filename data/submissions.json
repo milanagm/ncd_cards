@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "76367e24adaf568219580de59dbf82869d10b86d",
-  "head_date": "2026-12-18T18:45:05+00:00"
+  "head": "8fa20db81bdc15d6cc2870668df811562397c7e4",
+  "head_date": "2026-12-20T00:58:32+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -1422,6 +1422,26 @@
     }
    ]
   },
+  "combination-target-sum": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/combination-target-sum/submission-0.py",
+     "sha1": "bcca7700d7be3315f9ce42a2051f49bded8a67ae",
+     "commit": "8fa20db81bdc15d6cc2870668df811562397c7e4",
+     "date": "2026-12-20T00:58:32+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 49,
+      "total": 49,
+      "spec": "815911cf0242"
+     }
+    }
+   ]
+  },
   "daily-temperatures": {
    "topic": "Data Structures & Algorithms",
    "submissions": [
@@ -2444,6 +2464,77 @@
     }
    ]
   },
+  "find-target-in-rotated-sorted-array": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/find-target-in-rotated-sorted-array/submission-0.py",
+     "sha1": "aa6e4fb8a0b184151a2592fa2e397711f05c7ccd",
+     "commit": "4e3eb29600862c81bd7a56f559b0c13c159c9b23",
+     "date": "2026-12-19T14:22:24+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 2,
+      "total": 50,
+      "input": "[[1], 1]",
+      "expected": "0",
+      "got": "-1",
+      "spec": "94b152c02d27"
+     }
+    },
+    {
+     "n": 1,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/find-target-in-rotated-sorted-array/submission-1.py",
+     "sha1": "359a45921f28a23e8d926ef9f4f0304c262f3fd0",
+     "commit": "2c468c060de616257e7af6bc07db586e04ab58ff",
+     "date": "2026-12-19T14:35:14+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 5,
+      "total": 50,
+      "input": "[[1, 3], 3]",
+      "expected": "1",
+      "got": "-1",
+      "spec": "94b152c02d27"
+     }
+    },
+    {
+     "n": 2,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/find-target-in-rotated-sorted-array/submission-2.py",
+     "sha1": "43d17282c5d89c5a04b6345e4057382ce73caa49",
+     "commit": "484287ce918059ac86aeeee88be9e69d21bb37b1",
+     "date": "2026-12-19T14:50:03+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 50,
+      "total": 50,
+      "spec": "94b152c02d27"
+     }
+    },
+    {
+     "n": 3,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/find-target-in-rotated-sorted-array/submission-3.py",
+     "sha1": "1bae0e9cecfd94282d19ab8f6d86db1ffe79aff3",
+     "commit": "28a23fd9274d7766824bcab4b3f053a3c00a5d1b",
+     "date": "2026-12-19T14:51:03+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 50,
+      "total": 50,
+      "spec": "94b152c02d27"
+     }
+    }
+   ]
+  },
   "is-anagram": {
    "topic": "Data Structures & Algorithms",
    "submissions": [
@@ -2938,6 +3029,48 @@
       "line": 7,
       "code": "if not l_p.allnum:",
       "spec": "eb5c7a42a8d7"
+     }
+    }
+   ]
+  },
+  "linked-list-cycle-detection": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/linked-list-cycle-detection/submission-0.py",
+     "sha1": "ffcdaf827583e043a069868a1fa67181069f609a",
+     "commit": "a7193fdaf9e5abf1bad8091c6827632be5ec83e1",
+     "date": "2026-12-19T17:48:55+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 9,
+      "total": 50,
+      "input": "[[], -1]",
+      "error": "AttributeError: 'NoneType' object has no attribute 'next'",
+      "line": 12,
+      "code": "while current.next != None:",
+      "spec": "0cf22a2f9053"
+     }
+    },
+    {
+     "n": 1,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/linked-list-cycle-detection/submission-1.py",
+     "sha1": "66ff52e1bd71643dcfd93498434ea142e2ce4059",
+     "commit": "ce22cdd2175d0e7664cc55e95e8a183be55b8080",
+     "date": "2026-12-19T17:49:18+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 19,
+      "total": 50,
+      "input": "[[-2, 2, -2, 2], -1]",
+      "expected": "False",
+      "got": "True",
+      "spec": "0cf22a2f9053"
      }
     }
    ]
@@ -4386,6 +4519,26 @@
     }
    ]
   },
+  "lowest-common-ancestor-in-binary-search-tree": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py",
+     "sha1": "3c5c209e68e4115bbde22ce5924f4edd5ffd03ed",
+     "commit": "19c64fc2afc092a50d6e58b65c8aab7587af0bde",
+     "date": "2026-12-19T20:26:02+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 47,
+      "total": 47,
+      "spec": "b2e3264fb8d0"
+     }
+    }
+   ]
+  },
   "max-water-container": {
    "topic": "Data Structures & Algorithms",
    "submissions": [
@@ -4579,6 +4732,21 @@
      "sha1": "3fba4b859c67c49d5871e6b7f9c6595b6e614720",
      "commit": "0d6f92338154b578701e95b5256d17b8b667ab6c",
      "date": "2026-11-03T22:47:20+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 47,
+      "total": 47,
+      "spec": "950b273e94d7"
+     }
+    },
+    {
+     "n": 4,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/merge-two-sorted-linked-lists/submission-4.py",
+     "sha1": "c90ddbfb0d35e48780f0ff6c66cd120aab02eb47",
+     "commit": "a67d1ef123f1b68764f7658f1daf5ff6ec87bb91",
+     "date": "2026-12-19T16:57:28+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",
@@ -5039,6 +5207,41 @@
     }
    ]
   },
+  "reorder-linked-list": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/reorder-linked-list/submission-0.py",
+     "sha1": "fa2d4e6e2f2a176ef83ca31d795aadbe6e0f0168",
+     "commit": "c45b246967ec14c8ddb5cab66c3250ca67e01646",
+     "date": "2026-12-19T18:48:19+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 46,
+      "total": 46,
+      "spec": "b3229c6ce331"
+     }
+    },
+    {
+     "n": 1,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/reorder-linked-list/submission-1.py",
+     "sha1": "ab1a0dfd0792a56c8fca1c766a7e71f9a6757b4f",
+     "commit": "09a889aecdb56519194d6bd8449c57e98d9c5017",
+     "date": "2026-12-19T18:48:29+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 46,
+      "total": 46,
+      "spec": "b3229c6ce331"
+     }
+    }
+   ]
+  },
   "reverse-a-linked-list": {
    "topic": "Data Structures & Algorithms",
    "submissions": [
@@ -5310,6 +5513,21 @@
      "sha1": "9cbc9768d36fa9eaa03a7386e1c2dad6e790372b",
      "commit": "a6e27f9785b56b1a33b474a0453be5f6b25dd171",
      "date": "2026-10-31T19:33:17+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 46,
+      "total": 46,
+      "spec": "e1cc8b7ce41b"
+     }
+    },
+    {
+     "n": 15,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/reverse-a-linked-list/submission-15.py",
+     "sha1": "e9cb17ec53768780566d409c3a5cfc40a2452ac8",
+     "commit": "c81d34b6f4fb274df49de95569dd9565da1bed19",
+     "date": "2026-12-19T16:25:13+00:00",
      "bulk_sync": false,
      "verdict": {
       "status": "PASS",
@@ -5787,6 +6005,26 @@
       "passed": 49,
       "total": 49,
       "spec": "0b9e1e9ba5b8"
+     }
+    }
+   ]
+  },
+  "subsets": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/subsets/submission-0.py",
+     "sha1": "5ddaada0841e21b2cccdfecf82562a62a404c4bc",
+     "commit": "0d9468a67e572beff09e18333053790a28fd0397",
+     "date": "2026-12-19T22:46:12+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 45,
+      "total": 45,
+      "spec": "907f71dcebd5"
      }
     }
    ]

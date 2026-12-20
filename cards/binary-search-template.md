@@ -2,7 +2,7 @@
 id: binary-search-template
 type: concept
 mistakes: [binary-search-mid]
-evidence: [binary-search#0-1, binary-search#2-6, search-2d-matrix#1-2, search-2d-matrix#2-3, search-2d-matrix#4, search-2d-matrix#11-12, search-2d-matrix#13-16, search-2d-matrix#17, binary-search#7-13, binary-search#14-17, binary-search#18, binary-search#20, binary-search#21-22]
+evidence: [binary-search#0-1, binary-search#2-6, search-2d-matrix#1-2, search-2d-matrix#2-3, search-2d-matrix#4, search-2d-matrix#11-12, search-2d-matrix#13-16, search-2d-matrix#17, binary-search#7-13, binary-search#14-17, binary-search#18, binary-search#20, binary-search#21-22, find-target-in-rotated-sorted-array#0, find-target-in-rotated-sorted-array#0-1]
 tags: [binary-search]
 ---
 ## Front
@@ -47,3 +47,5 @@ Am 18.12. Binary Search neu, 23 Versuche:
 - #20: `while l < r` lässt `l == r` aus → `[5]`, target 5 liefert -1
 - #21–22: `r = len(nums)` → IndexError
 - #23–28: `pointer = pointer + step_size` statt aus `l` bzw. `r` → TIMEOUT (siehe Karte zu Endlosschleifen); #26 mit `pointer = l + step_size` ✔
+
+Am 19.12. bei Find Target in Rotated Sorted Array zwei alte Fehler auf einmal: `while l < r` (#0, `[1]` liefert -1) und `mid = (r - l) // 2` ohne `l +` wie am 28.10. (#0–1). #2 mit `(r + l) // 2` ✔

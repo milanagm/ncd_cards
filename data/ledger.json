@@ -236,7 +236,8 @@
     {"ref": "validate-parentheses#0-2", "snippet": "if open_plain[-1] == \"(\":", "note": "`open_plain[-1]` auf leerem Stack → IndexError bei `)`; #3 prüft `open_plain and ...`"},
     {"ref": "validate-parentheses#5", "snippet": "return False return True", "note": "am Ende nicht geprüft, ob der Stack leer ist → `(` liefert True; #6: `return len(stack) == 0`"},
     {"ref": "minimum-stack#6", "snippet": "self.min_stack.append(min(val,self.min_stack[-1]))", "note": "beim ersten `push` ist `min_stack` leer → `[-1]` gibt IndexError; #7 prüft `if self.min_stack:`"},
-    {"ref": "evaluate-reverse-polish-notation#16-19", "snippet": "if i.isalnum():", "note": "`'-11'.isalnum()` ist False: eine negative Zahl landet im Operator-Zweig, und der Stack läuft leer → IndexError (#18–19); #20 prüft `i not in {\"+\", \"-\", \"*\", \"/\"}`"}
+    {"ref": "evaluate-reverse-polish-notation#16-19", "snippet": "if i.isalnum():", "note": "`'-11'.isalnum()` ist False: eine negative Zahl landet im Operator-Zweig, und der Stack läuft leer → IndexError (#18–19); #20 prüft `i not in {\"+\", \"-\", \"*\", \"/\"}`"},
+    {"ref": "linked-list-cycle-detection#0", "snippet": "current = head seen = set() while current.next != None:", "note": "leere Liste: `None.next` → AttributeError; #1 prüft vorher `head == None`"}
    ]
   },
   {
@@ -348,7 +349,8 @@
     {"ref": "top-k-elements-in-list#39", "snippet": "maxk.append( max(counter, key= counter.get))", "note": "das Maximum wird nicht entfernt → `[3, 3]`"},
     {"ref": "longest-repeating-substring-with-replacement#7", "snippet": "if s[i+n] != s[i]:", "note": "Zielzeichen ist wieder fest `s[i]`: bei `ABBB`, k = 2 wird das `A` nie ersetzt → 3 statt 4 (latent schon in #6)"},
     {"ref": "permutation-string#0", "snippet": "if s2[i] in t: result.append(s2[i])", "note": "Zeichen, die nicht in `s1` vorkommen, werden übersprungen statt das Fenster abzubrechen → `ab` in `eidboaoo` gilt als gefunden"},
-    {"ref": "permutation-string#4", "snippet": "while s2[r] in t:", "note": "`sub` wird nur bei passender Länge geleert, nicht wenn ein fremdes Zeichen kommt → `b` und `a` aus verschiedenen Stellen ergeben True"}
+    {"ref": "permutation-string#4", "snippet": "while s2[r] in t:", "note": "`sub` wird nur bei passender Länge geleert, nicht wenn ein fremdes Zeichen kommt → `b` und `a` aus verschiedenen Stellen ergeben True"},
+    {"ref": "find-target-in-rotated-sorted-array#0", "snippet": "diff = nums[0] - s_nums[s_i]", "note": "sucht in einer sortierten Kopie; den Index dort zurück ins rotierte Array umzurechnen klappt mit einer Wertdifferenz nicht. #1 sucht den Index danach linear, damit ist die Lösung O(n)"}
    ]
   },
   {
@@ -374,7 +376,9 @@
     {"ref": "binary-search#14-17", "snippet": "p + (p + 1)// 2", "note": "Sprung wieder aus `p` berechnet; nach links springt `p // 2` Richtung 0 statt um den halben Bereich"},
     {"ref": "binary-search#18", "snippet": "p = min(p + (sprung + 1)// 2, len(nums) -1)", "note": "`sprung` bleibt jede Runde gleich groß; #19 halbiert ihn mit `sprung = (sprung + 1)// 2` ✔"},
     {"ref": "binary-search#20", "snippet": "while l < r and l > -1", "note": "`l < r` lässt den letzten Kandidaten `l == r` aus → `[5]`, target 5 liefert -1"},
-    {"ref": "binary-search#21-22", "snippet": "r = len(nums) pointer = 0", "note": "`r = len(nums)` liegt hinter dem letzten Index → IndexError; #24 mit `len(nums) - 1`"}
+    {"ref": "binary-search#21-22", "snippet": "r = len(nums) pointer = 0", "note": "`r = len(nums)` liegt hinter dem letzten Index → IndexError; #24 mit `len(nums) - 1`"},
+    {"ref": "find-target-in-rotated-sorted-array#0", "snippet": "while l < r and tries > 0:", "note": "`l < r` lässt `l == r` aus → `[1]`, target 1 liefert -1, wie Binary Search #20 am Vortag; #1 mit `l <= r`"},
+    {"ref": "find-target-in-rotated-sorted-array#0-1", "snippet": "mid = (r - l) // 2", "note": "halber Abstand ohne `l +`, wie Search 2D Matrix #4 am 28.10.: rückt `l` nach rechts, bleibt `mid` vorn → `[1, 3]`, target 3 liefert -1 (#1); #2 mit `(r + l) // 2` ✔"}
    ]
   },
   {
@@ -405,7 +409,8 @@
     {"ref": "reverse-a-linked-list#6-9", "snippet": "head.next = initial[p_next]", "note": "Wert statt Knoten; #10 baut `ListNode(initial[p_next])`"},
     {"ref": "reverse-a-linked-list#8-9", "snippet": "while head.val != None:", "note": "prüft den Wert statt den Knoten: am Ende ist `head` selbst `None` → AttributeError"},
     {"ref": "merge-two-sorted-linked-lists#2", "snippet": "current_head = min(list1, list2)", "note": "`min` vergleicht die Knoten selbst; `ListNode` kennt kein `<` → TypeError. #3 vergleicht `list1.val <= list2.val`"},
-    {"ref": "merge-two-sorted-linked-lists#2", "snippet": "next_min = min(list1.next, list2.next) current_head.next = next_min", "note": "latent: `current_head` rückt nie weiter, jede Runde überschreibt dasselbe `next`; #3 ergänzt `current_head = current_head.next`"}
+    {"ref": "merge-two-sorted-linked-lists#2", "snippet": "next_min = min(list1.next, list2.next) current_head.next = next_min", "note": "latent: `current_head` rückt nie weiter, jede Runde überschreibt dasselbe `next`; #3 ergänzt `current_head = current_head.next`"},
+    {"ref": "linked-list-cycle-detection#0-1", "snippet": "if current.val in seen: return True", "note": "merkt sich Werte statt Knoten: ein doppelter Wert gilt schon als Zyklus → `[-2, 2, -2, 2]` ohne Zyklus liefert True"}
    ]
   },
   {
@@ -503,16 +508,21 @@
   {"problem": "longest-substring-without-duplicates", "pattern": "Sliding Window mit Set", "solved": "longest-substring-without-duplicates#21", "note": "am 26.10. mit Liste und Slicing gelöst (#7), am 27.10. mit Set in 14 Versuchen neu"},
   {"problem": "binary-search", "pattern": "Binary Search: halbieren mit l, r, mid", "solved": "binary-search#26", "note": "#6 bestand mit Einerschritten (O(n)); am 18.12. echt halbiert: #19 mit halbiertem `sprung`, #26 mit `l`, `r` und `pointer = l + (r - l) // 2`"},
   {"problem": "eating-bananas", "pattern": "Binary Search auf die Antwort: kleinstes k mit Stunden ≤ h", "solved": "eating-bananas#10"},
-  {"problem": "reverse-a-linked-list", "pattern": "prev/curr umhängen, in place", "solved": "reverse-a-linked-list#14", "note": "#12 mit Hilfsliste, also O(n) Speicher"},
+  {"problem": "reverse-a-linked-list", "pattern": "prev/curr umhängen, in place", "solved": "reverse-a-linked-list#14", "note": "#12 mit Hilfsliste, also O(n) Speicher; am 19.12. auf Anhieb in place (#15)"},
   {"problem": "search-2d-matrix", "pattern": "Binary Search erst über Zeilen, dann in der Zeile", "solved": "search-2d-matrix#17"},
   {"problem": "validate-parentheses", "pattern": "Stack: öffnende Klammern pushen, beim Schließen das oberste vergleichen", "solved": "validate-parentheses#6", "note": "#9 mit `replace`-Trick, O(n²)"},
   {"problem": "minimum-stack", "pattern": "Zweiter Stack mit dem Minimum je Ebene", "solved": "minimum-stack#7", "note": "#5 bestand mit `min(self.stack)`, also O(n) pro `getMin`"},
   {"problem": "evaluate-reverse-polish-notation", "pattern": "Stack: Operanden holen, Ergebnis zurücklegen", "solved": "evaluate-reverse-polish-notation#10"},
   {"problem": "daily-temperatures", "pattern": "Monotoner Stack mit wartenden Indizes", "solved": "daily-temperatures#3", "note": "#2 bestand mit O(n²) über alle Paare; am 18.12. erst wieder O(n²) (#5), dann Stack (#6)"},
-  {"problem": "merge-two-sorted-linked-lists", "pattern": "Kleineren Knoten anhängen, Rest der anderen Liste dranhängen", "solved": "merge-two-sorted-linked-lists#3"},
+  {"problem": "merge-two-sorted-linked-lists", "pattern": "Kleineren Knoten anhängen, Rest der anderen Liste dranhängen", "solved": "merge-two-sorted-linked-lists#3", "note": "am 19.12. ohne Dummy-Knoten erneut gelöst (#4)"},
   {"problem": "car-fleet", "pattern": "Nach Position sortieren, Ankunftszeiten vergleichen", "solved": "car-fleet#7", "note": "#0–6 simulierten Schritt für Schritt"},
   {"problem": "find-minimum-in-rotated-sorted-array", "pattern": "Binary Search: Mitte mit dem rechten Rand vergleichen", "solved": "find-minimum-in-rotated-sorted-array#0", "note": "#0 besteht mit `min()`, also O(n); die Binary Search steht noch aus"},
   {"problem": "permutation-string", "pattern": "Fenster fester Länge, sortiert vergleichen", "solved": "permutation-string#7", "note": "O(n · m log m); mit Zählern statt Sortieren O(n)"},
-  {"problem": "longest-repeating-substring-with-replacement", "pattern": "Pro Buchstabe ein Sliding Window mit höchstens k fremden Zeichen", "solved": "longest-repeating-substring-with-replacement#12", "note": "O(26 · n); kürzer mit Länge − häufigstes Zeichen ≤ k"}
+  {"problem": "longest-repeating-substring-with-replacement", "pattern": "Pro Buchstabe ein Sliding Window mit höchstens k fremden Zeichen", "solved": "longest-repeating-substring-with-replacement#12", "note": "O(26 · n); kürzer mit Länge − häufigstes Zeichen ≤ k"},
+  {"problem": "find-target-in-rotated-sorted-array", "pattern": "Binary Search in sortierter Kopie, Index danach linear gesucht", "solved": "find-target-in-rotated-sorted-array#2", "note": "O(n log n) durch das Sortieren; verlangt ist O(log n): direkt im rotierten Array halbieren und pro Schritt prüfen, welche Hälfte sortiert ist"},
+  {"problem": "combination-target-sum", "pattern": "Kombinationen iterativ aufbauen, jede Zahl beliebig oft", "solved": "combination-target-sum#0", "note": "baut alle Kombinationen mit Summe ≤ target und filtert am Ende; Backtracking bricht früher ab"},
+  {"problem": "subsets", "pattern": "Iterativ: jede bisherige Teilmenge plus die neue Zahl", "solved": "subsets#0"},
+  {"problem": "lowest-common-ancestor-in-binary-search-tree", "pattern": "Pfade von der Wurzel zu p und q vergleichen", "solved": "lowest-common-ancestor-in-binary-search-tree#0", "note": "direkter: von der Wurzel absteigen, bis p und q auf verschiedenen Seiten liegen, O(1) Speicher"},
+  {"problem": "reorder-linked-list", "pattern": "Knoten in ein Array, dann abwechselnd vorn und hinten verketten", "solved": "reorder-linked-list#0", "note": "O(n) Speicher; in place: Mitte finden, zweite Hälfte umdrehen, verschränken"}
  ]
 }
