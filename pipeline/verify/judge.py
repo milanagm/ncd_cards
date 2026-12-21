@@ -168,6 +168,8 @@ def run(path, spec):
             signal.setitimer(signal.ITIMER_REAL, 0)
 
         expected = case["expected"]
+        if compare == "inplace":
+            got = head
         if compare == "tree_node":
             if not hasattr(got, "val"):
                 return {"status": "WRONG_ANSWER", **failed, "expected": short(expected), "got": short(got),

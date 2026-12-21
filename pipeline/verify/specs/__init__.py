@@ -3,6 +3,7 @@
 COMPARE is one of: exact | unordered (list order irrelevant) | groups (order of groups and inside
 groups irrelevant) | codec (decode(encode(x)) must equal x) | linked_list (the arguments at LIST_ARGS, by default
 only the first, are passed as ListNode chains, the returned chain is compared as a list; write inputs and reference with plain lists) |
+inplace (the return value is ignored, the first argument is compared after the call) |
 inplace_list (like linked_list, but the return value is ignored and the list
 starting at the original head is compared after the call) |
 cycle (args are (values, pos): a list whose tail points to index pos, -1 for none) |

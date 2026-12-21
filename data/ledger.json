@@ -28,7 +28,8 @@
     {"ref": "buy-and-sell-crypto#10", "snippet": "for i in prices:", "note": "wieder wie #4: ein Preis als Startindex und als Kaufpreis → 3 statt 0 bei `[10, 8, 7, 5, 2]`"},
     {"ref": "top-k-elements-in-list#34-36", "snippet": "result.append(counter[m])", "note": "hängt die Anzahl statt des Elements an → `[2]` statt `[7]`; #37 `append(m)`"},
     {"ref": "string-encode-and-decode#15", "snippet": "while i != \"#\": l += i", "note": "Index `i` statt Zeichen `s[i]` verglichen und angehängt → TypeError"},
-    {"ref": "string-encode-and-decode#16", "snippet": "while i != \"#\":", "note": "vergleicht weiter den Index mit `#`, die Schleife läuft übers Ende → IndexError; #17: `s[i] != \"#\"`"}
+    {"ref": "string-encode-and-decode#16", "snippet": "while i != \"#\":", "note": "vergleicht weiter den Index mit `#`, die Schleife läuft übers Ende → IndexError; #17: `s[i] != \"#\"`"},
+    {"ref": "islands-and-treasure#0", "snippet": "tresures.add(grid[i][j])", "note": "latent: legt den Wert `0` ins Set statt der Position `(i, j)`; das Set kann so nie sagen, wo ein Schatz liegt"}
    ]
   },
   {
@@ -112,7 +113,8 @@
     {"ref": "products-of-array-discluding-self#10", "snippet": "for i in range(nums):", "note": "`range` mit einer Liste"},
     {"ref": "products-of-array-discluding-self#11", "snippet": "for i in range(result):", "note": "gleich danach noch einmal; #12 korrigiert"},
     {"ref": "top-k-elements-in-list#40", "snippet": "counter.remove(m)", "note": "Dicts haben kein `remove`: `del counter[m]` (#41) oder `counter.pop(m)`"},
-    {"ref": "top-k-elements-in-list#44", "snippet": "counter[i] = counter[i].get(i, 0) + 1", "note": "`get` auf dem Wert `counter[i]` statt auf dem Dict; der Key fehlt noch → KeyError; #45 korrigiert"}
+    {"ref": "top-k-elements-in-list#44", "snippet": "counter[i] = counter[i].get(i, 0) + 1", "note": "`get` auf dem Wert `counter[i]` statt auf dem Dict; der Key fehlt noch → KeyError; #45 korrigiert"},
+    {"ref": "islands-and-treasure#0", "snippet": "for i in row:", "note": "umgekehrt zu `range(liste)`: `for i in row:` läuft über die Zahl `row` → TypeError: 'int' object is not iterable; gemeint `range(row)`"}
    ]
   },
   {
@@ -523,6 +525,8 @@
   {"problem": "combination-target-sum", "pattern": "Kombinationen iterativ aufbauen, jede Zahl beliebig oft", "solved": "combination-target-sum#0", "note": "baut alle Kombinationen mit Summe ≤ target und filtert am Ende; Backtracking bricht früher ab"},
   {"problem": "subsets", "pattern": "Iterativ: jede bisherige Teilmenge plus die neue Zahl", "solved": "subsets#0"},
   {"problem": "lowest-common-ancestor-in-binary-search-tree", "pattern": "Pfade von der Wurzel zu p und q vergleichen", "solved": "lowest-common-ancestor-in-binary-search-tree#0", "note": "direkter: von der Wurzel absteigen, bis p und q auf verschiedenen Seiten liegen, O(1) Speicher"},
-  {"problem": "reorder-linked-list", "pattern": "Knoten in ein Array, dann abwechselnd vorn und hinten verketten", "solved": "reorder-linked-list#0", "note": "O(n) Speicher; in place: Mitte finden, zweite Hälfte umdrehen, verschränken"}
+  {"problem": "reorder-linked-list", "pattern": "Knoten in ein Array, dann abwechselnd vorn und hinten verketten", "solved": "reorder-linked-list#0", "note": "O(n) Speicher; in place: Mitte finden, zweite Hälfte umdrehen, verschränken"},
+  {"problem": "count-number-of-islands", "pattern": "DFS-Flood-Fill: jede neue 1 zählt, dann die ganze Insel auf 0 setzen", "solved": "count-number-of-islands#0"},
+  {"problem": "max-area-of-island", "pattern": "DFS-Flood-Fill, die Rekursion gibt die Größe zurück", "solved": "max-area-of-island#0"}
  ]
 }
