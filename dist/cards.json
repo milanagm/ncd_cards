@@ -32,14 +32,14 @@
  },
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "994ec5ff8b69c5c05f2d5801fced33c58f93a40f",
-  "head_date": "2026-12-20T22:52:50+00:00"
+  "head": "b8b61e8304bd896a77cea78cf31b0b4133146cae",
+  "head_date": "2026-12-23T23:55:54+00:00"
  },
  "stats": {
-  "submissions": 456,
+  "submissions": 457,
   "statuses": {
    "WRONG_ANSWER": 162,
-   "PASS": 148,
+   "PASS": 149,
    "RUNTIME_ERROR": 127,
    "TIMEOUT": 15,
    "LOAD_ERROR": 4

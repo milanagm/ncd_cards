@@ -527,6 +527,7 @@
   {"problem": "lowest-common-ancestor-in-binary-search-tree", "pattern": "Pfade von der Wurzel zu p und q vergleichen", "solved": "lowest-common-ancestor-in-binary-search-tree#0", "note": "direkter: von der Wurzel absteigen, bis p und q auf verschiedenen Seiten liegen, O(1) Speicher"},
   {"problem": "reorder-linked-list", "pattern": "Knoten in ein Array, dann abwechselnd vorn und hinten verketten", "solved": "reorder-linked-list#0", "note": "O(n) Speicher; in place: Mitte finden, zweite Hälfte umdrehen, verschränken"},
   {"problem": "count-number-of-islands", "pattern": "DFS-Flood-Fill: jede neue 1 zählt, dann die ganze Insel auf 0 setzen", "solved": "count-number-of-islands#0"},
-  {"problem": "max-area-of-island", "pattern": "DFS-Flood-Fill, die Rekursion gibt die Größe zurück", "solved": "max-area-of-island#0"}
+  {"problem": "max-area-of-island", "pattern": "DFS-Flood-Fill, die Rekursion gibt die Größe zurück", "solved": "max-area-of-island#0"},
+  {"problem": "remove-node-from-end-of-linked-list", "pattern": "Knoten in eine Liste sammeln, dann den Vorgänger umhängen", "solved": "remove-node-from-end-of-linked-list#0", "note": "O(n) Speicher; ohne Hilfsliste: zwei Pointer mit n Knoten Abstand, ein Dummy-Knoten erspart den Sonderfall für den Kopf"}
  ]
 }
