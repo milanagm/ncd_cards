@@ -7,6 +7,8 @@ inplace (the return value is ignored, the first argument is compared after the c
 inplace_list (like linked_list, but the return value is ignored and the list
 starting at the original head is compared after the call) |
 cycle (args are (values, pos): a list whose tail points to index pos, -1 for none) |
+tree (the first argument is a tree in LeetCode's level order with None for gaps, the returned tree is
+compared in the same form) |
 tree_node (args are (level_order, *values): the tree in LeetCode's level order with None for gaps, every
 further value is passed as the node holding it; the returned node is compared by its val) |
 design (CLASS names the class; args are (ops, params) as on LeetCode, the first op constructs the object,

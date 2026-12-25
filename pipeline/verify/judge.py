@@ -82,6 +82,25 @@ def to_tree(node_class, level_order):
     return root
 
 
+def from_tree(root):
+    """Binary tree back to level order with None gaps, trailing None cut; raises ValueError for non-trees."""
+    out, queue, seen = [], [root], 0
+    for node in queue:
+        if node is None:
+            out.append(None)
+            continue
+        if not hasattr(node, "val") or not hasattr(node, "left") or not hasattr(node, "right"):
+            raise ValueError(f"returns {type(node).__name__} instead of TreeNode")
+        seen += 1
+        if seen > MAX_NODES:
+            raise ValueError("returned tree has a cycle")
+        out.append(node.val)
+        queue += [node.left, node.right]
+    while out and out[-1] is None:
+        out.pop()
+    return out
+
+
 def find_node(root, val):
     stack = [root]
     while stack:
@@ -144,6 +163,8 @@ def run(path, spec):
                 args[k] = to_nodes(namespace["ListNode"], args[k])
         elif compare == "cycle":
             args = [to_cycle(namespace["ListNode"], *args)]
+        elif compare == "tree":
+            args[0] = to_tree(namespace["TreeNode"], args[0])
         elif compare == "tree_node":
             root = to_tree(namespace["TreeNode"], args[0])
             args = [root] + [find_node(root, v) for v in args[1:]]
@@ -170,6 +191,12 @@ def run(path, spec):
         expected = case["expected"]
         if compare == "inplace":
             got = head
+        if compare == "tree":
+            try:
+                got = from_tree(got)
+            except ValueError as e:
+                return {"status": "WRONG_ANSWER", **failed, "expected": short(expected), "got": short(got),
+                        "note": str(e)}
         if compare == "tree_node":
             if not hasattr(got, "val"):
                 return {"status": "WRONG_ANSWER", **failed, "expected": short(expected), "got": short(got),

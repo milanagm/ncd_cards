@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "b8b61e8304bd896a77cea78cf31b0b4133146cae",
-  "head_date": "2026-12-23T23:55:54+00:00"
+  "head": "059aaabed24ba2ea3488109a16f9f07ac3822751",
+  "head_date": "2026-12-24T15:07:54+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -2551,6 +2551,26 @@
       "passed": 50,
       "total": 50,
       "spec": "94b152c02d27"
+     }
+    }
+   ]
+  },
+  "invert-a-binary-tree": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/invert-a-binary-tree/submission-0.py",
+     "sha1": "2556cef8b2c4cecd586b400771686f7d94c95759",
+     "commit": "059aaabed24ba2ea3488109a16f9f07ac3822751",
+     "date": "2026-12-24T15:07:54+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 48,
+      "total": 48,
+      "spec": "eb8f6c924fb1"
      }
     }
    ]
