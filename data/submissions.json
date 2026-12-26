@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "059aaabed24ba2ea3488109a16f9f07ac3822751",
-  "head_date": "2026-12-24T15:07:54+00:00"
+  "head": "b144c4fe35f7edf94b5f119bc59b2ed26a438f40",
+  "head_date": "2026-12-25T17:47:07+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -1557,6 +1557,26 @@
       "passed": 47,
       "total": 47,
       "spec": "aa86dc7487a4"
+     }
+    }
+   ]
+  },
+  "depth-of-binary-tree": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/depth-of-binary-tree/submission-0.py",
+     "sha1": "d0900e4668858942501c074f00ce4fd13ef25f29",
+     "commit": "b144c4fe35f7edf94b5f119bc59b2ed26a438f40",
+     "date": "2026-12-25T17:47:07+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 47,
+      "total": 47,
+      "spec": "eeda4fe1de77"
      }
     }
    ]

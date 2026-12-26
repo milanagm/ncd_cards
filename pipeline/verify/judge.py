@@ -163,7 +163,7 @@ def run(path, spec):
                 args[k] = to_nodes(namespace["ListNode"], args[k])
         elif compare == "cycle":
             args = [to_cycle(namespace["ListNode"], *args)]
-        elif compare == "tree":
+        elif compare in ("tree", "tree_in"):
             args[0] = to_tree(namespace["TreeNode"], args[0])
         elif compare == "tree_node":
             root = to_tree(namespace["TreeNode"], args[0])
