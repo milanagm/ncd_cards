@@ -1,8 +1,8 @@
 {
  "source": {
   "repo": "milanagm/ncd_subs",
-  "head": "b144c4fe35f7edf94b5f119bc59b2ed26a438f40",
-  "head_date": "2026-12-25T17:47:07+00:00"
+  "head": "1d904d8e7ed0397a823b83ef3a194ac8dec615d0",
+  "head_date": "2026-12-26T14:55:43+00:00"
  },
  "problems": {
   "anagram-groups": {
@@ -434,6 +434,29 @@
       "passed": 47,
       "total": 47,
       "spec": "cb2aeedb47a3"
+     }
+    }
+   ]
+  },
+  "balanced-binary-tree": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/balanced-binary-tree/submission-0.py",
+     "sha1": "18c9a9d05187deb398242a367d44c74a9260969f",
+     "commit": "1d904d8e7ed0397a823b83ef3a194ac8dec615d0",
+     "date": "2026-12-26T14:55:43+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "WRONG_ANSWER",
+      "passed": 0,
+      "total": 48,
+      "input": "[[1, 2, 3, None, None, 4]]",
+      "expected": "True",
+      "got": "False",
+      "spec": "f79286c29c0e"
      }
     }
    ]
@@ -964,6 +987,45 @@
       "passed": 51,
       "total": 51,
       "spec": "69d74c000d59"
+     }
+    }
+   ]
+  },
+  "binary-tree-diameter": {
+   "topic": "Data Structures & Algorithms",
+   "submissions": [
+    {
+     "n": 0,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-tree-diameter/submission-0.py",
+     "sha1": "dd5a210bd05b0e2977cac79bf2dcad8afd68f602",
+     "commit": "749b2409fe2d304b9be45478d83aa1b83dd8dc8b",
+     "date": "2026-12-26T10:49:48+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "RUNTIME_ERROR",
+      "passed": 0,
+      "total": 46,
+      "input": "[[1, None, 2, 3, 4, 5]]",
+      "error": "UnboundLocalError: cannot access local variable 'max_path' where it is not associated with a value",
+      "line": 20,
+      "code": "max_path = max(max_path, left + right)",
+      "spec": "b403997726a4"
+     }
+    },
+    {
+     "n": 1,
+     "ext": "py",
+     "path": "Data Structures & Algorithms/binary-tree-diameter/submission-1.py",
+     "sha1": "56b7b71921708bcae6236071d5817c62cfeffac9",
+     "commit": "47c9d196bf34f87af6fa981f8b581ad908703f6f",
+     "date": "2026-12-26T10:51:05+00:00",
+     "bulk_sync": false,
+     "verdict": {
+      "status": "PASS",
+      "passed": 46,
+      "total": 46,
+      "spec": "b403997726a4"
      }
     }
    ]

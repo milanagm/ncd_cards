@@ -188,7 +188,9 @@
     {"ref": "top-k-elements-in-list#25-26", "snippet": "for i in nums: counts[i] = counts.get(n,", "note": "Schleifenvariable heißt jetzt `i`, `get` benutzt noch `n` aus #15 → NameError; #27 korrigiert"},
     {"ref": "car-fleet#9-10", "snippet": "new_p = position", "note": "latent: kopiert nicht, beide Namen zeigen auf dieselbe Liste"},
     {"ref": "longest-consecutive-sequence#26-29", "snippet": "max_length = max(max_length, sub_length)", "note": "aktualisiert mit `sub_length`, das immer 0 bleibt → 0 statt 4; #30 nimmt `length`"},
-    {"ref": "top-k-elements-in-list#44-45", "snippet": "return result", "note": "Liste heißt `results` → NameError (in #45 sichtbar); #46 korrigiert"}
+    {"ref": "top-k-elements-in-list#44-45", "snippet": "return result", "note": "Liste heißt `results` → NameError (in #45 sichtbar); #46 korrigiert"},
+    {"ref": "binary-tree-diameter#0", "snippet": "max_path = max(max_path, left + right)", "note": "`max_path` statt `max_depth`: die Zuweisung macht `max_path` lokal, gelesen wird es vorher → UnboundLocalError; #1 benutzt überall `max_depth` ✔"},
+    {"ref": "balanced-binary-tree#0", "snippet": "return depth(root) <= 1", "note": "`diff` wird berechnet, zurück kommt aber die Höhe der Wurzel verglichen mit 1 → `[1, 2, 3, None, None, 4]` (balanciert) liefert False; gemeint `diff <= 1`"}
    ]
   },
   {
@@ -530,6 +532,7 @@
   {"problem": "max-area-of-island", "pattern": "DFS-Flood-Fill, die Rekursion gibt die Größe zurück", "solved": "max-area-of-island#0"},
   {"problem": "remove-node-from-end-of-linked-list", "pattern": "Knoten in eine Liste sammeln, dann den Vorgänger umhängen", "solved": "remove-node-from-end-of-linked-list#0", "note": "O(n) Speicher; ohne Hilfsliste: zwei Pointer mit n Knoten Abstand, ein Dummy-Knoten erspart den Sonderfall für den Kopf"},
   {"problem": "invert-a-binary-tree", "pattern": "Alle Knoten sammeln, bei jedem die Kinder tauschen", "solved": "invert-a-binary-tree#0", "note": "Hilfsliste mit allen Knoten; direkter rekursiv: `root.left, root.right = invert(root.right), invert(root.left)`"},
-  {"problem": "depth-of-binary-tree", "pattern": "DFS, die Tiefe wird nach unten durchgereicht, zurück kommt das Maximum", "solved": "depth-of-binary-tree#0", "note": "kürzer ohne Parameter: `return 0 if not node else 1 + max(depth(node.left), depth(node.right))`"}
+  {"problem": "depth-of-binary-tree", "pattern": "DFS, die Tiefe wird nach unten durchgereicht, zurück kommt das Maximum", "solved": "depth-of-binary-tree#0", "note": "kürzer ohne Parameter: `return 0 if not node else 1 + max(depth(node.left), depth(node.right))`"},
+  {"problem": "binary-tree-diameter", "pattern": "DFS liefert die Höhe, unterwegs `links + rechts` als Kandidat fürs Maximum", "solved": "binary-tree-diameter#1"}
  ]
 }
